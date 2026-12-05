@@ -1,0 +1,3626 @@
+{
+  "date": "2026-12-05",
+  "boe_numero": "302",
+  "model": "jev-1.14.0",
+  "generated_at": "2026-12-05T16:24:21.686Z",
+  "stats": {
+    "items": 55,
+    "analyzed": 55,
+    "failed": 0,
+    "relevantes": 1,
+    "wall_ms": 4989,
+    "jev_ms_sum": 5292,
+    "jev_ms_avg": 96,
+    "jev_ms_max": 354,
+    "jev_ms_min": 40,
+    "fetch_ms_sum": 15139,
+    "input_tokens": 276874,
+    "concurrency": 6
+  },
+  "items": [
+    {
+      "id": "BOE-A-2026-25576",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Tabaco. Precios",
+      "titulo": "Resolución de 4 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25576",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25576.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25576",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 8,
+      "totalChars": 1025,
+      "analysis": {
+        "relevancia": {
+          "score": 2.58,
+          "confidence": 0.6,
+          "probabilities": {
+            "0": 0,
+            "1": 0.1,
+            "2": 0.2,
+            "3": 0.7
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.57,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.03,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.98,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "En virtud de lo establecido en el artículo 4 de la Ley 13/1998, de 4 de mayo, de Ordenación del Mercado de Tabacos y Normativa Tributaria, se publican los precios de venta al público (PVP) de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio, que han sido propuestos por los correspondientes fabricantes e importadores.",
+          "p": 0.49,
+          "confidence": 0.24
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 158,
+        "jev_ms": 76
+      },
+      "usage": {
+        "input_tokens": 2848
+      }
+    },
+    {
+      "id": "BOE-A-2026-25580",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA",
+      "epigrafe": "Urbanismo",
+      "titulo": "Ley 7/2026, de 23 de octubre, de medidas urgentes para la movilización de suelo, el impulso de la vivienda y la simplificación urbanística de Castilla-La Mancha.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25580",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25580.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25580",
+      "rango": "Ley",
+      "materias": [
+        "Castilla La Mancha",
+        "Desahucios",
+        "Ordenación del territorio",
+        "Patrimonio de las Comunidades Autónomas",
+        "Registros administrativos",
+        "Suelo",
+        "Urbanismo",
+        "Viviendas",
+        "Viviendas sociales"
+      ],
+      "truncated": true,
+      "totalParagraphs": 347,
+      "totalChars": 88551,
+      "analysis": {
+        "relevancia": {
+          "score": 1.99,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.98,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "vivienda",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.99,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.11,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.49,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.38,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.54,
+          "medio-ambiente-y-energia": 0.09
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Con esta finalidad, la presente ley establece un conjunto de medidas urgentes dirigidas a reforzar las políticas públicas de vivienda, optimizar la gestión del patrimonio público residencial, agilizar la planificación urbanística y facilitar la ejecución de actuaciones destinadas a incrementar la oferta de vivienda protegida, todo ello con pleno respeto a la autonomía local y al marco básico estatal en materia de suelo y vivienda.",
+          "p": 0.48,
+          "confidence": 0.47
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 324,
+        "jev_ms": 109
+      },
+      "usage": {
+        "input_tokens": 9423
+      }
+    },
+    {
+      "id": "BOE-A-2026-25579",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA",
+      "epigrafe": "Espectáculos públicos y actividades recreativas",
+      "titulo": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25579",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25579.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25579",
+      "rango": "Ley",
+      "materias": [
+        "Autorizaciones",
+        "Castilla La Mancha",
+        "Corridas de toros",
+        "Espectáculos",
+        "Establecimientos públicos",
+        "Ocio",
+        "Organización de las Comunidades Autónomas"
+      ],
+      "truncated": true,
+      "totalParagraphs": 956,
+      "totalChars": 183407,
+      "analysis": {
+        "relevancia": {
+          "score": 1.93,
+          "confidence": 0.92,
+          "probabilities": {
+            "0": 0,
+            "1": 0.08,
+            "2": 0.92,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.94
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.07,
+          "empleo-y-trabajo": 0.13,
+          "impuestos-y-hacienda": 0.11,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.06,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.94,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.44,
+          "medio-ambiente-y-energia": 0.04
+        },
+        "extracto": {
+          "id": "p7",
+          "texto": "En virtud de todo ello, la ley amplía su objeto respecto de la Ley 7/2011, de 21 de marzo, regulando las condiciones y requisitos de los espectáculos públicos y las actividades recreativas que se desarrollen en los espacios abiertos, y definiendo los conceptos básicos a tener en cuenta en la aplicación de esta ley.",
+          "p": 0.48,
+          "confidence": 0.46
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1439,
+        "jev_ms": 100
+      },
+      "usage": {
+        "input_tokens": 7910
+      }
+    },
+    {
+      "id": "BOE-A-2026-25626",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE SANIDAD",
+      "epigrafe": "Subvenciones",
+      "titulo": "Orden SND/1339/2026, de 25 de noviembre, por la que se aprueban las bases reguladoras y se convoca la selección de operaciones destinadas a entidades locales en el marco del programa «Tardes con Plan», del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza, cofinanciado por el Fondo Social Europeo Plus (FSE+).",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25626",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25626.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25626",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 502,
+      "totalChars": 128429,
+      "analysis": {
+        "relevancia": {
+          "score": 1.74,
+          "confidence": 0.68,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.27,
+            "2": 0.69,
+            "3": 0.03
+          }
+        },
+        "categorias": [
+          {
+            "id": "ayudas-y-subvenciones",
+            "p": 0.97
+          },
+          {
+            "id": "educacion",
+            "p": 0.82
+          },
+          {
+            "id": "sanidad",
+            "p": 0.6
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.04,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.1,
+          "pensiones-y-seguridad-social": 0.07,
+          "sanidad": 0.6,
+          "educacion": 0.82,
+          "ayudas-y-subvenciones": 0.97,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.17,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.44,
+          "medio-ambiente-y-energia": 0.05
+        },
+        "extracto": {
+          "id": "p9",
+          "texto": "La Orden SND/716/2025, de 26 de junio, aprobó las bases reguladoras y la convocatoria para la selección de operaciones «Tardes con Plan», en el marco del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza, cofinanciado con el Fondo Social Europeo Plus (FSE+) dirigido a entidades del Tercer Sector de Acción Social y de la economía social. En el mismo sentido, la Orden SND/677/2026, de 26 de junio, aprobó la segunda convocatoria de este programa, igualmente dirigido a estas entidades como potenciales beneficiarias de esta medida a través del procedimiento de selección de operaciones. La experiencia de estas convocatorias ha puesto de manifiesto que la escalabilidad territorial de la medida 7.L.08 a todo el territorio nacional, tal como aparece definida la medida en el propio Programa, exige incorporar a las entidades locales como beneficiarias del FSE+ por dos razones.",
+          "p": 0.33,
+          "confidence": 0.31
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 166,
+        "jev_ms": 85
+      },
+      "usage": {
+        "input_tokens": 8048
+      }
+    },
+    {
+      "id": "BOE-A-2026-25621",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "epigrafe": "Comunidad Autónoma de Galicia. Convenio",
+      "titulo": "Resolución de 24 de noviembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de Galicia, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25621",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25621.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25621",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 218,
+      "totalChars": 55178,
+      "analysis": {
+        "relevancia": {
+          "score": 1.44,
+          "confidence": 0.42,
+          "probabilities": {
+            "0": 0.22,
+            "1": 0.13,
+            "2": 0.64,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "vivienda",
+            "p": 0.98
+          },
+          {
+            "id": "ayudas-y-subvenciones",
+            "p": 0.91
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.98,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.08,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.91,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.43,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.18,
+          "medio-ambiente-y-energia": 0.25
+        },
+        "extracto": {
+          "id": "p25",
+          "texto": "Es objeto del presente convenio el establecimiento de las pautas de colaboración y los compromisos mutuos de las partes, en orden a garantizar la ejecución del Plan Estatal de Vivienda 2026-2030 (en adelante, PEV), en el territorio de la Comunidad Autónoma de Galicia mediante la acción coordinada de las dos administraciones firmantes de este convenio.",
+          "p": 0.55,
+          "confidence": 0.54
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 248,
+        "jev_ms": 110
+      },
+      "usage": {
+        "input_tokens": 10240
+      }
+    },
+    {
+      "id": "BOE-A-2026-25581",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "COMUNIDAD AUTÓNOMA DE EXTREMADURA",
+      "epigrafe": "Ayudas",
+      "titulo": "Decreto-ley 6/2026, de 27 de octubre, por el que se regula la concesión de ayuda extraordinaria a explotaciones de cereza afectadas por adversidades climáticas y la concesión de ayuda de emergencia a explotaciones de cereal y apícolas por el incremento de costes provocado por la crisis en oriente próximo y se modifica la Ley 6/2015, de 24 de marzo, agraria de Extremadura.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25581",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25581.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25581",
+      "rango": "Decreto-ley",
+      "materias": [
+        "Agricultores",
+        "Apicultura",
+        "Ayudas",
+        "Cereales",
+        "Cultivos",
+        "Frutos de hueso",
+        "Organizaciones Interprofesionales Agroalimentarias",
+        "Procedimiento Electoral",
+        "Subvenciones"
+      ],
+      "truncated": true,
+      "totalParagraphs": 305,
+      "totalChars": 94149,
+      "analysis": {
+        "relevancia": {
+          "score": 1.19,
+          "confidence": 0.81,
+          "probabilities": {
+            "0": 0,
+            "1": 0.81,
+            "2": 0.19,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "ayudas-y-subvenciones",
+            "p": 0.99
+          },
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.96
+          },
+          {
+            "id": "justicia-y-derechos",
+            "p": 0.81
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.78
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.13,
+          "impuestos-y-hacienda": 0.4,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.99,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.78,
+          "transporte-y-trafico": 0.06,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.81,
+          "medio-ambiente-y-energia": 0.96
+        },
+        "extracto": {
+          "id": "p26",
+          "texto": "El presente decreto-ley regula, para responder a las circunstancias excepcionales concurrentes que ponen en riesgo la viabilidad de las explotaciones de cereza, de cereal y apícolas, dos ayudas singulares y excepcionales: una ayuda extraordinaria a explotaciones de cereza por lluvias y granizos acaecidos del 8 al 13 de mayo de 2026 en la comarca del Valle del Jerte que arruinó los cultivos de determinadas variedades de media estación y una ayuda de emergencia a explotaciones de cereal y apícolas por la elevación insoportable de insumos de fertilizantes y energéticos como consecuencia de la crisis en Oriente Próximo.",
+          "p": 0.97,
+          "confidence": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 185,
+        "jev_ms": 121
+      },
+      "usage": {
+        "input_tokens": 8571
+      }
+    },
+    {
+      "id": "BOE-A-2026-25628",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "BANCO DE ESPAÑA",
+      "epigrafe": "Mercado de divisas",
+      "titulo": "Resolución de 4 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 4 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25628",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25628.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25628",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 1,
+      "totalChars": 116,
+      "analysis": {
+        "relevancia": {
+          "score": 1.19,
+          "confidence": 0,
+          "probabilities": {
+            "0": 0.54,
+            "1": 0.04,
+            "2": 0.11,
+            "3": 0.31
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.52,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": null
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 83,
+        "jev_ms": 113
+      },
+      "usage": {
+        "input_tokens": 2422
+      }
+    },
+    {
+      "id": "BOE-A-2026-25577",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+      "epigrafe": "Instituciones de inversión colectiva",
+      "titulo": "Circular 2/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, por la que se modifican la Circular 4/2008, de 11 de septiembre, la Circular 6/2009, de 9 de diciembre, la Circular 3/2022, de 21 de julio y la Circular 1/2014, de 26 de febrero.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25577",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25577.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25577",
+      "rango": "Circular",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 162,
+      "totalChars": 45682,
+      "analysis": {
+        "relevancia": {
+          "score": 1.18,
+          "confidence": 0.79,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.8,
+            "2": 0.17,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.95
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.07,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.95,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p12",
+          "texto": "La presente circular modifica de nuevo la Circular 6/2009, de 9 de diciembre, con los siguientes objetivos. En primer lugar, modificar la frecuencia de los informes de cumplimiento normativo y gestión de riesgos, que actualmente deben remitirse trimestralmente a los consejeros y anualmente al consejo. En su lugar, se establecerá que las gestoras garanticen que los consejeros reciban periódicamente, y al menos una vez al año, un informe escrito que aborde las cuestiones referentes al cumplimiento y a la gestión del riesgo, e incluya, en especial, las medidas correctoras que se hayan adoptado en caso de haberse detectado deficiencias.",
+          "p": 0.24,
+          "confidence": 0.23
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 237,
+        "jev_ms": 88
+      },
+      "usage": {
+        "input_tokens": 9285
+      }
+    },
+    {
+      "id": "BOE-A-2026-25613",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Bachillerato",
+      "titulo": "Resolución de 25 de noviembre de 2026, de la Secretaría de Estado de Educación, por la que se convoca en el año 2027 la prueba para la obtención del título de Bachiller para personas mayores de veinte años en el ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25613",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25613.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25613",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 184,
+      "totalChars": 35730,
+      "analysis": {
+        "relevancia": {
+          "score": 1.12,
+          "confidence": 0.88,
+          "probabilities": {
+            "0": 0,
+            "1": 0.88,
+            "2": 0.12,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.99,
+          "ayudas-y-subvenciones": 0.1,
+          "oposiciones-y-empleo-publico": 0.1,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.52,
+          "justicia-y-derechos": 0.24,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p61",
+          "texto": "El plazo de presentación de la solicitud para ser admitido en la prueba comenzará a las 9:00 horas del día siguiente al de la publicación en el «Boletín Oficial del Estado» de esta resolución hasta las 15:00 horas del día 11 de enero de 2027, inclusive.",
+          "p": 0.35,
+          "confidence": 0.34
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 79,
+        "jev_ms": 86
+      },
+      "usage": {
+        "input_tokens": 9247
+      }
+    },
+    {
+      "id": "BOE-A-2026-25617",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "epigrafe": "Variedades comerciales de plantas",
+      "titulo": "Orden APA/1334/2026, de 1 de diciembre, por la que se dispone la inclusión de diversas variedades de distintas especies en el Registro de Variedades Comerciales.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25617",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25617.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25617",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 134,
+      "totalChars": 8612,
+      "analysis": {
+        "relevancia": {
+          "score": 1.09,
+          "confidence": 0.9,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.92,
+            "2": 0.05,
+            "3": 0.02
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.93
+          },
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.92
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.03,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.93,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.22,
+          "medio-ambiente-y-energia": 0.92
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Quedan incluidas en el Registro de Variedades Comerciales las variedades de las especies cuyas denominaciones figuran en el anexo I de la presente orden.",
+          "p": 0.91,
+          "confidence": 0.91
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 91,
+        "jev_ms": 92
+      },
+      "usage": {
+        "input_tokens": 7894
+      }
+    },
+    {
+      "id": "BOE-A-2026-25591",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+      "epigrafe": "Procedimientos de libre designación",
+      "titulo": "Resolución de 24 de noviembre de 2026, de la Consejería de Trabajo, Función Pública y Diálogo Social, por la que se publica la convocatoria para la provisión de puestos de trabajo por el sistema de libre designación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25591",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25591.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25591",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 1228,
+      "analysis": {
+        "relevancia": {
+          "score": 1.08,
+          "confidence": 0.86,
+          "probabilities": {
+            "0": 0.03,
+            "1": 0.86,
+            "2": 0.11,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.06,
+          "educacion": 0.08,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "En el «Boletín Oficial de las Illes Balears» de 10 de diciembre se publica la Resolución de la Consejera de Trabajo, Función Pública y Diálogo Social por la que se aprueban la convocatoria y las bases del procedimiento para proveer puestos de trabajo de personal funcionario de carrera de la Administración de la Comunidad Autónoma de las Illes Balears por el procedimiento de libre designación.",
+          "p": 0.75,
+          "confidence": 0.67
+        },
+        "oposicion": {
+          "nueva": 0.95,
+          "libre": 0.08
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 62
+      },
+      "usage": {
+        "input_tokens": 2899
+      }
+    },
+    {
+      "id": "BOE-A-2026-25616",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "epigrafe": "Seguros agrarios combinados",
+      "titulo": "Resolución de 25 de noviembre de 2026, de la Subsecretaría, por la que se publica el Acuerdo de Consejo de Ministros de 24 de noviembre de 2026, por el que se aprueba el Cuadragésimo Octavo Plan de Seguros Agrarios Combinados.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25616",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25616.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25616",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 150,
+      "totalChars": 42234,
+      "analysis": {
+        "relevancia": {
+          "score": 1.04,
+          "confidence": 0.96,
+          "probabilities": {
+            "0": 0,
+            "1": 0.96,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "ayudas-y-subvenciones",
+            "p": 0.97
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.96
+          },
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.92
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.35,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.05,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.97,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.96,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.92
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "«De manera adicional al presupuesto asignado en los párrafos primero y tercero, la aportación del Estado al sistema de seguros agrarios combinados en este plan se amplía en 3.340.000,00 euros adicionales.»",
+          "p": 0.72,
+          "confidence": 0.72
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 246,
+        "jev_ms": 106
+      },
+      "usage": {
+        "input_tokens": 9051
+      }
+    },
+    {
+      "id": "BOE-A-2026-25602",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Consejo Insular de Eivissa (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25602",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25602.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25602",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 9,
+      "totalChars": 1328,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.98,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "sanidad",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.97,
+          "educacion": 0.07,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.11,
+          "transporte-y-trafico": 0.39,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Veinticuatro plazas de Auxiliar de Enfermería de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.6,
+          "confidence": 0.54
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1088,
+        "jev_ms": 105
+      },
+      "usage": {
+        "input_tokens": 3006
+      }
+    },
+    {
+      "id": "BOE-A-2026-25578",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+      "epigrafe": "Mercado de valores",
+      "titulo": "Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25578",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25578.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25578",
+      "rango": "Circular",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 141,
+      "totalChars": 34289,
+      "analysis": {
+        "relevancia": {
+          "score": 1.01,
+          "confidence": 0.84,
+          "probabilities": {
+            "0": 0.08,
+            "1": 0.85,
+            "2": 0.06,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.96
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.96,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p18",
+          "texto": "i) Racionalizar y simplificar el alcance de la información financiera estadística intermedia a ser remitida en formato XBRL, mediante la definición de unos nuevos modelos estadísticos cerrados, con un menor número de datos etiquetados, que permitan un nivel suficiente de homogeneización para su adecuado tratamiento y automatización.",
+          "p": 0.37,
+          "confidence": 0.36
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 227,
+        "jev_ms": 106
+      },
+      "usage": {
+        "input_tokens": 8982
+      }
+    },
+    {
+      "id": "BOE-A-2026-25597",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Consejo Insular de Gran Canaria (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25597",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25597.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25597",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 936,
+      "analysis": {
+        "relevancia": {
+          "score": 1.01,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.98,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Tres plazas de Capataz de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.58,
+          "confidence": 0.5
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 60
+      },
+      "usage": {
+        "input_tokens": 2837
+      }
+    },
+    {
+      "id": "BOE-A-2026-25587",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "epigrafe": "Carreras Judicial y Fiscal",
+      "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión de Selección prevista en el artículo 305 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, por el que se publica la relación de aspirantes que han superado la primera fase de las pruebas selectivas convocadas por Acuerdo de 29 de octubre de 2025.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25587",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25587.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25587",
+      "rango": "Acuerdo",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 17,
+      "totalChars": 4475,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 1,
+          "probabilities": {
+            "0": 0,
+            "1": 1,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.86
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.12,
+          "educacion": 0.86,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.02,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.05,
+          "justicia-y-derechos": 0.13,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Ordenar la publicación en el «Boletín Oficial del Estado» de la relación definitiva de aspirantes que han superado la oposición, con expresión de la plaza obtenida, como figura en el anexo al presente acuerdo, de conformidad con lo dispuesto en el apartado D.10 de la base octava de la convocatoria.",
+          "p": 0.93,
+          "confidence": 0.92
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.85
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 158,
+        "jev_ms": 80
+      },
+      "usage": {
+        "input_tokens": 4043
+      }
+    },
+    {
+      "id": "BOE-A-2026-25595",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Jerez de la Frontera (Cádiz), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25595",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25595.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25595",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 7,
+      "totalChars": 1211,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0,
+            "1": 0.99,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.04,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.09,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.11,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Cuarenta y tres plazas de Policía Local, pertenecientes a la escala de Administración Especial, subescala Servicios especiales y clase Policía Local y sus auxiliares, por el sistema de oposición, en turno libre.",
+          "p": 0.7,
+          "confidence": 0.65
+        },
+        "oposicion": {
+          "nueva": 0.9,
+          "libre": 0.84
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 82,
+        "jev_ms": 96
+      },
+      "usage": {
+        "input_tokens": 2946
+      }
+    },
+    {
+      "id": "BOE-A-2026-25605",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Consejo Insular de Formentera (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25605",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25605.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25605",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 7,
+      "totalChars": 1029,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.98,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.07,
+          "sanidad": 0.15,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Dos plazas de Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.52,
+          "confidence": 0.42
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1083,
+        "jev_ms": 62
+      },
+      "usage": {
+        "input_tokens": 2888
+      }
+    },
+    {
+      "id": "BOE-A-2026-25608",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25608",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25608.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25608",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 916,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.98,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.05,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/a de Relaciones Laborales, perteneciente a la escala de Administración Especial, subescala Técnica y clase Media, por el sistema de oposición, en turno libre.",
+          "p": 0.42,
+          "confidence": 0.27
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 100
+      },
+      "usage": {
+        "input_tokens": 2821
+      }
+    },
+    {
+      "id": "BOE-A-2026-25609",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Beasain (Gipuzkoa), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25609",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25609.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25609",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 683,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 1,
+          "probabilities": {
+            "0": 0,
+            "1": 1,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.07,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Dos plazas de Profesor/a de Euskaltegi de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.92,
+          "confidence": 0.89
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 75,
+        "jev_ms": 87
+      },
+      "usage": {
+        "input_tokens": 2757
+      }
+    },
+    {
+      "id": "BOE-A-2026-25589",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "epigrafe": "Cuerpo de Inspectores del SOIVRE",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Inspectores del SOIVRE, convocado por Resolución de 22 de diciembre de 2025.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25589",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25589.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25589",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 19,
+      "totalChars": 3899,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.06,
+          "educacion": 0.38,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.04
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Hacer pública la relación de aspirantes aprobados en la fase de oposición por el sistema general de acceso libre y promoción interna, por orden de puntuación obtenida, que figura en el anexo I de esta resolución.",
+          "p": 0.98,
+          "confidence": 0.98
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.96
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 79,
+        "jev_ms": 79
+      },
+      "usage": {
+        "input_tokens": 3930
+      }
+    },
+    {
+      "id": "BOE-A-2026-25590",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+      "epigrafe": "Personal laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se aprueba la relación definitiva de personas admitidas y excluidas del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, como personal laboral fijo en los grupos profesionales M1 y E2 sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado, convocado por Resolución de 7 de julio de 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25590",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25590.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25590",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 44,
+      "totalChars": 5071,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.33,
+          "pensiones-y-seguridad-social": 0.12,
+          "sanidad": 0.05,
+          "educacion": 0.17,
+          "ayudas-y-subvenciones": 0.1,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.32,
+          "justicia-y-derechos": 0.13,
+          "medio-ambiente-y-energia": 0.06
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Aprobar las modificaciones producidas en las relaciones de personas admitidas y excluidas al citado proceso selectivo publicadas por Resolución de 6 de octubre de 2026 (BOE núm. 251, de 9 de octubre). Las listas de personas admitidas con las modificaciones correspondientes se encontrarán expuestas en la página web:",
+          "p": 0.91,
+          "confidence": 0.91
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.94
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 78,
+        "jev_ms": 68
+      },
+      "usage": {
+        "input_tokens": 4868
+      }
+    },
+    {
+      "id": "BOE-A-2026-25592",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Alcobendas (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25592",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25592.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25592",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 715,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.1,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Dos puestos de Responsable de Oficina Administrativa, pertenecientes a la escala de Administración General, subescala Administrativa.",
+          "p": 0.75,
+          "confidence": 0.67
+        },
+        "oposicion": {
+          "nueva": 0.95,
+          "libre": 0.52
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 78,
+        "jev_ms": 77
+      },
+      "usage": {
+        "input_tokens": 2762
+      }
+    },
+    {
+      "id": "BOE-A-2026-25594",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Almodóvar del Campo (Ciudad Real), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25594",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25594.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25594",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 913,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "sanidad",
+            "p": 0.73
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.73,
+          "educacion": 0.06,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.09,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/a psicólogo/a del Área Psicológica del Centro de la Mujer a tiempo parcial de la plantilla de personal laboral fijo, por el sistema de oposición, en turno libre.",
+          "p": 0.86,
+          "confidence": 0.82
+        },
+        "oposicion": {
+          "nueva": 0.86,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 78,
+        "jev_ms": 51
+      },
+      "usage": {
+        "input_tokens": 2840
+      }
+    },
+    {
+      "id": "BOE-A-2026-25596",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Manises (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25596",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25596.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25596",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 891,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.09,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/a medio de Gestión Cultural, perteneciente a la escala de Administración Especial, subescala Técnica y clase Media, por el sistema de oposición, en turno libre.",
+          "p": 0.73,
+          "confidence": 0.66
+        },
+        "oposicion": {
+          "nueva": 0.79,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 104
+      },
+      "usage": {
+        "input_tokens": 2840
+      }
+    },
+    {
+      "id": "BOE-A-2026-25598",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Sant Joan d'Alacant (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25598",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25598.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25598",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 746,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Ingeniero/a Técnico/a de Obras Públicas, perteneciente a la escala de Administración Especial, subescala Técnica, por el sistema de oposición, en turno libre.",
+          "p": 0.78,
+          "confidence": 0.73
+        },
+        "oposicion": {
+          "nueva": 0.86,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 74
+      },
+      "usage": {
+        "input_tokens": 2778
+      }
+    },
+    {
+      "id": "BOE-A-2026-25601",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de La Puebla de Alfindén (Zaragoza), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25601",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25601.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25601",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 770,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Dos plazas de Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa, por el sistema de concurso-oposición, en turno de promoción interna.",
+          "p": 0.94,
+          "confidence": 0.92
+        },
+        "oposicion": {
+          "nueva": 0.96,
+          "libre": 0.03
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 75,
+        "jev_ms": 60
+      },
+      "usage": {
+        "input_tokens": 2783
+      }
+    },
+    {
+      "id": "BOE-A-2026-25603",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Oliva (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25603",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25603.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25603",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 754,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.04,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.27
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Ingeniero/a Técnico/a de Medio Ambiente, perteneciente a la escala de Administración Especial, subescala Técnica y clase Media, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.83,
+          "confidence": 0.77
+        },
+        "oposicion": {
+          "nueva": 0.9,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 60
+      },
+      "usage": {
+        "input_tokens": 2769
+      }
+    },
+    {
+      "id": "BOE-A-2026-25604",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Palafrugell (Girona), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25604",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25604.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25604",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 930,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.06,
+          "educacion": 0.98,
+          "ayudas-y-subvenciones": 0.07,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Profesor/a de Educación Infantil Director/a de Guardería, perteneciente a la escala de Administración Especial, subescala Técnica y clase Media, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.86,
+          "confidence": 0.82
+        },
+        "oposicion": {
+          "nueva": 0.8,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 100
+      },
+      "usage": {
+        "input_tokens": 2843
+      }
+    },
+    {
+      "id": "BOE-A-2026-25606",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Campos (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25606",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25606.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25606",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 849,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.05,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Arquitecto/a, perteneciente a la escala de Administración Especial, subescala Técnica y clase Superior, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.59,
+          "confidence": 0.49
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 109
+      },
+      "usage": {
+        "input_tokens": 2818
+      }
+    },
+    {
+      "id": "BOE-A-2026-25610",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Palafrugell (Girona), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25610",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25610.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25610",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 912,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.11,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/ a superior de Deportes, perteneciente a la escala de Administración Especial, subescala Subalterna y clase Superior, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.82,
+          "confidence": 0.77
+        },
+        "oposicion": {
+          "nueva": 0.87,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 90,
+        "jev_ms": 59
+      },
+      "usage": {
+        "input_tokens": 2840
+      }
+    },
+    {
+      "id": "BOE-A-2026-25599",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Malpica de Tajo (Toledo), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25599",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25599.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25599",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 695,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.11,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.06
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Jardinero/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.9,
+          "confidence": 0.87
+        },
+        "oposicion": {
+          "nueva": 0.96,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1101,
+        "jev_ms": 61
+      },
+      "usage": {
+        "input_tokens": 2764
+      }
+    },
+    {
+      "id": "BOE-A-2026-25607",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Diputación Provincial de Cuenca, referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25607",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25607.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25607",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 758,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.97,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.01,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Ayudante de publicaciones, perteneciente a la escala de Administración Especial, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.93,
+          "confidence": 0.91
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 61
+      },
+      "usage": {
+        "input_tokens": 2777
+      }
+    },
+    {
+      "id": "BOE-A-2026-25612",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 26 de noviembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se publica la relación de aspirantes que han superado el proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Auxiliares Administrativos, convocado por Resolución de 22 de octubre de 2025.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25612",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25612.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25612",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 14,
+      "totalChars": 3399,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.95
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.09,
+          "educacion": 0.95,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.1,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Hacer pública la relación de aspirantes que han superado el proceso selectivo de acceso a las plazas convocadas, ordenados por la puntuación obtenida, que figura como anexo I adjunto.",
+          "p": 0.95,
+          "confidence": 0.94
+        },
+        "oposicion": {
+          "nueva": 0.01,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 77,
+        "jev_ms": 94
+      },
+      "usage": {
+        "input_tokens": 3692
+      }
+    },
+    {
+      "id": "BOE-A-2026-25600",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 29 de noviembre de 2026, del Ayuntamiento de El Campillo (Huelva), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25600",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25600.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25600",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 937,
+      "analysis": {
+        "relevancia": {
+          "score": 0.97,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.03,
+            "1": 0.97,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/a Medio/a de Gestión Económica, Contratación y Personal, perteneciente a la escala de Administración Especial, subescala Técnica, por el sistema de concurso-oposición, en turno de promoción interna.",
+          "p": 0.82,
+          "confidence": 0.77
+        },
+        "oposicion": {
+          "nueva": 0.86,
+          "libre": 0.02
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 45
+      },
+      "usage": {
+        "input_tokens": 2852
+      }
+    },
+    {
+      "id": "BOE-A-2026-25593",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Diputación Provincial de Cuenca, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25593",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25593.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25593",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 910,
+      "analysis": {
+        "relevancia": {
+          "score": 0.96,
+          "confidence": 0.95,
+          "probabilities": {
+            "0": 0.04,
+            "1": 0.95,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Un puesto de Coordinador/a del Servicio de Infraestructuras y Obras provinciales, perteneciente a la escala de Administración Especial, subescala Técnica y clase Superior.",
+          "p": 0.35,
+          "confidence": 0.22
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.54
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 78,
+        "jev_ms": 54
+      },
+      "usage": {
+        "input_tokens": 2841
+      }
+    },
+    {
+      "id": "BOE-A-2026-25614",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "epigrafe": "Convenios colectivos de trabajo",
+      "titulo": "Resolución de 20 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo del Grupo de empresas LIDL, compuesto por LIDL Supermercados, SAU, y Fulfilment Center International, SLU.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25614",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25614.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25614",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 840,
+      "totalChars": 179772,
+      "analysis": {
+        "relevancia": {
+          "score": 0.96,
+          "confidence": 0.96,
+          "probabilities": {
+            "0": 0.04,
+            "1": 0.96,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "empleo-y-trabajo",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.98,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.11,
+          "sanidad": 0.05,
+          "educacion": 0.14,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.56,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.17,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Ordenar la inscripción del citado convenio colectivo en el correspondiente Registro de convenios colectivos, acuerdos colectivos de trabajo y planes de igualdad, con funcionamiento a través de medios electrónicos de este centro directivo, con notificación a la Comisión Negociadora.",
+          "p": 0.23,
+          "confidence": 0.22
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 168,
+        "jev_ms": 108
+      },
+      "usage": {
+        "input_tokens": 9642
+      }
+    },
+    {
+      "id": "BOE-A-2026-25588",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Cuerpo de Letrados de la Administración de Justicia",
+      "titulo": "Orden PJC/1333/2026, de 1 de diciembre, por la que se convoca concurso específico para la provisión de puestos de trabajo para el Cuerpo de Letrados de la Administración de Justicia.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25588",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25588.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25588",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 164,
+      "totalChars": 21119,
+      "analysis": {
+        "relevancia": {
+          "score": 0.95,
+          "confidence": 0.94,
+          "probabilities": {
+            "0": 0.06,
+            "1": 0.94,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.03,
+          "educacion": 0.35,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "La presente convocatoria tiene por objeto la provisión, por concurso específico de méritos, de puestos de trabajo singularizados comprendidos en las relaciones de puestos de trabajo.",
+          "p": 0.81,
+          "confidence": 0.81
+        },
+        "oposicion": {
+          "nueva": 0.94,
+          "libre": 0.03
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 165,
+        "jev_ms": 96
+      },
+      "usage": {
+        "input_tokens": 10771
+      }
+    },
+    {
+      "id": "BOE-A-2026-25615",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "epigrafe": "Comunidad Autónoma del Principado de Asturias. Convenio",
+      "titulo": "Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Entidad Estatal de Seguros Agrarios, O.A., y el Principado de Asturias, para el intercambio de datos a efectos de gestión y control de subvenciones a los seguros agrarios de los beneficiarios de su comunidad autónoma.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25615",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25615.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25615",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 192,
+      "totalChars": 23056,
+      "analysis": {
+        "relevancia": {
+          "score": 0.86,
+          "confidence": 0.76,
+          "probabilities": {
+            "0": 0.19,
+            "1": 0.76,
+            "2": 0.05,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.76
+          },
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.68
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.25,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.41,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.76,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.52,
+          "medio-ambiente-y-energia": 0.68
+        },
+        "extracto": {
+          "id": "p50",
+          "texto": "El presente convenio tiene por objeto definir los términos y las condiciones de colaboración entre las partes para el intercambio de datos a efectos del control de subvenciones a los seguros agrarios de los beneficiarios del Principado de Asturias.",
+          "p": 0.52,
+          "confidence": 0.51
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 83
+      },
+      "usage": {
+        "input_tokens": 11170
+      }
+    },
+    {
+      "id": "BOE-A-2026-25611",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Cuerpos docentes universitarios",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Valladolid, por la que se corrigen errores en la de 26 de octubre de 2026, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos de Gestión.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25611",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25611.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25611",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 18,
+      "totalChars": 2273,
+      "analysis": {
+        "relevancia": {
+          "score": 0.84,
+          "confidence": 0.84,
+          "probabilities": {
+            "0": 0.16,
+            "1": 0.84,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.95
+          },
+          {
+            "id": "educacion",
+            "p": 0.94
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.94,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.95,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.11,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Corregir el error material referido en el anexo II (Tribunal Calificador) a la convocatoria del proceso selectivo para el ingreso en la escala de Técnicos de Gestión de la Universidad de Valladolid, dictada por Resolución del Rectorado de 26 de octubre de 2026, tal como se indica a continuación:",
+          "p": 0.95,
+          "confidence": 0.94
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.96
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 76,
+        "jev_ms": 127
+      },
+      "usage": {
+        "input_tokens": 3519
+      }
+    },
+    {
+      "id": "BOE-A-2026-25618",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Impacto ambiental",
+      "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Modificaciones para la planta solar fotovoltaica \"EBISU\", y su infraestructura de evacuación, en las provincias de Toledo y Madrid».",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25618",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25618.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25618",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 126,
+      "totalChars": 57884,
+      "analysis": {
+        "relevancia": {
+          "score": 0.76,
+          "confidence": 0.7,
+          "probabilities": {
+            "0": 0.27,
+            "1": 0.7,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.87
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.04,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.24,
+          "transporte-y-trafico": 0.13,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.87
+        },
+        "extracto": {
+          "id": "p15",
+          "texto": "El proyecto consiste en la ejecución de 12 modificaciones sobre la infraestructura de evacuación del proyecto autorizado – «Planta Solar Fotovoltaica ISF Ebisu de 111,56 MWp y Ebisu II de 164,84 MWp de potencia instalada y su infraestructura de evacuación, en los términos municipales de La Torre de Esteban Hambrán, Casarrubios del Monte, Cedillo del Condado, Yuncos, Illescas, Ugena, El Viso de San Juan y Carranque (Toledo) y Batres, Griñón, Serranillos del Valle, Moraleja de Enmedio, Móstoles, Fuenlabrada y Leganés (Madrid)». Dichas modificaciones obedecen a ajustes de carácter técnico y territorial para optimizar el trazado y responder a requerimientos de diversos organismos públicos y entidades privadas formulados con posterioridad a la autorización de construcción del proyecto. En conjunto, la longitud total de la infraestructura de evacuación, compuesta por cuatro líneas de alta tensión, se incrementa en 0,459 km, pasando de 66,062 km autorizados a una longitud final de 66,521 km, siendo la longitud total de los tramos modificados de 12,461 km.",
+          "p": 0.61,
+          "confidence": 0.6
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 253,
+        "jev_ms": 104
+      },
+      "usage": {
+        "input_tokens": 8738
+      }
+    },
+    {
+      "id": "BOE-A-2026-25625",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Premios",
+      "titulo": "Orden CLT/1338/2026, de 2 de diciembre, por la que se concede el Premio a las Mejores Encuadernaciones Artísticas correspondiente al año 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25625",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25625.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25625",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 18,
+      "totalChars": 2797,
+      "analysis": {
+        "relevancia": {
+          "score": 0.74,
+          "confidence": 0.73,
+          "probabilities": {
+            "0": 0.27,
+            "1": 0.73,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.11,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.57,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.27,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.21,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Conceder el Premio a las Mejores Encuadernaciones Artísticas, correspondiente a 2026, resultando galardonados los encuadernadores que a continuación se citan:",
+          "p": 0.83,
+          "confidence": 0.82
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 89,
+        "jev_ms": 67
+      },
+      "usage": {
+        "input_tokens": 3680
+      }
+    },
+    {
+      "id": "BOE-A-2026-25570",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "epigrafe": "Organización",
+      "titulo": "Orden AUC/1326/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Numea, con categoría de Consulado Honorario, y se modifica la categoría de la Oficina Consular Honoraria de España en Papeete.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25570",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25570.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25570",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 24,
+      "totalChars": 5423,
+      "analysis": {
+        "relevancia": {
+          "score": 0.57,
+          "confidence": 0.42,
+          "probabilities": {
+            "0": 0.58,
+            "1": 0.27,
+            "2": 0.14,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.05,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.03,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.08,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.12,
+          "justicia-y-derechos": 0.21,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "La creación de una Oficina Consular honoraria en Numea (Nueva Caledonia) facilitará la provisión de servicios y reforzará la asistencia a turistas, abarcando tanto Nueva Caledonia, como Wallis y Futuna.",
+          "p": 0.6,
+          "confidence": 0.57
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 486,
+        "jev_ms": 352
+      },
+      "usage": {
+        "input_tokens": 4389
+      }
+    },
+    {
+      "id": "BOE-A-2026-25573",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "epigrafe": "Organización",
+      "titulo": "Orden AUC/1329/2026, de 26 de noviembre, por la que se crean las Oficinas Consulares Honorarias de España en Banská Bystrica, Zilina y Nitra, con categoría de Consulados Honorarios, en la República Eslovaca.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25573",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25573.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25573",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 34,
+      "totalChars": 7352,
+      "analysis": {
+        "relevancia": {
+          "score": 0.56,
+          "confidence": 0.45,
+          "probabilities": {
+            "0": 0.64,
+            "1": 0.18,
+            "2": 0.17,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.06,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.04,
+          "educacion": 0.07,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.07,
+          "consumo-y-empresas": 0.15,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.14,
+          "justicia-y-derechos": 0.19,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "El incremento de la actividad consular requiere actualizar la red de Oficinas Consulares honorarias definida en el año 2002 mediante la creación de las Oficinas Consulares honorarias de España en Banská Bystrica, Zilina y Nitra, con el fin de dar respuesta a las demandas detectadas.",
+          "p": 0.89,
+          "confidence": 0.88
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 702,
+        "jev_ms": 135
+      },
+      "usage": {
+        "input_tokens": 5134
+      }
+    },
+    {
+      "id": "BOE-A-2026-25574",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "epigrafe": "Organización",
+      "titulo": "Orden AUC/1330/2026, de 26 de noviembre, por la que se crean las Oficinas Consulares Honorarias de España en Punta del Este, Colonia del Sacramento y Salto, con categoría de Consulados Honorarios, en la República Oriental del Uruguay.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25574",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25574.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25574",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 32,
+      "totalChars": 6562,
+      "analysis": {
+        "relevancia": {
+          "score": 0.5,
+          "confidence": 0.48,
+          "probabilities": {
+            "0": 0.64,
+            "1": 0.21,
+            "2": 0.14,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.06,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.04,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.09,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.05,
+          "extranjeria": 0.18,
+          "justicia-y-derechos": 0.18,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "La demarcación del Consulado General de España en Montevideo comprende la totalidad del territorio de Uruguay, sin que existan consulados honorarios. Si bien la mayoría de la población española se concentra en el área metropolitana de Montevideo, muchos nacionales residen en otras zonas alejadas de la capital. Por otro lado, existe un tránsito importante de turistas españoles en ciudades como Punta del Este o Colonia del Sacramento. Todo ello, sumado a las vastas dimensiones del país, justifica la necesidad de crear tres Oficinas Consulares honorarias en Punta del Este, Colonia del Sacramento y Salto.",
+          "p": 0.56,
+          "confidence": 0.54
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 903,
+        "jev_ms": 87
+      },
+      "usage": {
+        "input_tokens": 4780
+      }
+    },
+    {
+      "id": "BOE-A-2026-25571",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "epigrafe": "Organización",
+      "titulo": "Orden AUC/1327/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Santo Domingo Este, con categoría de Consulado Honorario, en la República Dominicana.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25571",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25571.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25571",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 20,
+      "totalChars": 6337,
+      "analysis": {
+        "relevancia": {
+          "score": 0.41,
+          "confidence": 0.62,
+          "probabilities": {
+            "0": 0.71,
+            "1": 0.2,
+            "2": 0.09,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.06,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.04,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.08,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.2,
+          "justicia-y-derechos": 0.24,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p10",
+          "texto": "Se crea el Consulado Honorario de España en Santo Domingo Este, con circunscripción consular en los municipios de Boca Chica y Santo Domingo Este, de la provincia de Santo Domingo, y en la provincia de San Pedro de Macorís, con sede en la ciudad de Santo Domingo Este.",
+          "p": 0.5,
+          "confidence": 0.46
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 479,
+        "jev_ms": 354
+      },
+      "usage": {
+        "input_tokens": 4411
+      }
+    },
+    {
+      "id": "BOE-A-2026-25572",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "epigrafe": "Organización",
+      "titulo": "Orden AUC/1328/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria en Valera, con categoría de Viceconsulado Honorario, y se modifica la circunscripción consular de la Oficina Consular Honoraria en Mérida, en la República Bolivariana de Venezuela.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25572",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25572.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25572",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 21,
+      "totalChars": 4677,
+      "analysis": {
+        "relevancia": {
+          "score": 0.41,
+          "confidence": 0.6,
+          "probabilities": {
+            "0": 0.67,
+            "1": 0.26,
+            "2": 0.07,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.06,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.11,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.19,
+          "justicia-y-derechos": 0.13,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p9",
+          "texto": "Se crea la Oficina Consular honoraria de España en Valera, con categoría de Viceconsulado Honorario, con circunscripción consular en el estado de Trujillo, en la República Bolivariana de Venezuela, y sede en la ciudad de Valera.",
+          "p": 0.57,
+          "confidence": 0.54
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 700,
+        "jev_ms": 131
+      },
+      "usage": {
+        "input_tokens": 4092
+      }
+    },
+    {
+      "id": "BOE-A-2026-25575",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "epigrafe": "Organización",
+      "titulo": "Orden AUC/1331/2026, de 26 de noviembre, por la que se eleva a la categoría de Consulado Honorario la Oficina Consular Honoraria de España en Thorshavn (Islas Feroe).",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25575",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25575.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25575",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 18,
+      "totalChars": 4847,
+      "analysis": {
+        "relevancia": {
+          "score": 0.39,
+          "confidence": 0.63,
+          "probabilities": {
+            "0": 0.67,
+            "1": 0.29,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.05,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.07,
+          "consumo-y-empresas": 0.11,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.14,
+          "justicia-y-derechos": 0.14,
+          "medio-ambiente-y-energia": 0.06
+        },
+        "extracto": {
+          "id": "p10",
+          "texto": "Se eleva a la categoría de Consulado Honorario la Oficina Consular honoraria de España en Thorshavn, que abarcará todo el territorio de las Islas Feroe.",
+          "p": 0.77,
+          "confidence": 0.75
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 906,
+        "jev_ms": 64
+      },
+      "usage": {
+        "input_tokens": 4043
+      }
+    },
+    {
+      "id": "BOE-A-2026-25619",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Instalaciones eléctricas",
+      "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Naturgy Renovables, SLU, la autorización administrativa previa y la autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación Villanueva del Rey», de 22,572 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Villanueva del Rey», de 50 MW de potencia instalada, en La Luisiana (Sevilla).",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25619",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25619.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25619",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 78,
+      "totalChars": 22473,
+      "analysis": {
+        "relevancia": {
+          "score": 0.37,
+          "confidence": 0.65,
+          "probabilities": {
+            "0": 0.65,
+            "1": 0.35,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.97
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.68
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.04,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.68,
+          "transporte-y-trafico": 0.08,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.1,
+          "medio-ambiente-y-energia": 0.97
+        },
+        "extracto": {
+          "id": "p40",
+          "texto": "Otorgar a Naturgy Renovables, SLU autorización administrativa previa para el módulo de almacenamiento por baterías «Hibridación Villanueva del Rey», de 22,572 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Villanueva del Rey», de 50 MW de potencia instalada, en el término municipal de La Luisiana, en la provincia de Sevilla.",
+          "p": 0.87,
+          "confidence": 0.87
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 90,
+        "jev_ms": 86
+      },
+      "usage": {
+        "input_tokens": 9416
+      }
+    },
+    {
+      "id": "BOE-A-2026-25627",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, por la que se publica el Convenio con Digi Spain Telecom, SA, para la participación en el procedimiento de consulta e intercambio de información previsto en el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones, aprobado por Real Decreto 346/2011, de 11 de marzo.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25627",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25627.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25627",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 139,
+      "totalChars": 27060,
+      "analysis": {
+        "relevancia": {
+          "score": 0.24,
+          "confidence": 0.78,
+          "probabilities": {
+            "0": 0.79,
+            "1": 0.2,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.81
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.14,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.81,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.44,
+          "medio-ambiente-y-energia": 0.04
+        },
+        "extracto": {
+          "id": "p33",
+          "texto": "El objeto del presente convenio es acordar la utilización por DIGI del procedimiento telemático de consulta e intercambio de información previsto en el artículo 8 del Reglamento de ICT, gestionado por la SETID.",
+          "p": 0.83,
+          "confidence": 0.83
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 91,
+        "jev_ms": 101
+      },
+      "usage": {
+        "input_tokens": 9801
+      }
+    },
+    {
+      "id": "BOE-A-2026-25620",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Instalaciones eléctricas",
+      "titulo": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se corrigen errores en la de 16 de diciembre de 2025, por la que se otorga a Encina Desarrollos Fotovoltaicos España, SL, la autorización administrativa previa para la instalación fotovoltaica «PSFV Zafiro», de 51 MW de potencia instalada, y su infraestructura de evacuación, en Cabra (Córdoba).",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25620",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25620.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25620",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 15,
+      "totalChars": 2836,
+      "analysis": {
+        "relevancia": {
+          "score": 0.18,
+          "confidence": 0.83,
+          "probabilities": {
+            "0": 0.83,
+            "1": 0.17,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.86
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.54,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.86
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Habiéndose advertido errores en la citada Resolución, esta Dirección General resuelve proceder a su rectificación conforme al artículo 109 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+          "p": 0.59,
+          "confidence": 0.52
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 90,
+        "jev_ms": 79
+      },
+      "usage": {
+        "input_tokens": 3700
+      }
+    },
+    {
+      "id": "BOE-A-2026-25629",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 26 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1360/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25629",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25629.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25629",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 3,
+      "totalChars": 966,
+      "analysis": {
+        "relevancia": {
+          "score": 0.18,
+          "confidence": 0.83,
+          "probabilities": {
+            "0": 0.86,
+            "1": 0.12,
+            "2": 0.01,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.01,
+          "consumo-y-empresas": 0.4,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.57,
+          "medio-ambiente-y-energia": 0.4
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "De conformidad con lo establecido en el artículo 49 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, se emplaza a los interesados para que, si a su derecho conviene, puedan personarse como demandados en el plazo de los nueve días siguientes a la publicación de esta resolución.",
+          "p": 0.91,
+          "confidence": 0.82
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 87,
+        "jev_ms": 107
+      },
+      "usage": {
+        "input_tokens": 2810
+      }
+    },
+    {
+      "id": "BOE-A-2026-25622",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Premios",
+      "titulo": "Orden CLT/1335/2026, de 23 de noviembre, por la que se concede el Premio Nacional a la Mejor Traducción, correspondiente al año 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25622",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25622.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25622",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 7,
+      "totalChars": 2329,
+      "analysis": {
+        "relevancia": {
+          "score": 0.06,
+          "confidence": 0.94,
+          "probabilities": {
+            "0": 0.94,
+            "1": 0.06,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.39,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Don Pablo Martín Sánchez, por la traducción de la obra de Georges Perec, «Lugares».",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 92,
+        "jev_ms": 97
+      },
+      "usage": {
+        "input_tokens": 3176
+      }
+    },
+    {
+      "id": "BOE-A-2026-25624",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Premios",
+      "titulo": "Orden CLT/1337/2026, de 1 de diciembre, por la que se concede el Premio de Literatura en Lengua Castellana «Miguel de Cervantes», correspondiente al año 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25624",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25624.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25624",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 2372,
+      "analysis": {
+        "relevancia": {
+          "score": 0.03,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.97,
+            "1": 0.03,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.01,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.06,
+          "ayudas-y-subvenciones": 0.21,
+          "oposiciones-y-empleo-publico": 0.01,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Conceder el Premio de Literatura en Lengua Castellana «Miguel de Cervantes», correspondiente al año 2026, a: Doña María Cristina Fernández Cubas (Cristina Fernández Cubas).",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1103,
+        "jev_ms": 40
+      },
+      "usage": {
+        "input_tokens": 3167
+      }
+    },
+    {
+      "id": "BOE-A-2026-25623",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Premios",
+      "titulo": "Orden CLT/1336/2026, de 23 de noviembre, por la que se concede el Premio Nacional de las Letras Españolas, correspondiente al año 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25623",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25623.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25623",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 7,
+      "totalChars": 2875,
+      "analysis": {
+        "relevancia": {
+          "score": 0.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.98,
+            "1": 0.02,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.24,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p6",
+          "texto": "Por su influencia decisiva en la narrativa contemporánea, su aportación a la tradición borgiana en lengua española, así como por una originalidad formal y fidelidad al espíritu metaficcional de Cervantes desde una dilatada y ejemplar trayectoria. Enrique Vila-Matas encarna de manera magistral los principios medulares de la ficción posmoderna a través de un estilo particular donde las fronteras entre realidad y fabulación se difuminan y entremezclan con absoluta fluidez, construyendo un universo literario que dialoga con la tradición mientras la reinventa. Al convertir la duda en método y la lectura en aventura, reivindica la creación literatura como un arte de la inteligencia y del placer. Su cuestionamiento de la autoridad narrativa, sumado a una agudeza y un humor que raya en el laconismo y la ironía, lo sitúan como uno de nuestros escritores más subversivos. Su obra sustenta un proyecto creativo y arriesgado en el marco de las letras hispánicas, que, a través de un viaje metaliterario apoyado en la cita, el mestizaje y el juego ensayístico, investiga a fondo el género de la novela, la autoría, la identidad personal y el porvenir de la escritura. Su creación, profundamente filosófica, poética y libérrima, reflexiona sobre el papel de la literatura en el mundo actual y dialoga con la de otros autores –inconformistas y arriesgados, capaces de enfrentarse al fracaso en una especie de abismo propio–, erigiendo con ello todo un canon particular que nos conecta de forma imperecedera con los valores más esenciales de lo humano. Maestro del quiebro y especialista en abrir nuevos frentes, Vila-Matas es un autor inclasificable y sorprendente, cuya agudeza y pasión por la literatura le han llevado a ser uno de nuestros autores más reconocidos en el panorama internacional.",
+          "p": 0.95,
+          "confidence": 0.93
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 95,
+        "jev_ms": 74
+      },
+      "usage": {
+        "input_tokens": 3320
+      }
+    }
+  ]
+}
