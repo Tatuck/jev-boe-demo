@@ -1,0 +1,4889 @@
+{
+  "date": "2026-12-18",
+  "boe_numero": "313",
+  "model": "jev-1.14.0",
+  "generated_at": "2026-12-18T13:56:55.935Z",
+  "stats": {
+    "items": 75,
+    "analyzed": 75,
+    "failed": 0,
+    "relevantes": 0,
+    "wall_ms": 6378,
+    "jev_ms_sum": 7665,
+    "jev_ms_avg": 102,
+    "jev_ms_max": 320,
+    "jev_ms_min": 41,
+    "fetch_ms_sum": 21270,
+    "input_tokens": 461298,
+    "concurrency": 6
+  },
+  "items": [
+    {
+      "id": "BOE-A-2026-26571",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "BANCO DE ESPAÑA",
+      "epigrafe": "Préstamos hipotecarios. Índices",
+      "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publican determinados tipos de interés oficiales de referencia del mercado hipotecario.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26571",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26571.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26571",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 2,
+      "totalChars": 291,
+      "analysis": {
+        "relevancia": {
+          "score": 1.89,
+          "confidence": 0.44,
+          "probabilities": {
+            "0": 0.09,
+            "1": 0.15,
+            "2": 0.53,
+            "3": 0.23
+          }
+        },
+        "categorias": [
+          {
+            "id": "vivienda",
+            "p": 0.73
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.65
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.73,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.65,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "1 La definición y el proceso de determinación de estos tipos de interés oficiales de referencia se recogen en el anejo 8 de la Circular del Banco de España 5/2012, de 27 de junio.",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 120,
+        "jev_ms": 68
+      },
+      "usage": {
+        "input_tokens": 2506
+      }
+    },
+    {
+      "id": "BOE-A-2026-26478",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Armas. Reglamento",
+      "titulo": "Real Decreto 1099/2026, de 16 de diciembre, por el que se modifica el Reglamento de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26478",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26478.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26478",
+      "rango": "Real Decreto",
+      "materias": [
+        "Armas",
+        "Certificaciones",
+        "Comercialización",
+        "Infracciones",
+        "Licencias de armas",
+        "Señalización"
+      ],
+      "truncated": false,
+      "totalParagraphs": 50,
+      "totalChars": 11460,
+      "analysis": {
+        "relevancia": {
+          "score": 1.32,
+          "confidence": 0.68,
+          "probabilities": {
+            "0": 0,
+            "1": 0.74,
+            "2": 0.2,
+            "3": 0.06
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.94
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.07,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.94,
+          "transporte-y-trafico": 0.07,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.52,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p7",
+          "texto": "Mediante este real decreto se atiende la carta de emplazamiento de manera que, respecto de las armas objeto de coleccionismo y las de sistema «Flobert», el Reglamento de Armas únicamente exime del marcado aquellas de particular importancia histórica.",
+          "p": 0.65,
+          "confidence": 0.64
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 541,
+        "jev_ms": 320
+      },
+      "usage": {
+        "input_tokens": 6649
+      }
+    },
+    {
+      "id": "BOE-A-2026-26570",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "BANCO DE ESPAÑA",
+      "epigrafe": "Mercado de divisas",
+      "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 17 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26570",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26570.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26570",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 1,
+      "totalChars": 117,
+      "analysis": {
+        "relevancia": {
+          "score": 1.29,
+          "confidence": 0,
+          "probabilities": {
+            "0": 0.5,
+            "1": 0.05,
+            "2": 0.12,
+            "3": 0.33
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.01,
+          "consumo-y-empresas": 0.52,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": null
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 109,
+        "jev_ms": 67
+      },
+      "usage": {
+        "input_tokens": 2425
+      }
+    },
+    {
+      "id": "BOE-A-2026-26512",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "COMUNITAT VALENCIANA",
+      "epigrafe": "Cuerpos de funcionarios docentes",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Personal Docente, de la Conselleria de Educación, Cultura y Universidades, por la que se publica la convocatoria del procedimiento selectivo de concurso-oposición para ingreso, y procedimiento para la adquisición de nuevas especialidades, en los cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Catedráticos de Música y Artes Escénicas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26512",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26512.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26512",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 17,
+      "totalChars": 2013,
+      "analysis": {
+        "relevancia": {
+          "score": 1.12,
+          "confidence": 0.88,
+          "probabilities": {
+            "0": 0,
+            "1": 0.88,
+            "2": 0.12,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.99
+          },
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.99,
+          "ayudas-y-subvenciones": 0.07,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Que en el «Diari Oficial de la Generalitat Valenciana» de fecha 14 de diciembre de 2026, se publica la Orden 30/2026, de 4 de diciembre, de la Conselleria de Educación, Cultura y Universidades, por la que se convoca el procedimiento selectivo de concurso-oposición de ingreso y procedimiento para la adquisición de nuevas especialidades en los cuerpos de profesores de enseñanza secundaria, profesores especialistas en sectores singulares de formación profesional, profesores de escuelas oficiales de idiomas, catedráticos de música y artes escénicas, profesores de música y artes escénicas y profesores de artes plásticas y diseño.",
+          "p": 0.81,
+          "confidence": 0.77
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.8
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 204,
+        "jev_ms": 60
+      },
+      "usage": {
+        "input_tokens": 3494
+      }
+    },
+    {
+      "id": "BOE-A-2026-26508",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Cuerpo Especial de Instituciones Penitenciarias",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Especial de Instituciones Penitenciarias.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26508",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26508.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26508",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 319,
+      "totalChars": 81993,
+      "analysis": {
+        "relevancia": {
+          "score": 1.03,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0,
+            "1": 0.97,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.86
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.75
+          },
+          {
+            "id": "educacion",
+            "p": 0.62
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.07,
+          "impuestos-y-hacienda": 0.86,
+          "pensiones-y-seguridad-social": 0.29,
+          "sanidad": 0.05,
+          "educacion": 0.62,
+          "ayudas-y-subvenciones": 0.29,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.75,
+          "justicia-y-derechos": 0.3,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p9",
+          "texto": "2.1 Se convoca proceso selectivo para cubrir 126 plazas del Cuerpo Especial de Instituciones Penitenciarias, Subgrupo A2 (Código 0913) por el sistema general de acceso libre.",
+          "p": 0.6,
+          "confidence": 0.59
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 891,
+        "jev_ms": 90
+      },
+      "usage": {
+        "input_tokens": 9297
+      }
+    },
+    {
+      "id": "BOE-A-2026-26479",
+      "seccion": "1",
+      "seccionNombre": "I. Disposiciones generales",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Dopaje",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se aprueba la lista de sustancias y métodos prohibidos en el deporte.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26479",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26479.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26479",
+      "rango": "Resolución",
+      "materias": [
+        "Deporte",
+        "Dopaje"
+      ],
+      "truncated": true,
+      "totalParagraphs": 474,
+      "totalChars": 29896,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.93,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.94,
+            "2": 0.03,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.01,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.27,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.14,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "En consecuencia, con el fin de adecuar la anterior Lista de sustancias y métodos prohibidos en el deporte, aprobada por Resolución de 2 de diciembre de 2025, de la Presidencia del Consejo Superior de Deportes, a la lista adoptada en el seno de la Convención Internacional contra el dopaje en el deporte de la UNESCO, este Consejo Superior de Deportes resuelve aprobar la lista de sustancias y métodos prohibidos en el deporte, contenida en el anexo de la presente resolución.",
+          "p": 0.93,
+          "confidence": 0.93
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 625,
+        "jev_ms": 181
+      },
+      "usage": {
+        "input_tokens": 12037
+      }
+    },
+    {
+      "id": "BOE-A-2026-26507",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Cuerpo Especial de Instituciones Penitenciarias",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para acceso, por promoción interna, al Cuerpo Especial de Instituciones Penitenciarias.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26507",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26507.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26507",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 355,
+      "totalChars": 86728,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.98,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.87
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.68
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.87,
+          "pensiones-y-seguridad-social": 0.22,
+          "sanidad": 0.05,
+          "educacion": 0.55,
+          "ayudas-y-subvenciones": 0.2,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.68,
+          "justicia-y-derechos": 0.2,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p12",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 159 plazas del Cuerpo Especial de Instituciones Penitenciarias, subgrupo A2, (Código 0913) por el sistema de promoción interna.",
+          "p": 0.71,
+          "confidence": 0.7
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.03
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 882,
+        "jev_ms": 115
+      },
+      "usage": {
+        "input_tokens": 9374
+      }
+    },
+    {
+      "id": "BOE-A-2026-26511",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+      "epigrafe": "Cuerpo de Auxilio Judicial de la Administración de Justicia",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Departamento de Justicia y Calidad Democrática, por la que se modifica la de 20 de noviembre de 2026, por la que se publica la relación de plazas correspondientes al ámbito de Cataluña, que se ofrecen a las personas aprobadas en el proceso selectivo extraordinario para acceso, por el sistema general de acceso libre, por concurso reservado a personas con discapacidad, en el Cuerpo de Auxilio Judicial de la Administración de Justicia, convocado por Orden PJC/1357/2024, de 19 de noviembre.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26511",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26511.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26511",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 2338,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.13,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.03,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.11,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "1. Eliminar la siguiente vacante del anexo 1, dado que, de conformidad con el artículo 28 del Real decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Trabajo y Promoción Profesional del Personal Funcionario al Servicio de la Administración de Justicia (BOE número 309, de 27 de diciembre de 2005), debe ser objeto de concurso de traslado previo:",
+          "p": 0.82,
+          "confidence": 0.77
+        },
+        "oposicion": {
+          "nueva": 0.04,
+          "libre": 0.87
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 89
+      },
+      "usage": {
+        "input_tokens": 3400
+      }
+    },
+    {
+      "id": "BOE-A-2026-26522",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de L'Eliana (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26522",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26522.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26522",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 8,
+      "totalChars": 1281,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.09,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.11,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p6",
+          "texto": "El plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+          "p": 0.53,
+          "confidence": 0.45
+        },
+        "oposicion": {
+          "nueva": 0.6,
+          "libre": 0.82
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 64
+      },
+      "usage": {
+        "input_tokens": 2988
+      }
+    },
+    {
+      "id": "BOE-A-2026-26523",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Castro de Filabres (Almería), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26523",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26523.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26523",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 880,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.08,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Promotor/a cultural y deportivo/a-Apoyo administrativo de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.72,
+          "confidence": 0.65
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1113,
+        "jev_ms": 77
+      },
+      "usage": {
+        "input_tokens": 2824
+      }
+    },
+    {
+      "id": "BOE-A-2026-26513",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario",
+      "titulo": "Resolución de 11 de diciembre de 2026, de la Diputación Provincial de Badajoz, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26513",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26513.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26513",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 834,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.97,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.08,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.12,
+          "transporte-y-trafico": 0.19,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Un puesto de Peón/a Conductor/a Jefe/a de Equipo, Zona II, Subzona II.1 (Almendralejo), perteneciente a la escala de Administración Especial, subescala Subalterna.",
+          "p": 0.82,
+          "confidence": 0.77
+        },
+        "oposicion": {
+          "nueva": 0.95,
+          "libre": 0.54
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 71
+      },
+      "usage": {
+        "input_tokens": 2818
+      }
+    },
+    {
+      "id": "BOE-A-2026-26515",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Madrid, referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26515",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26515.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26515",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 1016,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.06,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.09,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Cuatro plazas de Comisario/a Principal del Cuerpo de Policía Municipal, pertenecientes a la escala de Administración Especial, subescala Servicios especiales y clase Policía Local y sus auxiliares, por el sistema de concurso-oposición, en turno de promoción interna.",
+          "p": 0.85,
+          "confidence": 0.81
+        },
+        "oposicion": {
+          "nueva": 0.73,
+          "libre": 0.03
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 80,
+        "jev_ms": 53
+      },
+      "usage": {
+        "input_tokens": 2851
+      }
+    },
+    {
+      "id": "BOE-A-2026-26516",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Salamanca, referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26516",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26516.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26516",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 967,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.04,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Veinte plazas de Oficial, pertenecientes a la escala de Administración Especial, subescala Servicios especiales, por el sistema de concurso-oposición, en turno de promoción interna.",
+          "p": 0.52,
+          "confidence": 0.42
+        },
+        "oposicion": {
+          "nueva": 0.96,
+          "libre": 0.03
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 84,
+        "jev_ms": 72
+      },
+      "usage": {
+        "input_tokens": 2831
+      }
+    },
+    {
+      "id": "BOE-A-2026-26518",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Sabiñánigo (Huesca), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26518",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26518.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26518",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 741,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.33
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/a de Medio Ambiente, perteneciente a la escala de Administración Especial, subescala Técnica y clase Media, por el sistema de oposición, en turno libre.",
+          "p": 0.84,
+          "confidence": 0.79
+        },
+        "oposicion": {
+          "nueva": 0.93,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 82,
+        "jev_ms": 41
+      },
+      "usage": {
+        "input_tokens": 2767
+      }
+    },
+    {
+      "id": "BOE-A-2026-26519",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Polán (Toledo), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26519",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26519.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26519",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 694,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.2,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/a de biblioteca de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.85,
+          "confidence": 0.8
+        },
+        "oposicion": {
+          "nueva": 0.89,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 74
+      },
+      "usage": {
+        "input_tokens": 2749
+      }
+    },
+    {
+      "id": "BOE-A-2026-26525",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Legazpi (Gipuzkoa), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26525",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26525.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26525",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 733,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.06,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico o Técnica de Informática, perteneciente a la escala de Administración General, subescala Técnica y clase Media, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.94,
+          "confidence": 0.92
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 82,
+        "jev_ms": 61
+      },
+      "usage": {
+        "input_tokens": 2769
+      }
+    },
+    {
+      "id": "BOE-A-2026-26529",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 5 de diciembre de 2026, de la Universitat Politècnica de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre y promoción interna, a la Escala de Gestión Administrativa.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26529",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26529.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26529",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 409,
+      "totalChars": 83020,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.97
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.83
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.68
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.83,
+          "pensiones-y-seguridad-social": 0.29,
+          "sanidad": 0.07,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.21,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.68,
+          "justicia-y-derechos": 0.23,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "1.1 Esta convocatoria tiene por objeto la selección de personal, para cubrir trece (13) plazas del grupo A, subgrupo A2, sector de administración general, gestión administrativa en la Universitat Politècnica de València. El proceso selectivo se desglosa en once plazas mediante el sistema de oposición y dos mediante el sistema de concurso oposición, distribuidas por los turnos y cupos que a continuación se indican:",
+          "p": 0.94,
+          "confidence": 0.94
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.95
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 167,
+        "jev_ms": 122
+      },
+      "usage": {
+        "input_tokens": 9716
+      }
+    },
+    {
+      "id": "BOE-A-2026-26574",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería en Organización Industrial/Bachelor in Industrial Organization Engineering.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26574",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26574.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26574",
+      "rango": "Resolución",
+      "materias": [
+        "Ingenieros Industriales",
+        "Planes de estudios",
+        "Universidad Europea de Madrid"
+      ],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 1275,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.83,
+          "probabilities": {
+            "0": 0.09,
+            "1": 0.83,
+            "2": 0.08,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado ha resuelto publicar el plan de estudios conducente a la obtención del título de Graduado o Graduada en Ingeniería en Organización Industrial/Bachelor in Industrial Organization Engineering por la Universidad Europea de Madrid quedando el plan de estudios estructurado según consta en esta resolución.",
+          "p": 0.98,
+          "confidence": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1196,
+        "jev_ms": 62
+      },
+      "usage": {
+        "input_tokens": 2867
+      }
+    },
+    {
+      "id": "BOE-A-2026-26575",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Graduado o Graduada en Logopedia.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26575",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26575.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26575",
+      "rango": "Resolución",
+      "materias": [
+        "Logopedia",
+        "Planes de estudios",
+        "Universidad Europea de Madrid"
+      ],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 1085,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.87,
+          "probabilities": {
+            "0": 0.07,
+            "1": 0.87,
+            "2": 0.06,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.49,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado ha resuelto publicar el plan de estudios conducente a la obtención del título de Graduado o Graduada en Logopedia por la Universidad Europea de Madrid quedando el plan de estudios estructurado según consta en esta resolución.",
+          "p": 0.99,
+          "confidence": 0.99
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1198,
+        "jev_ms": 96
+      },
+      "usage": {
+        "input_tokens": 2827
+      }
+    },
+    {
+      "id": "BOE-A-2026-26576",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Graduado o Graduada en Nutrición Humana y Dietética/Bachelor in Human Nutrition and Dietetics.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26576",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26576.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26576",
+      "rango": "Resolución",
+      "materias": [
+        "Nutrición Humana y Dietética",
+        "Planes de estudios",
+        "Universidad Europea de Madrid"
+      ],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 1208,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.86,
+          "probabilities": {
+            "0": 0.08,
+            "1": 0.86,
+            "2": 0.06,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.01,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.41,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado ha resuelto publicar el plan de estudios conducente a la obtención del título de Graduado o Graduada en Nutrición Humana y Dietética/Bachelor in Human Nutrition and Dietetics por la Universidad Europea de Madrid quedando el plan de estudios estructurado según consta en esta resolución.",
+          "p": 0.98,
+          "confidence": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 95,
+        "jev_ms": 95
+      },
+      "usage": {
+        "input_tokens": 2894
+      }
+    },
+    {
+      "id": "BOE-A-2026-26506",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Personal laboral",
+      "titulo": "Resolución de 15 de diciembre de 2026, del Consorcio de la Ciudad de Santiago de Compostela, por la que se publica la relación definitiva de personas admitidas y excluidas, y se anuncia fecha, hora y lugar de celebración de las audiciones y se designa a los Tribunales Calificadores del proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral fijo en la Orquesta Real Filharmonía de Galicia, convocado por Resolución de 21 de septiembre de 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26506",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26506.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26506",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 109,
+      "totalChars": 9482,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.16,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.19,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p11",
+          "texto": "Convocar a las personas aspirantes admitidas para la celebración de las audiciones, que comenzarán de acuerdo con los calendarios y en los lugares señalados en el anexo II de esta resolución.",
+          "p": 0.52,
+          "confidence": 0.51
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 703,
+        "jev_ms": 122
+      },
+      "usage": {
+        "input_tokens": 7726
+      }
+    },
+    {
+      "id": "BOE-A-2026-26514",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Vinalesa (Valencia/València), que deja parcialmente sin efecto la de 9 de julio de 2026, referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26514",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26514.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26514",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 2,
+      "totalChars": 409,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.98,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "Se deja sin efecto el anuncio publicado, mediante Resolución de 9 de julio de 2026, en el «Boletín Oficial del Estado» número 226, de 12 de septiembre de 2026 (BOE-A-2026-19074), respecto de la plaza de agente de empleo y desarrollo local de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 1,
+          "confidence": 1
+        },
+        "oposicion": {
+          "nueva": 0.03,
+          "libre": 0.96
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 68
+      },
+      "usage": {
+        "input_tokens": 2654
+      }
+    },
+    {
+      "id": "BOE-A-2026-26517",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, de la Diputación Provincial de Córdoba, Fundación Provincial de Artes Plásticas Rafael Botí, referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26517",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26517.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26517",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 857,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.09,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Auxiliar Administrativo/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre/estabilización.",
+          "p": 0.78,
+          "confidence": 0.73
+        },
+        "oposicion": {
+          "nueva": 0.69,
+          "libre": 0.95
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 80,
+        "jev_ms": 66
+      },
+      "usage": {
+        "input_tokens": 2838
+      }
+    },
+    {
+      "id": "BOE-A-2026-26520",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Cuevas del Valle (Ávila), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26520",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26520.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26520",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 875,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.78,
+          "confidence": 0.73
+        },
+        "oposicion": {
+          "nueva": 0.73,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1102,
+        "jev_ms": 43
+      },
+      "usage": {
+        "input_tokens": 2832
+      }
+    },
+    {
+      "id": "BOE-A-2026-26521",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Aldeanueva de Ebro (La Rioja), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26521",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26521.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26521",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 727,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.05,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Auxiliar-ordenanza, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
+          "p": 0.85,
+          "confidence": 0.8
+        },
+        "oposicion": {
+          "nueva": 0.94,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1100,
+        "jev_ms": 59
+      },
+      "usage": {
+        "input_tokens": 2768
+      }
+    },
+    {
+      "id": "BOE-A-2026-26524",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Vilafranca del Penedès (Barcelona), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26524",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26524.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26524",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 861,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.06,
+          "educacion": 0.1,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Jefe/a de Grupo de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.84,
+          "confidence": 0.81
+        },
+        "oposicion": {
+          "nueva": 0.93,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 80,
+        "jev_ms": 132
+      },
+      "usage": {
+        "input_tokens": 2838
+      }
+    },
+    {
+      "id": "BOE-A-2026-26527",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Cuerpos docentes universitarios",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Universidad de Sevilla, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26527",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26527.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26527",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 112,
+      "totalChars": 32612,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.99
+          },
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.75
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.65
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.65,
+          "pensiones-y-seguridad-social": 0.22,
+          "sanidad": 0.04,
+          "educacion": 0.99,
+          "ayudas-y-subvenciones": 0.16,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.75,
+          "justicia-y-derechos": 0.53,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Este Rectorado, en el uso de las atribuciones que le confieren el artículo 50 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario y el artículo 26 de los Estatutos de la Universidad de Sevilla, ha resuelto convocar a concurso de acceso la plaza que se relaciona en el anexo I de la presente resolución. Dicha plaza se encuentra dotada en el estado de gastos del presupuesto de la Universidad de Sevilla, incluida en la vigente RPT y con sujeción a las siguientes bases:",
+          "p": 0.88,
+          "confidence": 0.88
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.89
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 162,
+        "jev_ms": 100
+      },
+      "usage": {
+        "input_tokens": 8727
+      }
+    },
+    {
+      "id": "BOE-A-2026-26528",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Cuerpos docentes universitarios",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Universidad de Sevilla, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26528",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26528.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26528",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 162,
+      "totalChars": 37359,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.03,
+            "1": 0.97,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.99
+          },
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.75
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.64
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.64,
+          "pensiones-y-seguridad-social": 0.21,
+          "sanidad": 0.05,
+          "educacion": 0.99,
+          "ayudas-y-subvenciones": 0.16,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.75,
+          "justicia-y-derechos": 0.51,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Este Rectorado, en el uso de las atribuciones que le confieren el artículo 50 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario y 26 de los Estatutos de la Universidad de Sevilla, ha resuelto convocar a concurso de acceso por el sistema de promoción interna las plazas que se relacionan en el anexo I de la presente resolución. Dichas plazas se encuentran dotadas en el estado de gastos del presupuesto de la Universidad de Sevilla, incluidas en la vigente RPT y con sujeción a las siguientes",
+          "p": 0.96,
+          "confidence": 0.96
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.03
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 248,
+        "jev_ms": 160
+      },
+      "usage": {
+        "input_tokens": 8825
+      }
+    },
+    {
+      "id": "BOE-A-2026-26526",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 16 de diciembre de 2026, del Ayuntamiento de La Seu d'Urgell (Lleida), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26526",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26526.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26526",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 759,
+      "analysis": {
+        "relevancia": {
+          "score": 0.97,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.03,
+            "1": 0.97,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.12,
+          "educacion": 0.18,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Director/a del Espai Ermengol, perteneciente a la escala de Administración General, subescala Técnica y clase Superior, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.9,
+          "confidence": 0.87
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1124,
+        "jev_ms": 79
+      },
+      "usage": {
+        "input_tokens": 2775
+      }
+    },
+    {
+      "id": "BOE-A-2026-26572",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Graduado o Graduada en Derecho/Bachelor in Law.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26572",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26572.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26572",
+      "rango": "Resolución",
+      "materias": [
+        "Derecho",
+        "Planes de estudios",
+        "Universidad Europea de Madrid"
+      ],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 1048,
+      "analysis": {
+        "relevancia": {
+          "score": 0.97,
+          "confidence": 0.79,
+          "probabilities": {
+            "0": 0.12,
+            "1": 0.79,
+            "2": 0.09,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.02,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.03,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado ha resuelto publicar el plan de estudios conducente a la obtención del título de Graduado o Graduada en Derecho/Bachelor in Law por la Universidad Europea de Madrid quedando el plan de estudios estructurado según consta en esta resolución.",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 100,
+        "jev_ms": 88
+      },
+      "usage": {
+        "input_tokens": 2803
+      }
+    },
+    {
+      "id": "BOE-A-2026-26573",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Graduado o Graduada en Ilustración y Diseño Audiovisual.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26573",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26573.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26573",
+      "rango": "Resolución",
+      "materias": [
+        "Diseño",
+        "Industria audiovisual",
+        "Planes de estudios",
+        "Universidad Europea de Madrid"
+      ],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 1156,
+      "analysis": {
+        "relevancia": {
+          "score": 0.97,
+          "confidence": 0.83,
+          "probabilities": {
+            "0": 0.1,
+            "1": 0.83,
+            "2": 0.07,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado ha resuelto publicar el plan de estudios conducente a la obtención del título de Graduado o Graduada en Ilustración y Diseño Audiovisual por la Universidad Europea de Madrid quedando el plan de estudios estructurado según consta en esta resolución.",
+          "p": 0.98,
+          "confidence": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 46
+      },
+      "usage": {
+        "input_tokens": 2869
+      }
+    },
+    {
+      "id": "BOE-A-2026-26509",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura",
+      "titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se modifica la composición del órgano de selección del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado, convocado por Resolución de 17 de noviembre de 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26509",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26509.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26509",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 3,
+      "totalChars": 1070,
+      "analysis": {
+        "relevancia": {
+          "score": 0.95,
+          "confidence": 0.94,
+          "probabilities": {
+            "0": 0.06,
+            "1": 0.94,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.07,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.05,
+          "sanidad": 0.02,
+          "educacion": 0.17,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.97,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Habiendo formulado su renuncia como Vocal Suplente doña Carmen Soriano Valero (Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura) se procede a la sustitución de la misma por doña Candela Barcala Muñoz de Arenillas (Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura).",
+          "p": 1,
+          "confidence": 1
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.94
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 90,
+        "jev_ms": 58
+      },
+      "usage": {
+        "input_tokens": 2922
+      }
+    },
+    {
+      "id": "BOE-A-2026-26577",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Universidad de Zaragoza, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Nutrición Humana y Dietética.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26577",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26577.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26577",
+      "rango": "Resolución",
+      "materias": [
+        "Nutrición Humana y Dietética",
+        "Planes de estudios",
+        "Universidad de Zaragoza"
+      ],
+      "truncated": false,
+      "totalParagraphs": 12,
+      "totalChars": 1455,
+      "analysis": {
+        "relevancia": {
+          "score": 0.95,
+          "confidence": 0.89,
+          "probabilities": {
+            "0": 0.08,
+            "1": 0.89,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.55,
+          "educacion": 0.98,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado, de conformidad con lo dispuesto en el artículo 8.3 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario (publicada en el «Boletín Oficial del Estado», número 70, de 23 de marzo de 2023), ha resuelto ordenar la publicación de la modificación del plan de estudios de Graduado o Graduada en Nutrición Humana y Dietética por la Universidad de Zaragoza, que queda estructurado según consta en el anexo a esta resolución.",
+          "p": 0.79,
+          "confidence": 0.75
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 55
+      },
+      "usage": {
+        "input_tokens": 3100
+      }
+    },
+    {
+      "id": "BOE-A-2026-26560",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "epigrafe": "Convenios colectivos de trabajo",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de Verallia Spain, SA, Fábricas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26560",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26560.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26560",
+      "rango": "Resolución",
+      "materias": [
+        "Convenios colectivos",
+        "Industria del vidrio"
+      ],
+      "truncated": true,
+      "totalParagraphs": 1148,
+      "totalChars": 190863,
+      "analysis": {
+        "relevancia": {
+          "score": 0.94,
+          "confidence": 0.94,
+          "probabilities": {
+            "0": 0.06,
+            "1": 0.94,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "empleo-y-trabajo",
+            "p": 0.96
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.96,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.12,
+          "sanidad": 0.04,
+          "educacion": 0.16,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.58,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.15,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p12",
+          "texto": "El presente convenio tiene por objeto regir las condiciones de trabajo entre Verallia Spain, SA (anteriormente denominada Saint-Gobain Vicasa, SA) y el personal incluido en el ámbito de aplicación, según la sección siguiente. Ha sido suscrito, de una parte, por los sujetos designados por la Dirección de la empresa en representación de la misma, y de otra, por el Comité Intercentros en representación de los trabajadores afectados.",
+          "p": 0.61,
+          "confidence": 0.6
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 268,
+        "jev_ms": 147
+      },
+      "usage": {
+        "input_tokens": 10188
+      }
+    },
+    {
+      "id": "BOE-A-2026-26510",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "epigrafe": "Escala de Ayudantes de Investigación de los Organismos Públicos de Investigación",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 26 de noviembre de 2026, por la que se aprueba la redistribución de plazas y se publica la relación de personas que han superado el proceso selectivo para el ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Ayudantes de Investigación de los Organismos Públicos de Investigación, convocado por Resolución de 22 de diciembre de 2025.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26510",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26510.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26510",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 19,
+      "totalChars": 3751,
+      "analysis": {
+        "relevancia": {
+          "score": 0.93,
+          "confidence": 0.93,
+          "probabilities": {
+            "0": 0.07,
+            "1": 0.93,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.14,
+          "educacion": 0.46,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.98,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.11
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Corregir en el anexo I, turno general, A2-Vida en el área de especialización 2. Asistencia en biología molecular y celular, biomedicina y tecnología de alimentos, en la página 165016, el DNI de la persona aspirante con nombre «GUERRERO GONZÁLEZ, JUAN MIGUEL.», donde dice: «***2587**», debe decir: «***2588**».",
+          "p": 0.51,
+          "confidence": 0.46
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.9
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 129
+      },
+      "usage": {
+        "input_tokens": 4249
+      }
+    },
+    {
+      "id": "BOE-A-2026-26505",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "epigrafe": "Personal al servicio del Consejo General del Poder Judicial",
+      "titulo": "Acuerdo de 15 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se corrigen errores en el Acuerdo de 1 de diciembre de 2026, por el que se convoca concurso para la provisión de puestos de trabajo en sus órganos técnicos.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26505",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26505.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26505",
+      "rango": "Acuerdo",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 26,
+      "totalChars": 2275,
+      "analysis": {
+        "relevancia": {
+          "score": 0.91,
+          "confidence": 0.91,
+          "probabilities": {
+            "0": 0.09,
+            "1": 0.91,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.95
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.06,
+          "sanidad": 0.03,
+          "educacion": 0.06,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.95,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "Advertidos errores en el Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puestos de trabajo en sus órganos técnicos, publicado en el «Boletín Oficial del Estado» número 305, de 9 de diciembre de 2026, páginas 167951 a 167968, se procede a efectuar las siguientes rectificaciones:",
+          "p": 0.86,
+          "confidence": 0.84
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.31
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 546,
+        "jev_ms": 285
+      },
+      "usage": {
+        "input_tokens": 3713
+      }
+    },
+    {
+      "id": "BOE-A-2026-26561",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "epigrafe": "Convenios colectivos de trabajo",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el II Convenio colectivo de Partnerwork Solution, SLU.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26561",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26561.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26561",
+      "rango": "Resolución",
+      "materias": [
+        "Convenios colectivos",
+        "Empresas de servicios"
+      ],
+      "truncated": true,
+      "totalParagraphs": 781,
+      "totalChars": 146080,
+      "analysis": {
+        "relevancia": {
+          "score": 0.81,
+          "confidence": 0.81,
+          "probabilities": {
+            "0": 0.19,
+            "1": 0.81,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "empleo-y-trabajo",
+            "p": 0.96
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.61
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.96,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.33,
+          "sanidad": 0.06,
+          "educacion": 0.21,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.61,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.24,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Ordenar la inscripción del mencionado convenio colectivo en el correspondiente Registro de convenios colectivos, acuerdos colectivos de trabajo y planes de igualdad con funcionamiento a través de medios electrónicos de este Centro Directivo, con notificación a la Comisión Negociadora.",
+          "p": 0.39,
+          "confidence": 0.38
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 92,
+        "jev_ms": 203
+      },
+      "usage": {
+        "input_tokens": 9516
+      }
+    },
+    {
+      "id": "BOE-A-2026-26553",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Delegación de competencias",
+      "titulo": "Orden HAC/1367/2026, de 11 de diciembre, sobre delegación de la inspección del Impuesto sobre Actividades Económicas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26553",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26553.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26553",
+      "rango": "Orden",
+      "materias": [
+        "A Coruña",
+        "Ayuntamientos",
+        "Cádiz",
+        "Castellón",
+        "Comunidades Autónomas",
+        "Delegación de atribuciones",
+        "Diputaciones Provinciales",
+        "Impuesto sobre Actividades Económicas",
+        "Jaén",
+        "La Rioja",
+        "Madrid",
+        "Ministerio de Hacienda",
+        "Palencia",
+        "Pontevedra",
+        "Sevilla",
+        "Zaragoza"
+      ],
+      "truncated": false,
+      "totalParagraphs": 46,
+      "totalChars": 4213,
+      "analysis": {
+        "relevancia": {
+          "score": 0.78,
+          "confidence": 0.51,
+          "probabilities": {
+            "0": 0.35,
+            "1": 0.52,
+            "2": 0.12,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.7
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.69
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.04,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.69,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.07,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.7,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.23,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p6",
+          "texto": "Se concede la delegación de la inspección del Impuesto sobre Actividades Económicas, con los límites y condiciones establecidos en la Orden de 10 de junio de 1992, por la que se desarrolla la delegación y colaboración en la inspección del Impuesto sobre Actividades Económicas, y con efectos de 1 de enero del 2027, a los siguientes Ayuntamientos:",
+          "p": 0.94,
+          "confidence": 0.94
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 139
+      },
+      "usage": {
+        "input_tokens": 4675
+      }
+    },
+    {
+      "id": "BOE-A-2026-26552",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Delegación de competencias",
+      "titulo": "Orden HAC/1366/2026, de 11 de diciembre, sobre delegación de la gestión censal del Impuesto sobre Actividades Económicas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26552",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26552.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26552",
+      "rango": "Orden",
+      "materias": [
+        "Delegación de atribuciones",
+        "Diputaciones Provinciales",
+        "Ministerio de Hacienda",
+        "Sevilla",
+        "Tarragona"
+      ],
+      "truncated": false,
+      "totalParagraphs": 13,
+      "totalChars": 2737,
+      "analysis": {
+        "relevancia": {
+          "score": 0.72,
+          "confidence": 0.66,
+          "probabilities": {
+            "0": 0.31,
+            "1": 0.66,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.73
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.61
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.61,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.07,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.73,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.23,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p7",
+          "texto": "Se concede la delegación de la gestión censal de las cuotas municipales del Impuesto sobre Actividades Económicas, en las condiciones establecidas en el Real Decreto 243/1995, de 17 de febrero, por el que se dictan normas para la gestión del Impuesto sobre Actividades Económicas y se regula la delegación de competencias en materia de gestión censal de dicho impuesto, a la Diputación de Tarragona para el Ayuntamiento de L’Ampolla y a la Diputación de Sevilla para el Ayuntamiento de Mairena de Aljarafe.",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 66
+      },
+      "usage": {
+        "input_tokens": 3417
+      }
+    },
+    {
+      "id": "BOE-A-2026-26562",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "epigrafe": "Ayudas",
+      "titulo": "Resolución de 3 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Acuerdo del Consejo Territorial de Memoria Democrática, por el que se determinan los criterios de reparto, así como la distribución resultante de fondos para las comunidades autónomas del crédito asignado en el año 2026 para actividades de memoria democrática y se formalizan los compromisos financieros resultantes.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26562",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26562.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26562",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 62,
+      "totalChars": 10118,
+      "analysis": {
+        "relevancia": {
+          "score": 0.69,
+          "confidence": 0.44,
+          "probabilities": {
+            "0": 0.43,
+            "1": 0.45,
+            "2": 0.11,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.06,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.47,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.52,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p8",
+          "texto": "Una vez cumplidos los trámites preceptivos previos y de acuerdo con la regla cuarta del artículo 86.2 de la Ley 47/2003, General Presupuestaria, los artículos 62 y 151 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en el ejercicio 2026, la distribución de créditos destinados a las comunidades autónomas y ciudades con estatuto de autonomía, antes de descontar los remanentes, asciende a las cantidades que figuran en el siguiente cuadro:",
+          "p": 0.48,
+          "confidence": 0.47
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 89,
+        "jev_ms": 194
+      },
+      "usage": {
+        "input_tokens": 6642
+      }
+    },
+    {
+      "id": "BOE-A-2026-26555",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General del Sector Ferroviario, por la que se publica el Convenio con la Entidad Pública Empresarial Administrador de Infraestructuras Ferroviarias, para la sostenibilidad económica de las infraestructuras ferroviarias que integran su red, durante el período 2026-2030.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26555",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26555.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26555",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 277,
+      "totalChars": 76212,
+      "analysis": {
+        "relevancia": {
+          "score": 0.66,
+          "confidence": 0.48,
+          "probabilities": {
+            "0": 0.43,
+            "1": 0.49,
+            "2": 0.07,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "transporte-y-trafico",
+            "p": 0.85
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.63
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.07,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.11,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.63,
+          "transporte-y-trafico": 0.85,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.12
+        },
+        "extracto": {
+          "id": "p53",
+          "texto": "– Regular las aportaciones económicas de la AGE a través del Ministerio de Transportes y Movilidad Sostenible, a la entidad pública empresarial Administrador de Infraestructuras Ferroviarias (ADIF), para el periodo 2026-2030, en concordancia con las prioridades establecidas en la Estrategia de movilidad segura, sostenible y conectada 2030 del Ministerio de Transportes y Movilidad Sostenible, la Estrategia Indicativa para el desarrollo, mantenimiento y renovación de las infraestructuras ferroviarias integrantes de la Red Ferroviaria de Interés General titularidad de ADIF y la política común de la Unión Europea de transporte ferroviario.",
+          "p": 0.8,
+          "confidence": 0.8
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 205,
+        "jev_ms": 136
+      },
+      "usage": {
+        "input_tokens": 8793
+      }
+    },
+    {
+      "id": "BOE-A-2026-26557",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 10 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26557",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26557.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26557",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 1302,
+      "totalChars": 259669,
+      "analysis": {
+        "relevancia": {
+          "score": 0.65,
+          "confidence": 0.63,
+          "probabilities": {
+            "0": 0.36,
+            "1": 0.63,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.96
+          },
+          {
+            "id": "pensiones-y-seguridad-social",
+            "p": 0.8
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.24,
+          "impuestos-y-hacienda": 0.17,
+          "pensiones-y-seguridad-social": 0.8,
+          "sanidad": 0.06,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.08,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.53,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.47,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "De acuerdo con lo previsto en el artículo 48.8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, una vez inscritos en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal, procede la publicación en el «Boletín Oficial del Estado» de los convenios suscritos por el Ministerio de Educación, Formación Profesional y Deportes para el desarrollo de estancias formativas del el Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla con las empresas u organismos equiparados que se relacionan a continuación, junto con la fecha de su suscripción y el número de anexo en el que se inserta:",
+          "p": 0.42,
+          "confidence": 0.41
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 231,
+        "jev_ms": 98
+      },
+      "usage": {
+        "input_tokens": 9601
+      }
+    },
+    {
+      "id": "BOE-A-2026-26558",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 10 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26558",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26558.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26558",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 1302,
+      "totalChars": 259670,
+      "analysis": {
+        "relevancia": {
+          "score": 0.63,
+          "confidence": 0.62,
+          "probabilities": {
+            "0": 0.37,
+            "1": 0.62,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.96
+          },
+          {
+            "id": "pensiones-y-seguridad-social",
+            "p": 0.78
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.22,
+          "impuestos-y-hacienda": 0.16,
+          "pensiones-y-seguridad-social": 0.78,
+          "sanidad": 0.07,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.1,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.54,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.47,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "De acuerdo con lo previsto en el artículo 48.8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, una vez inscritos en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal, procede la publicación en el «Boletín Oficial del Estado» de los convenios suscritos por el Ministerio de Educación, Formación Profesional y Deportes para el desarrollo de estancias formativas del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla con las empresas u organismos equiparados que se relacionan a continuación, junto con la fecha de su suscripción y el número de anexo en el que se inserta:",
+          "p": 0.36,
+          "confidence": 0.35
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 269,
+        "jev_ms": 103
+      },
+      "usage": {
+        "input_tokens": 9604
+      }
+    },
+    {
+      "id": "BOE-A-2026-26530",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "epigrafe": "Audiencia Nacional",
+      "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno de la Audiencia Nacional de 26 de octubre de 2026, en relación con el Acuerdo gubernativo del Presidente de la Sala de lo Contencioso-Administrativo de 21 de octubre de 2026, sobre la modificación del reparto vigente en dicha Sala respecto de las medidas cautelares referidas a materia de protección internacional.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26530",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26530.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26530",
+      "rango": "Acuerdo",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 12,
+      "totalChars": 2328,
+      "analysis": {
+        "relevancia": {
+          "score": 0.62,
+          "confidence": 0.56,
+          "probabilities": {
+            "0": 0.41,
+            "1": 0.56,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "extranjeria",
+            "p": 0.77
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.03,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.77,
+          "justicia-y-derechos": 0.37,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Desde el día siguiente a que se produzca en la Sala la entrada de 150 medidas cautelares de protección internacional, en una misma semana, el reparto actualmente vigente se modifica en los siguientes términos:",
+          "p": 0.64,
+          "confidence": 0.57
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 51
+      },
+      "usage": {
+        "input_tokens": 3310
+      }
+    },
+    {
+      "id": "BOE-A-2026-26559",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 10 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26559",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26559.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26559",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 1302,
+      "totalChars": 259751,
+      "analysis": {
+        "relevancia": {
+          "score": 0.61,
+          "confidence": 0.6,
+          "probabilities": {
+            "0": 0.39,
+            "1": 0.6,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.96
+          },
+          {
+            "id": "pensiones-y-seguridad-social",
+            "p": 0.75
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.2,
+          "impuestos-y-hacienda": 0.16,
+          "pensiones-y-seguridad-social": 0.75,
+          "sanidad": 0.1,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.09,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.46,
+          "transporte-y-trafico": 0.05,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.47,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Convenio entre el Ministerio de Educación, Formación Profesional y Deportes y Ambulancias Tenorio e hijos, SLU, para el desarrollo de estancias formativas del alumnado matriculado en el Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla",
+          "p": 0.3,
+          "confidence": 0.29
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 179,
+        "jev_ms": 239
+      },
+      "usage": {
+        "input_tokens": 9609
+      }
+    },
+    {
+      "id": "BOE-A-2026-26537",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Ciutadella de Menorca, por la que se suspende la inscripción de una escritura de préstamo hipotecario.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26537",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26537.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26537",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 116,
+      "totalChars": 37249,
+      "analysis": {
+        "relevancia": {
+          "score": 0.57,
+          "confidence": 0.42,
+          "probabilities": {
+            "0": 0.64,
+            "1": 0.15,
+            "2": 0.2,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "vivienda",
+            "p": 0.8
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.8,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.06,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.57,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.54,
+          "medio-ambiente-y-energia": 0.41
+        },
+        "extracto": {
+          "id": "p63",
+          "texto": "Por todas las expresadas razones debe entenderse que la falta de manifestación por parte del titular de la finca acerca de si el inmueble está ubicado o no en una zona inundable no debe ser un obstáculo o defecto que impida la inscripción del acto, dado que cualquier posible infracción de las obligaciones legales establecidas en esa Disposición Adicional solo constituiría una mera infracción administrativa que no afectaría en modo alguno a la validez del acto celebrado, siendo evidente, además, que no se establece en ningún momento en esa norma que la falta de esa declaración o el posible incumplimiento de esas obligaciones legales pueda ser un obstáculo para la inscripción del acto en el Registro de la Propiedad.",
+          "p": 0.28,
+          "confidence": 0.27
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 254,
+        "jev_ms": 110
+      },
+      "usage": {
+        "input_tokens": 9072
+      }
+    },
+    {
+      "id": "BOE-A-2026-26540",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Madrid n.º 53, por la que se suspende la inscripción de la agrupación de dos locales comerciales y su incorporación a un edificio en régimen de propiedad horizontal única, de hecho, pero que registralmente está configurado como dos propiedades horizontales distintas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26540",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26540.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26540",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 62,
+      "totalChars": 41453,
+      "analysis": {
+        "relevancia": {
+          "score": 0.52,
+          "confidence": 0.49,
+          "probabilities": {
+            "0": 0.59,
+            "1": 0.32,
+            "2": 0.08,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.42,
+          "empleo-y-trabajo": 0.01,
+          "impuestos-y-hacienda": 0.06,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.2,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.5,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "En el recurso interpuesto por doña Cristina Marqués Mosquera, notaria de Fuenlabrada, contra la nota de calificación de la registradora de la Propiedad de Madrid número 53, doña María Pilar Albarracín Serra, por la que se suspende la inscripción de la agrupación de dos locales comerciales y su incorporación a un edificio en régimen de propiedad horizontal única, de hecho, pero que registralmente está configurado como dos propiedades horizontales distintas, por falta de previa extinción de las propiedades horizontales originarias y otorgamiento del título constitutivo de una nueva propiedad horizontal.",
+          "p": 0.36,
+          "confidence": 0.34
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 91
+      },
+      "usage": {
+        "input_tokens": 8464
+      }
+    },
+    {
+      "id": "BOE-A-2026-26536",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Eivissa n.º 4, por la que se suspende la calificación de una escritura de pacto sucesorio, con petición de inicio de un expediente del artículo 199 de la Ley Hipotecaria, por no acreditarse el pago del Impuesto sobre el Incremento de Valor de los Inmuebles de Naturaleza Urbana.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26536",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26536.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26536",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 57,
+      "totalChars": 20084,
+      "analysis": {
+        "relevancia": {
+          "score": 0.51,
+          "confidence": 0.5,
+          "probabilities": {
+            "0": 0.66,
+            "1": 0.2,
+            "2": 0.12,
+            "3": 0.02
+          }
+        },
+        "categorias": [
+          {
+            "id": "vivienda",
+            "p": 0.67
+          },
+          {
+            "id": "justicia-y-derechos",
+            "p": 0.67
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.67,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.48,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.28,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.67,
+          "medio-ambiente-y-energia": 0.08
+        },
+        "extracto": {
+          "id": "p55",
+          "texto": "Por lo expuesto, esta Dirección General ha acordado estimar el recurso y revocar la nota de calificación en los términos expuestos anteriormente.",
+          "p": 0.53,
+          "confidence": 0.52
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 95,
+        "jev_ms": 93
+      },
+      "usage": {
+        "input_tokens": 9354
+      }
+    },
+    {
+      "id": "BOE-A-2026-26554",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General del Sector Ferroviario, por la que se publica el Convenio con ADIF-Alta Velocidad, para la sostenibilidad económica de las infraestructuras ferroviarias que integran su red, durante el período 2026-2030.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26554",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26554.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26554",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 288,
+      "totalChars": 78363,
+      "analysis": {
+        "relevancia": {
+          "score": 0.51,
+          "confidence": 0.49,
+          "probabilities": {
+            "0": 0.56,
+            "1": 0.38,
+            "2": 0.05,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "transporte-y-trafico",
+            "p": 0.84
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.66
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.07,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.08,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.66,
+          "transporte-y-trafico": 0.84,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.12
+        },
+        "extracto": {
+          "id": "p54",
+          "texto": "– Regular las aportaciones económicas de la AGE a través del Ministerio de Transportes y Movilidad Sostenible, a la entidad pública empresarial ADIF-Alta Velocidad para el periodo 2026-2030, en concordancia con las prioridades establecidas en la Estrategia de movilidad segura, sostenible y conectada 2030 del Ministerio de Transportes y Movilidad Sostenible, la Estrategia Indicativa para el desarrollo, mantenimiento y renovación de las infraestructuras ferroviarias integrantes de la Red Ferroviaria de Interés General titularidad de ADIF-Alta Velocidad y la política común de la Unión Europea de transporte ferroviario.",
+          "p": 0.58,
+          "confidence": 0.57
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 200,
+        "jev_ms": 61
+      },
+      "usage": {
+        "input_tokens": 8808
+      }
+    },
+    {
+      "id": "BOE-A-2026-26556",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 10 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26556",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26556.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26556",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 1172,
+      "totalChars": 233343,
+      "analysis": {
+        "relevancia": {
+          "score": 0.47,
+          "confidence": 0.53,
+          "probabilities": {
+            "0": 0.54,
+            "1": 0.45,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.95
+          },
+          {
+            "id": "pensiones-y-seguridad-social",
+            "p": 0.76
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.22,
+          "impuestos-y-hacienda": 0.16,
+          "pensiones-y-seguridad-social": 0.76,
+          "sanidad": 0.06,
+          "educacion": 0.95,
+          "ayudas-y-subvenciones": 0.1,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.54,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.46,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "De acuerdo con lo previsto en el artículo 48.8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, una vez inscritos en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal, procede la publicación en el «Boletín Oficial del Estado» de los convenios suscritos por el Ministerio de Educación, Formación Profesional y Deportes para el desarrollo de estancias formativas del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla con las empresas u organismos equiparados que se relacionan a continuación, junto con la fecha de su suscripción y el número de anexo en el que se inserta:",
+          "p": 0.38,
+          "confidence": 0.37
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 359,
+        "jev_ms": 96
+      },
+      "usage": {
+        "input_tokens": 9596
+      }
+    },
+    {
+      "id": "BOE-A-2026-26547",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26547",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26547.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26547",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 117,
+      "totalChars": 35303,
+      "analysis": {
+        "relevancia": {
+          "score": 0.3,
+          "confidence": 0.7,
+          "probabilities": {
+            "0": 0.76,
+            "1": 0.18,
+            "2": 0.06,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.24,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.16,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.43,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p30",
+          "texto": "De acuerdo con el artículo 249 de la Ley Hipotecaria y con el artículo 420 del Reglamento Hipotecario, el asiento de presentación se practica respecto de títulos o documentos que puedan dar lugar a algún asiento registral y cuya presentación permita determinar la operación solicitada. En el presente caso, la instancia no contiene una petición actual de inscripción o anotación, ni aporta un título inscribible que permita iniciar la correspondiente calificación. Por ello, la instancia no ha sido objeto de asiento de presentación en el Libro Diario, sin que esta circunstancia implique pronunciamiento sobre la titularidad dominical, la situación urbanística o turística de la finca, ni sobre la eventual procedencia de futuras solicitudes de asientos concretos o publicidad formal.",
+          "p": 0.26,
+          "confidence": 0.25
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 102,
+        "jev_ms": 107
+      },
+      "usage": {
+        "input_tokens": 8986
+      }
+    },
+    {
+      "id": "BOE-A-2026-26569",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "BANCO DE ESPAÑA",
+      "epigrafe": "Entidades de crédito",
+      "titulo": "Resolución de 9 de diciembre de 2026, del Banco de España, por la que se publican sanciones impuestas por la comisión de infracciones graves y muy graves.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26569",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26569.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26569",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 26,
+      "totalChars": 6929,
+      "analysis": {
+        "relevancia": {
+          "score": 0.29,
+          "confidence": 0.72,
+          "probabilities": {
+            "0": 0.72,
+            "1": 0.28,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.78
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.07,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.78,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.09,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Toda vez que la citada resolución ha adquirido firmeza en vía administrativa, procede, al amparo de lo establecido en el mencionado artículo 115.5, dar publicidad en el «Boletín Oficial del Estado» a las siguientes sanciones:",
+          "p": 0.9,
+          "confidence": 0.89
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 79
+      },
+      "usage": {
+        "input_tokens": 5020
+      }
+    },
+    {
+      "id": "BOE-A-2026-26539",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Madrid n.º 40, por la que se suspende la calificación y despacho de un mandamiento de cancelación de cargas expedido en procedimiento del concurso por encontrarse pendiente de despacho un título previamente presentado.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26539",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26539.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26539",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 97,
+      "totalChars": 46867,
+      "analysis": {
+        "relevancia": {
+          "score": 0.26,
+          "confidence": 0.73,
+          "probabilities": {
+            "0": 0.78,
+            "1": 0.18,
+            "2": 0.03,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.25,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.05,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.33,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.52,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p52",
+          "texto": "Adicionalmente a lo ya expuesto y con posterioridad a la calificación desfavorable objeto del presente Recurso Gubernativo, con fecha 11 de mayo de 2.026 se ha emitido Resolución por parte de la Dirección General de Seguridad Jurídica y Fe Pública sobre el Recurso Gubernativo interpuesto frente a la calificación del título presentado con el asiento 738/2025, donde estima parcialmente las pretensiones del recurrente, en el sentido de considerar que debe subsistir la anotación preventiva de crédito refaccionario pero que en todo caso, será el Juez del concurso quien tenga la última palabra al respecto:",
+          "p": 0.24,
+          "confidence": 0.22
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1314,
+        "jev_ms": 104
+      },
+      "usage": {
+        "input_tokens": 8782
+      }
+    },
+    {
+      "id": "BOE-A-2026-26541",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Lepe, por la que se deniega la inscripción de la georreferenciación de origen catastral de una finca, por haberse presentado alegaciones por parte del Ayuntamiento del lugar en que radica la finca.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26541",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26541.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26541",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 55,
+      "totalChars": 38135,
+      "analysis": {
+        "relevancia": {
+          "score": 0.25,
+          "confidence": 0.74,
+          "probabilities": {
+            "0": 0.81,
+            "1": 0.13,
+            "2": 0.05,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.36,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.16,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.54,
+          "medio-ambiente-y-energia": 0.1
+        },
+        "extracto": {
+          "id": "p17",
+          "texto": "Denegar la inscripción de la representación gráfica georreferenciada y superficie de la finca 6354 de Isla Cristina y La Redondela, solicitada mediante la tramitación del procedimiento establecido en el artículo 199 de la Ley Hipotecaria, por el defecto antes expresado».",
+          "p": 0.7,
+          "confidence": 0.69
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 263,
+        "jev_ms": 169
+      },
+      "usage": {
+        "input_tokens": 8820
+      }
+    },
+    {
+      "id": "BOE-A-2026-26548",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "epigrafe": "Condecoraciones",
+      "titulo": "Real Decreto 1101/2026, de 16 de diciembre, por el que se concede la Gran Cruz de la Real y Militar Orden de San Hermenegildo a los Oficiales Generales que se citan.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26548",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26548.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26548",
+      "rango": "Real Decreto",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 42,
+      "totalChars": 2676,
+      "analysis": {
+        "relevancia": {
+          "score": 0.23,
+          "confidence": 0.78,
+          "probabilities": {
+            "0": 0.78,
+            "1": 0.22,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.02,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Vengo en conceder la Gran Cruz de la referida Orden a los Oficiales Generales a continuación relacionados, con la antigüedad que para cada uno se señala.",
+          "p": 0.99,
+          "confidence": 0.99
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 67
+      },
+      "usage": {
+        "input_tokens": 4164
+      }
+    },
+    {
+      "id": "BOE-A-2026-26544",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26544",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26544.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26544",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 117,
+      "totalChars": 35260,
+      "analysis": {
+        "relevancia": {
+          "score": 0.22,
+          "confidence": 0.78,
+          "probabilities": {
+            "0": 0.83,
+            "1": 0.12,
+            "2": 0.05,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.25,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.14,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.44,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p30",
+          "texto": "De acuerdo con el artículo 249 de la Ley Hipotecaria y con el artículo 420 del Reglamento Hipotecario, el asiento de presentación se practica respecto de títulos o documentos que puedan dar lugar a algún asiento registral y cuya presentación permita determinar la operación solicitada. En el presente caso, la instancia no contiene una petición actual de inscripción o anotación, ni aporta un título inscribible que permita iniciar la correspondiente calificación. Por ello, la instancia no ha sido objeto de asiento de presentación en el Libro Diario, sin que esta circunstancia implique pronunciamiento sobre la titularidad dominical, la situación urbanística o turística de la finca, ni sobre la eventual procedencia de futuras solicitudes de asientos concretos o publicidad formal.",
+          "p": 0.26,
+          "confidence": 0.25
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 74
+      },
+      "usage": {
+        "input_tokens": 8963
+      }
+    },
+    {
+      "id": "BOE-A-2026-26545",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26545",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26545.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26545",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 117,
+      "totalChars": 35230,
+      "analysis": {
+        "relevancia": {
+          "score": 0.22,
+          "confidence": 0.79,
+          "probabilities": {
+            "0": 0.83,
+            "1": 0.13,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.23,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.14,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.41,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p30",
+          "texto": "De acuerdo con el artículo 249 de la Ley Hipotecaria y con el artículo 420 del Reglamento Hipotecario, el asiento de presentación se practica respecto de títulos o documentos que puedan dar lugar a algún asiento registral y cuya presentación permita determinar la operación solicitada. En el presente caso, la instancia no contiene una petición actual de inscripción o anotación, ni aporta un título inscribible que permita iniciar la correspondiente calificación. Por ello, la instancia no ha sido objeto de asiento de presentación en el Libro Diario, sin que esta circunstancia implique pronunciamiento sobre la titularidad dominical, la situación urbanística o turística de la finca, ni sobre la eventual procedencia de futuras solicitudes de asientos concretos o publicidad formal.",
+          "p": 0.28,
+          "confidence": 0.27
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 107,
+        "jev_ms": 79
+      },
+      "usage": {
+        "input_tokens": 8950
+      }
+    },
+    {
+      "id": "BOE-A-2026-26567",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "epigrafe": "Comunidad Autónoma de Andalucía. Convenio",
+      "titulo": "Resolución de 10 de diciembre de 2026, de la Secretaría General de Investigación, por la que se publica el Convenio con la Junta de Andalucía, para la participación de España en el Consorcio de Infraestructura de Investigación Europeas LifeWatch ERIC, dedicado a la investigación en biodiversidad.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26567",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26567.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26567",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 119,
+      "totalChars": 32503,
+      "analysis": {
+        "relevancia": {
+          "score": 0.22,
+          "confidence": 0.78,
+          "probabilities": {
+            "0": 0.79,
+            "1": 0.2,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.13,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.26
+        },
+        "extracto": {
+          "id": "p24",
+          "texto": "El presente convenio tiene por objeto continuar y fortalecer la colaboración entre las instituciones firmantes en el ejercicio de los derechos que les corresponden como representantes de España ante LifeWatch ERIC, así como establecer las obligaciones específicas que asume cada una de ellas para el período comprendido hasta el 31 de diciembre de 2030, en los términos previstos en el artículo 34.1, apartados a) y b), de la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación.",
+          "p": 0.81,
+          "confidence": 0.81
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 101,
+        "jev_ms": 128
+      },
+      "usage": {
+        "input_tokens": 9411
+      }
+    },
+    {
+      "id": "BOE-A-2026-26533",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de Elche n.º 2, por la que se suspende la inmatriculación de una finca.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26533",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26533.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26533",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 57,
+      "totalChars": 16945,
+      "analysis": {
+        "relevancia": {
+          "score": 0.21,
+          "confidence": 0.8,
+          "probabilities": {
+            "0": 0.85,
+            "1": 0.11,
+            "2": 0.03,
+            "3": 0.01
+          }
+        },
+        "categorias": [
+          {
+            "id": "justicia-y-derechos",
+            "p": 0.68
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.29,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.15,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.68,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p55",
+          "texto": "Por lo expuesto, esta Dirección General ha acordado estimar el recurso y revocar la nota de calificación en los términos expuestos anteriormente.",
+          "p": 0.84,
+          "confidence": 0.84
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 95
+      },
+      "usage": {
+        "input_tokens": 8803
+      }
+    },
+    {
+      "id": "BOE-A-2026-26542",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26542",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26542.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26542",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 117,
+      "totalChars": 35252,
+      "analysis": {
+        "relevancia": {
+          "score": 0.19,
+          "confidence": 0.82,
+          "probabilities": {
+            "0": 0.86,
+            "1": 0.1,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.28,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.15,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.44,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p30",
+          "texto": "De acuerdo con el artículo 249 de la Ley Hipotecaria y con el artículo 420 del Reglamento Hipotecario, el asiento de presentación se practica respecto de títulos o documentos que puedan dar lugar a algún asiento registral y cuya presentación permita determinar la operación solicitada. En el presente caso, la instancia no contiene una petición actual de inscripción o anotación, ni aporta un título inscribible que permita iniciar la correspondiente calificación. Por ello, la instancia no ha sido objeto de asiento de presentación en el Libro Diario, sin que esta circunstancia implique pronunciamiento sobre la titularidad dominical, la situación urbanística o turística de la finca, ni sobre la eventual procedencia de futuras solicitudes de asientos concretos o publicidad formal.",
+          "p": 0.29,
+          "confidence": 0.28
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 252,
+        "jev_ms": 80
+      },
+      "usage": {
+        "input_tokens": 8948
+      }
+    },
+    {
+      "id": "BOE-A-2026-26543",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26543",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26543.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26543",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 117,
+      "totalChars": 35211,
+      "analysis": {
+        "relevancia": {
+          "score": 0.19,
+          "confidence": 0.82,
+          "probabilities": {
+            "0": 0.86,
+            "1": 0.1,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.24,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.14,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.45,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p30",
+          "texto": "De acuerdo con el artículo 249 de la Ley Hipotecaria y con el artículo 420 del Reglamento Hipotecario, el asiento de presentación se practica respecto de títulos o documentos que puedan dar lugar a algún asiento registral y cuya presentación permita determinar la operación solicitada. En el presente caso, la instancia no contiene una petición actual de inscripción o anotación, ni aporta un título inscribible que permita iniciar la correspondiente calificación. Por ello, la instancia no ha sido objeto de asiento de presentación en el Libro Diario, sin que esta circunstancia implique pronunciamiento sobre la titularidad dominical, la situación urbanística o turística de la finca, ni sobre la eventual procedencia de futuras solicitudes de asientos concretos o publicidad formal.",
+          "p": 0.29,
+          "confidence": 0.28
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 100,
+        "jev_ms": 204
+      },
+      "usage": {
+        "input_tokens": 8921
+      }
+    },
+    {
+      "id": "BOE-A-2026-26568",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Universidad Internacional Menéndez Pelayo, O.A., por la que se publica el Convenio con Riusa II, SA, para la realización de prácticas académicas externas por parte de estudiantes de postgrado.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26568",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26568.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26568",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 126,
+      "totalChars": 27873,
+      "analysis": {
+        "relevancia": {
+          "score": 0.19,
+          "confidence": 0.82,
+          "probabilities": {
+            "0": 0.82,
+            "1": 0.18,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.95
+          },
+          {
+            "id": "pensiones-y-seguridad-social",
+            "p": 0.64
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.27,
+          "impuestos-y-hacienda": 0.2,
+          "pensiones-y-seguridad-social": 0.64,
+          "sanidad": 0.05,
+          "educacion": 0.95,
+          "ayudas-y-subvenciones": 0.11,
+          "oposiciones-y-empleo-publico": 0.06,
+          "consumo-y-empresas": 0.55,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.05,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "La Universidad Internacional Menéndez Pelayo, O.A. y Riusa II, SA, han suscrito, con fecha 8 de diciembre de 2026, un convenio para que los alumnos de los programas de postgrado de la UIMP puedan realizar en dicha entidad sus prácticas académicas externas curriculares o extracurriculares y proyectos de fin de Máster, por lo que conforme a lo previsto en el artículo 48.8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, una vez inscrito en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del sector público estatal, procede la publicación en el «Boletín Oficial del Estado» de dicho convenio, que figura como anexo a esta resolución.",
+          "p": 0.81,
+          "confidence": 0.81
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 108,
+        "jev_ms": 76
+      },
+      "usage": {
+        "input_tokens": 9387
+      }
+    },
+    {
+      "id": "BOE-A-2026-26534",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa del registrador de la propiedad de Murcia n.º 7 a rectificar el valor a efectos de subasta en virtud de instancia privada.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26534",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26534.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26534",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 145,
+      "totalChars": 22371,
+      "analysis": {
+        "relevancia": {
+          "score": 0.18,
+          "confidence": 0.82,
+          "probabilities": {
+            "0": 0.87,
+            "1": 0.09,
+            "2": 0.03,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.58,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.3,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.53,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p128",
+          "texto": "El registrador resuelve no practicar la rectificación por no ser posible la rectificación del valor a efectos de subasta en virtud de instancia privada, por no resultar ningún acuerdo para la rectificación de dicho valor de la documentación que se acompaña, que además no se presenta en forma auténtica, y por no ser posible la rectificación de dicho valor una vez expedida certificación de cargas a los efectos de ejecución de la hipoteca.",
+          "p": 0.43,
+          "confidence": 0.42
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 96
+      },
+      "usage": {
+        "input_tokens": 11054
+      }
+    },
+    {
+      "id": "BOE-A-2026-26538",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Olvera a inscribir la representación gráfica georreferenciada de una finca y consiguiente rectificación de su descripción, en virtud de escritura de aceptación y adjudicación de herencia, extinción de condominio y constitución de servidumbres, por manifestar su oposición la Administración titular del dominio público hidráulico colindante en el curso del procedimiento regulado en el artículo 199.2 de la Ley Hipotecaria.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26538",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26538.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26538",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 137,
+      "totalChars": 63963,
+      "analysis": {
+        "relevancia": {
+          "score": 0.17,
+          "confidence": 0.82,
+          "probabilities": {
+            "0": 0.87,
+            "1": 0.09,
+            "2": 0.03,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.13,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.17,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.56,
+          "medio-ambiente-y-energia": 0.27
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "En el recurso interpuesto por don S. B. G. contra la negativa de la registradora de la Propiedad de Olvera, doña Carlota Rodríguez Núñez, a inscribir la representación gráfica georreferenciada de una finca y consiguiente rectificación de su descripción, en virtud de escritura de aceptación y adjudicación de herencia, extinción de condominio y constitución de servidumbres, por manifestar su oposición la Administración titular del dominio público hidráulico colindante en el curso del procedimiento regulado en el artículo 199.2 de la Ley Hipotecaria.",
+          "p": 0.18,
+          "confidence": 0.16
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1268,
+        "jev_ms": 73
+      },
+      "usage": {
+        "input_tokens": 8893
+      }
+    },
+    {
+      "id": "BOE-A-2026-26549",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "epigrafe": "Condecoraciones",
+      "titulo": "Real Decreto 1102/2026, de 16 de diciembre, por el que se concede la Gran Cruz del Mérito Militar con distintivo blanco a las personas que se citan.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26549",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26549.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26549",
+      "rango": "Real Decreto",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 34,
+      "totalChars": 2634,
+      "analysis": {
+        "relevancia": {
+          "score": 0.16,
+          "confidence": 0.85,
+          "probabilities": {
+            "0": 0.85,
+            "1": 0.15,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.02,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Vengo en conceder la Gran Cruz del Mérito Militar con distintivo blanco a las siguientes personas:",
+          "p": 0.99,
+          "confidence": 0.99
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 88
+      },
+      "usage": {
+        "input_tokens": 3827
+      }
+    },
+    {
+      "id": "BOE-A-2026-26563",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Premios",
+      "titulo": "Orden TED/1368/2026, de 27 de noviembre, por la que se efectúa la concesión de Premios Extraordinarios de Medioambiente y de Energía.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26563",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26563.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26563",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 32,
+      "totalChars": 9659,
+      "analysis": {
+        "relevancia": {
+          "score": 0.13,
+          "confidence": 0.87,
+          "probabilities": {
+            "0": 0.88,
+            "1": 0.11,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.78
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.04,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.16,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.17,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.27,
+          "medio-ambiente-y-energia": 0.78
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Teniendo en cuenta lo antedicho se exponen a continuación los méritos y actuaciones destacadas del conjunto de entidades y personas a quienes se otorgan Premios Extraordinarios de Medioambiente y de Energía:",
+          "p": 0.4,
+          "confidence": 0.38
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 182
+      },
+      "usage": {
+        "input_tokens": 5758
+      }
+    },
+    {
+      "id": "BOE-A-2026-26546",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26546",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26546.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26546",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 117,
+      "totalChars": 35230,
+      "analysis": {
+        "relevancia": {
+          "score": 0.12,
+          "confidence": 0.89,
+          "probabilities": {
+            "0": 0.91,
+            "1": 0.07,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.22,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.14,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.43,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p30",
+          "texto": "De acuerdo con el artículo 249 de la Ley Hipotecaria y con el artículo 420 del Reglamento Hipotecario, el asiento de presentación se practica respecto de títulos o documentos que puedan dar lugar a algún asiento registral y cuya presentación permita determinar la operación solicitada. En el presente caso, la instancia no contiene una petición actual de inscripción o anotación, ni aporta un título inscribible que permita iniciar la correspondiente calificación. Por ello, la instancia no ha sido objeto de asiento de presentación en el Libro Diario, sin que esta circunstancia implique pronunciamiento sobre la titularidad dominical, la situación urbanística o turística de la finca, ni sobre la eventual procedencia de futuras solicitudes de asientos concretos o publicidad formal.",
+          "p": 0.35,
+          "confidence": 0.34
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 102,
+        "jev_ms": 99
+      },
+      "usage": {
+        "input_tokens": 8944
+      }
+    },
+    {
+      "id": "BOE-A-2026-26550",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "epigrafe": "Condecoraciones",
+      "titulo": "Real Decreto 1103/2026, de 16 de diciembre, por el que se concede la Gran Cruz del Mérito Naval con distintivo blanco a las personas que se citan.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26550",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26550.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26550",
+      "rango": "Real Decreto",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 18,
+      "totalChars": 1259,
+      "analysis": {
+        "relevancia": {
+          "score": 0.1,
+          "confidence": 0.9,
+          "probabilities": {
+            "0": 0.9,
+            "1": 0.1,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.01,
+          "impuestos-y-hacienda": 0.01,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.02,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Vengo en conceder la Gran Cruz del Mérito Naval con distintivo blanco a las siguientes personas:",
+          "p": 0.99,
+          "confidence": 0.99
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 55
+      },
+      "usage": {
+        "input_tokens": 3109
+      }
+    },
+    {
+      "id": "BOE-A-2026-26551",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "epigrafe": "Condecoraciones",
+      "titulo": "Real Decreto 1104/2026, de 16 de diciembre, por el que se concede la Gran Cruz del Mérito Aeronáutico con distintivo blanco a las personas que se citan.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26551",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26551.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26551",
+      "rango": "Real Decreto",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 13,
+      "totalChars": 930,
+      "analysis": {
+        "relevancia": {
+          "score": 0.06,
+          "confidence": 0.94,
+          "probabilities": {
+            "0": 0.94,
+            "1": 0.06,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.01,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.01,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.02,
+          "transporte-y-trafico": 0.19,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Vengo en conceder la Gran Cruz del Mérito Aeronáutico con distintivo blanco a las siguientes personas:",
+          "p": 0.99,
+          "confidence": 0.99
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 81,
+        "jev_ms": 86
+      },
+      "usage": {
+        "input_tokens": 2925
+      }
+    },
+    {
+      "id": "BOE-A-2026-26532",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 11 de diciembre de 2026, de la Gerencia del Consejo de Administración del Patrimonio Nacional, por la que se publica el Convenio con la Fundación Banco Santander, para la exposición «Felipe II, creador de las Colecciones Reales».",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26532",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26532.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26532",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 158,
+      "totalChars": 29566,
+      "analysis": {
+        "relevancia": {
+          "score": 0.04,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.97,
+            "1": 0.03,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.05,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.07,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.25,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.05,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p22",
+          "texto": "El objeto del presente convenio es establecer las condiciones para la colaboración entre Patrimonio Nacional y la Fundación Banco Santander en la organización de la exposición «Felipe II, creador de las Colecciones Reales» (en adelante, «la Exposición») que se celebrará en la Sala de Exposiciones Temporales de la Galería de las Colecciones Reales. La inauguración está prevista en noviembre de 2027 y la clausura en marzo de 2028 (sin perjuicio de las prórrogas que pudieran acordarse entre las partes). Las fechas de inauguración y clausura serán acordadas por las partes en el seno de la Comisión de seguimiento establecida en la cláusula novena del presente Convenio.",
+          "p": 0.46,
+          "confidence": 0.45
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 100,
+        "jev_ms": 82
+      },
+      "usage": {
+        "input_tokens": 9606
+      }
+    },
+    {
+      "id": "BOE-A-2026-26564",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 4 de diciembre de 2026, del Museo Nacional Centro de Arte Reina Sofía, por la que se publica el Convenio con el Museo de Arte Moderno de Varsovia, para la coorganización y cocomisariado de una exposición temporal.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26564",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26564.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26564",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 772,
+      "totalChars": 75792,
+      "analysis": {
+        "relevancia": {
+          "score": 0.04,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.97,
+            "1": 0.03,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.01,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.11,
+          "transporte-y-trafico": 0.1,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.06
+        },
+        "extracto": {
+          "id": "p16",
+          "texto": "1. El objeto del presente convenio consiste en articular el marco de colaboración entre el MNCARS y MSN para la organización y comisariado de una Exposición en la sede del MSN en Varsovia como un mecanismo de promoción y difusión de las obras de arte conservadas en el MNCARS, así como abrir un nuevo dialogo entre la creación artística contemporánea de distintos entornos culturales de la geografía europea. Con ello se busca poner en valor la cultura y el patrimonio artístico español en el panorama internacional y fomentar la colaboración entre las instituciones para la promoción y consecución de dichos objetivos.",
+          "p": 0.44,
+          "confidence": 0.43
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 120,
+        "jev_ms": 117
+      },
+      "usage": {
+        "input_tokens": 9479
+      }
+    },
+    {
+      "id": "BOE-A-2026-26531",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 11 de diciembre de 2026, de la Gerencia del Consejo de Administración del Patrimonio Nacional, por la que se publica el Convenio con Acciona, SA, y Acciona Medio Ambiente, SA, para la restauración del Laberinto de los Jardines en el Real Sitio de San Ildefonso en La Granja.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26531",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26531.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26531",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 102,
+      "totalChars": 28287,
+      "analysis": {
+        "relevancia": {
+          "score": 0.03,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.98,
+            "1": 0.02,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.15,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.09,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.43,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.37
+        },
+        "extracto": {
+          "id": "p22",
+          "texto": "El objeto del presente convenio de colaboración empresarial en actividades de interés general formalizado al amparo del artículo 25 de la Ley 49/2002, de 23 de diciembre, es establecer las condiciones de colaboración entre Patrimonio Nacional, Acciona y AMA para el mecenazgo del proyecto de restauración, adecuación y puesta en valor del Laberinto de los Jardines en La Granja de San Ildefonso (en adelante, «el Laberinto»), con el fin de llevar a cabo la recuperación de sus condiciones históricas y funcionales, mediante trabajos selvícolas, reposición de elementos vegetales, reparación de infraestructuras y mejora de accesos, con el objetivo de restablecer su equilibrio paisajístico, mejorar su estado fitosanitario y asegurar su preservación como elemento relevante del patrimonio histórico gestionado por Patrimonio Nacional (en adelante, «el Proyecto»).",
+          "p": 0.76,
+          "confidence": 0.76
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 95
+      },
+      "usage": {
+        "input_tokens": 9014
+      }
+    },
+    {
+      "id": "BOE-A-2026-26535",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Jaén n.º 2, por la que se suspende la inmatriculación y adjudicación de herencia de dos fincas rústicas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26535",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26535.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26535",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 47,
+      "totalChars": 13879,
+      "analysis": {
+        "relevancia": {
+          "score": 0.03,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.98,
+            "1": 0.02,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.18,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.14,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.49,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p45",
+          "texto": "Por lo expuesto, esta Dirección General ha acordado desestimar el recurso y confirmar la nota de calificación de la registradora en los términos expuestos anteriormente.",
+          "p": 0.57,
+          "confidence": 0.56
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 74
+      },
+      "usage": {
+        "input_tokens": 7509
+      }
+    },
+    {
+      "id": "BOE-A-2026-26566",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Patrimonio histórico",
+      "titulo": "Orden CLT/1370/2026, de 9 de diciembre, por la que se otorga la garantía del Estado a trescientas treinta obras de la Colección Carmen Thyssen-Bornemisza, para su exhibición en la exposición permanente del Museo Nacional Thyssen-Bornemisza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26566",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26566.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26566",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 33,
+      "totalChars": 7552,
+      "analysis": {
+        "relevancia": {
+          "score": 0.03,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.98,
+            "1": 0.02,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.05,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.1,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.27,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p6",
+          "texto": "Otorgar la garantía del Estado prevista en las indicadas disposiciones con el alcance, efectos y límites que más adelante se expresan y con total sujeción al Real Decreto 1680/1991, de 15 de noviembre.",
+          "p": 0.59,
+          "confidence": 0.57
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 138,
+        "jev_ms": 80
+      },
+      "usage": {
+        "input_tokens": 5151
+      }
+    },
+    {
+      "id": "BOE-A-2026-26565",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CULTURA",
+      "epigrafe": "Patrimonio histórico",
+      "titulo": "Orden CLT/1369/2026, de 9 de diciembre, por la que se otorga la garantía del Estado a la pintura de Pedro Pablo Rubens «El martirio de san Andrés», ca. 1638-1639, para su exhibición en el ámbito de la exposición permanente del Museo Nacional del Prado.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26565",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26565.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26565",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 29,
+      "totalChars": 5426,
+      "analysis": {
+        "relevancia": {
+          "score": 0.01,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.99,
+            "1": 0.01,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.01,
+          "consumo-y-empresas": 0.22,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p11",
+          "texto": "1. La garantía otorgada se circunscribe exclusivamente a la pintura de Pedro Pablo Rubens El martirio de san Andrés, según figura en la solicitud de la institución y se describe en el anexo de esta orden, a los efectos de su exhibición en el ámbito de la exposición permanente del Museo Nacional del Prado, con sede en el paseo del Prado, s/n, 28014 Madrid, desde el 1 de febrero de 2027 hasta el 30 de junio de 2027.",
+          "p": 0.57,
+          "confidence": 0.54
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 95,
+        "jev_ms": 81
+      },
+      "usage": {
+        "input_tokens": 4503
+      }
+    }
+  ]
+}
