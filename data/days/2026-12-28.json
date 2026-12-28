@@ -1,0 +1,4851 @@
+{
+  "date": "2026-12-28",
+  "boe_numero": "321",
+  "model": "jev-1.14.0",
+  "generated_at": "2026-12-28T17:53:13.261Z",
+  "stats": {
+    "items": 70,
+    "analyzed": 70,
+    "failed": 0,
+    "relevantes": 0,
+    "wall_ms": 5433,
+    "jev_ms_sum": 5416,
+    "jev_ms_avg": 77,
+    "jev_ms_max": 212,
+    "jev_ms_min": 38,
+    "fetch_ms_sum": 19914,
+    "input_tokens": 440602,
+    "concurrency": 6
+  },
+  "items": [
+    {
+      "id": "BOE-A-2026-27407",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "epigrafe": "Deuda del Estado",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se publica el tipo de interés efectivo anual para el primer trimestre natural del año 2027, a efectos de calificar tributariamente a determinados activos financieros.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27407",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27407.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27407",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 2409,
+      "analysis": {
+        "relevancia": {
+          "score": 1.46,
+          "confidence": 0.34,
+          "probabilities": {
+            "0": 0.1,
+            "1": 0.46,
+            "2": 0.32,
+            "3": 0.12
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.79
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.69
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.69,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.79,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "2. En consecuencia, a efectos de lo previsto en los artículos 63 y 91 de los Reglamentos del Impuesto sobre Sociedades y del Impuesto sobre la Renta de las Personas Físicas, respectivamente, los tipos de referencia que resultan para el primer trimestre natural de 2027 son el 2,473 por 100 para activos financieros con plazo igual o inferior a cuatro años, el 2,780 por 100 para aquéllos con plazo superior a cuatro años pero igual o inferior a siete y, si se tratara de activos con plazo superior, el 3,042 por 100 para el plazo de diez años, el 3,274 por 100 para el plazo de quince años y el 3,430 por 100 para el plazo de treinta años, con aplicación en el resto de los casos del tipo correspondiente al plazo más próximo al de la emisión que se efectúe.",
+          "p": 0.97,
+          "confidence": 0.96
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 59
+      },
+      "usage": {
+        "input_tokens": 3229
+      }
+    },
+    {
+      "id": "BOE-A-2026-27400",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "epigrafe": "Autopistas de peaje",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General de Transporte Terrestre, por la que se autoriza la prórroga para la aplicación de bonificaciones temporales en determinados trayectos de la autopista de peaje R-2 Madrid-Guadalajara por la Sociedad Estatal de Infraestructuras del Transporte Terrestre, S.M.E., SA.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27400",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27400.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27400",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 30,
+      "totalChars": 12388,
+      "analysis": {
+        "relevancia": {
+          "score": 1.36,
+          "confidence": 0.62,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.62,
+            "2": 0.37,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "transporte-y-trafico",
+            "p": 0.98
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.93
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.65
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.65,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.23,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.93,
+          "transporte-y-trafico": 0.98,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.21
+        },
+        "extracto": {
+          "id": "p29",
+          "texto": "IV. La bonificación autorizada, cumplidos los requisitos del apartado II, entrará en vigor el 1 de enero de 2027, previa publicación de la presente resolución en el «Boletín Oficial del Estado» (BOE) y finalizará el 31 de diciembre de 2028.",
+          "p": 0.49,
+          "confidence": 0.47
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 83
+      },
+      "usage": {
+        "input_tokens": 6476
+      }
+    },
+    {
+      "id": "BOE-A-2026-27401",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "epigrafe": "Centro Nacional de Información Geográfica. Precios públicos",
+      "titulo": "Resolución de 6 de noviembre de 2026, del Centro Nacional de Información Geográfica, O.A., por la que se fijan los precios públicos que han de regir en la distribución de productos, publicaciones y prestación de servicios de carácter geográfico.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27401",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27401.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27401",
+      "rango": "Resolución",
+      "materias": [
+        "Centro Nacional de Información Geográfica",
+        "Precios"
+      ],
+      "truncated": false,
+      "totalParagraphs": 53,
+      "totalChars": 12263,
+      "analysis": {
+        "relevancia": {
+          "score": 1.22,
+          "confidence": 0.7,
+          "probabilities": {
+            "0": 0.04,
+            "1": 0.75,
+            "2": 0.16,
+            "3": 0.05
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.97
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.91
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.91,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.97,
+          "transporte-y-trafico": 0.05,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.06,
+          "medio-ambiente-y-energia": 0.05
+        },
+        "extracto": {
+          "id": "p16",
+          "texto": "El acceso y conexión a los servicios web del IGN y del CNIG serán gratuitos. El acceso y descarga de los ficheros de productos digitales a través del Centro de Descargas del CNIG será igualmente gratuito.",
+          "p": 0.47,
+          "confidence": 0.45
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1229,
+        "jev_ms": 97
+      },
+      "usage": {
+        "input_tokens": 6678
+      }
+    },
+    {
+      "id": "BOE-A-2026-27415",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Universidad a Distancia de Madrid, por la que se publican planes de estudios de Graduado o Graduada.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27415",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27415.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27415",
+      "rango": "Resolución",
+      "materias": [
+        "Administración y Dirección de Empresas",
+        "Comunicaciones",
+        "Derecho",
+        "Educación Social",
+        "Historia",
+        "Ingenieros en Informática",
+        "Matemáticas",
+        "Planes de estudios",
+        "Relaciones Diplomáticas",
+        "Turismo",
+        "Universidad a Distancia de Madrid"
+      ],
+      "truncated": true,
+      "totalParagraphs": 141,
+      "totalChars": 26019,
+      "analysis": {
+        "relevancia": {
+          "score": 1.15,
+          "confidence": 0.69,
+          "probabilities": {
+            "0": 0.08,
+            "1": 0.69,
+            "2": 0.23,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.98,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado, de conformidad con lo dispuesto por el artículo 8.3 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, así como por el artículo 27.4 del Real Decreto 822/2021, de 28 de septiembre, ha resuelto publicar los planes de estudios conducentes a la obtención de los títulos oficiales relacionados a continuación:",
+          "p": 0.61,
+          "confidence": 0.6
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 141,
+        "jev_ms": 143
+      },
+      "usage": {
+        "input_tokens": 10146
+      }
+    },
+    {
+      "id": "BOE-A-2026-27405",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Impacto ambiental",
+      "titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Actuaciones de ampliación y mejora de plataforma y electrificación en la línea convencional Murcia mercancías-Águilas, tramo Pulpí-Águilas».",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27405.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27405",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 343,
+      "totalChars": 115957,
+      "analysis": {
+        "relevancia": {
+          "score": 1.1,
+          "confidence": 0.83,
+          "probabilities": {
+            "0": 0.04,
+            "1": 0.83,
+            "2": 0.13,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.81
+          },
+          {
+            "id": "transporte-y-trafico",
+            "p": 0.7
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.06,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.21,
+          "transporte-y-trafico": 0.7,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.81
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "La presente evaluación ambiental se realiza sobre la documentación presentada por el promotor para el proyecto «Actuaciones de ampliación y mejora de plataforma y electrificación en la línea convencional Murcia Mercancías-Águilas, tramo Pulpí-Águilas» y se pronuncia sobre los impactos asociados al mismo analizados por el promotor, así como los efectos sobre los factores ambientales derivados de la vulnerabilidad del proyecto ante accidentes graves o catástrofes naturales. Se incluye, asimismo, el proceso de participación pública y consultas.",
+          "p": 0.23,
+          "confidence": 0.21
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 272,
+        "jev_ms": 77
+      },
+      "usage": {
+        "input_tokens": 9581
+      }
+    },
+    {
+      "id": "BOE-A-2026-27362",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Escala de Técnicos Facultativos Superiores de Organismos Autónomos del Ministerio de Medio Ambiente",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Técnicos Facultativos Superiores de Organismos Autónomos del Ministerio de Medio Ambiente.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27362",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27362.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27362",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 682,
+      "totalChars": 157827,
+      "analysis": {
+        "relevancia": {
+          "score": 1.05,
+          "confidence": 0.95,
+          "probabilities": {
+            "0": 0,
+            "1": 0.95,
+            "2": 0.05,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.64
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.16,
+          "pensiones-y-seguridad-social": 0.13,
+          "sanidad": 0.07,
+          "educacion": 0.37,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.64,
+          "justicia-y-derechos": 0.21,
+          "medio-ambiente-y-energia": 0.31
+        },
+        "extracto": {
+          "id": "p15",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 113 plazas de acceso libre y 26 por promoción interna en la Escala de Técnicos Facultativos Superiores de Organismos Autónomos del Ministerio de Medio Ambiente, código 5900.",
+          "p": 0.65,
+          "confidence": 0.64
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 357,
+        "jev_ms": 75
+      },
+      "usage": {
+        "input_tokens": 9491
+      }
+    },
+    {
+      "id": "BOE-A-2026-27358",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "epigrafe": "Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Agricultura, Pesca y Alimentación",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Agricultura, Pesca y Alimentación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27358",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27358.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27358",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 761,
+      "totalChars": 138931,
+      "analysis": {
+        "relevancia": {
+          "score": 1.04,
+          "confidence": 0.96,
+          "probabilities": {
+            "0": 0,
+            "1": 0.96,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.82
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.75
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.82,
+          "pensiones-y-seguridad-social": 0.23,
+          "sanidad": 0.09,
+          "educacion": 0.52,
+          "ayudas-y-subvenciones": 0.17,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.47,
+          "extranjeria": 0.75,
+          "justicia-y-derechos": 0.42,
+          "medio-ambiente-y-energia": 0.4
+        },
+        "extracto": {
+          "id": "p11",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 45 plazas de acceso libre, y 20 por promoción interna, en la Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Agricultura, Pesca y Alimentación, código 5014.",
+          "p": 0.56,
+          "confidence": 0.55
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 280,
+        "jev_ms": 96
+      },
+      "usage": {
+        "input_tokens": 9544
+      }
+    },
+    {
+      "id": "BOE-A-2026-27363",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Medio Ambiente",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Medio Ambiente.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27363",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27363.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27363",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 474,
+      "totalChars": 117674,
+      "analysis": {
+        "relevancia": {
+          "score": 1.04,
+          "confidence": 0.96,
+          "probabilities": {
+            "0": 0,
+            "1": 0.96,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.63
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.16,
+          "pensiones-y-seguridad-social": 0.15,
+          "sanidad": 0.05,
+          "educacion": 0.5,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.63,
+          "justicia-y-derechos": 0.23,
+          "medio-ambiente-y-energia": 0.18
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "La Subsecretaría para la Transición Ecológica y el Reto Demográfico, en uso de las competencias que le están atribuidas en el artículo 63 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, previo informe favorable de la Dirección General de la Función Pública, acuerda convocar el proceso selectivo para el ingreso por el sistema general de acceso libre y promoción interna en la Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Medio Ambiente.",
+          "p": 0.51,
+          "confidence": 0.5
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 112,
+        "jev_ms": 76
+      },
+      "usage": {
+        "input_tokens": 9516
+      }
+    },
+    {
+      "id": "BOE-A-2026-27365",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "epigrafe": "Cuerpo Superior de Actuarios, Estadísticos y Economistas de la Administración de la Seguridad Social",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para el ingreso, por el sistema general de acceso libre, en el Cuerpo Superior de Actuarios, Estadísticos y Economistas de la Administración de la Seguridad Social.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27365",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27365.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27365",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 529,
+      "totalChars": 109102,
+      "analysis": {
+        "relevancia": {
+          "score": 1.04,
+          "confidence": 0.96,
+          "probabilities": {
+            "0": 0,
+            "1": 0.96,
+            "2": 0.04,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.83
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.75
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.83,
+          "pensiones-y-seguridad-social": 0.33,
+          "sanidad": 0.07,
+          "educacion": 0.55,
+          "ayudas-y-subvenciones": 0.27,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.75,
+          "justicia-y-derechos": 0.47,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p10",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 11 plazas de acceso libre, en el Cuerpo Superior de Actuarios, Estadísticos y Economistas de la Administración de la Seguridad Social, código 1601.",
+          "p": 0.59,
+          "confidence": 0.58
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 116,
+        "jev_ms": 95
+      },
+      "usage": {
+        "input_tokens": 9196
+      }
+    },
+    {
+      "id": "BOE-A-2026-27364",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "epigrafe": "Cuerpo de Gestión de la Administración de la Seguridad Social",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Gestión de la Administración de la Seguridad Social, especialidad Auditoría y Contabilidad.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27364",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27364.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27364",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 398,
+      "totalChars": 95821,
+      "analysis": {
+        "relevancia": {
+          "score": 1.03,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0,
+            "1": 0.97,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.76
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.73
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.76,
+          "pensiones-y-seguridad-social": 0.4,
+          "sanidad": 0.09,
+          "educacion": 0.54,
+          "ayudas-y-subvenciones": 0.21,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.73,
+          "justicia-y-derechos": 0.4,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p15",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 89 plazas de acceso libre, y 24 por promoción interna, en el Cuerpo de Gestión de la Administración de la Seguridad Social, especialidad auditoría y contabilidad, código 1610I.",
+          "p": 0.64,
+          "confidence": 0.63
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 114,
+        "jev_ms": 105
+      },
+      "usage": {
+        "input_tokens": 9528
+      }
+    },
+    {
+      "id": "BOE-A-2026-27366",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "epigrafe": "Cuerpo Superior de Interventores y Auditores de la Administración de la Seguridad Social",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Interventores y Auditores de la Administración de la Seguridad Social.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27366",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27366.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27366",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 561,
+      "totalChars": 124345,
+      "analysis": {
+        "relevancia": {
+          "score": 1.03,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0,
+            "1": 0.97,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.75
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.75,
+          "pensiones-y-seguridad-social": 0.36,
+          "sanidad": 0.06,
+          "educacion": 0.47,
+          "ayudas-y-subvenciones": 0.27,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.51,
+          "justicia-y-derechos": 0.45,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p12",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir veintidós plazas de acceso libre, y veintiocho por promoción interna, en el Cuerpo Superior de Interventores y Auditores de la Administración de la Seguridad Social, código 1603.",
+          "p": 0.54,
+          "confidence": 0.53
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 190,
+        "jev_ms": 111
+      },
+      "usage": {
+        "input_tokens": 9411
+      }
+    },
+    {
+      "id": "BOE-A-2026-27367",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "epigrafe": "Cuerpo Superior de Letrados de la Administración de la Seguridad Social",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Superior de Letrados de la Administración de la Seguridad Social.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27367",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27367.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27367",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 628,
+      "totalChars": 127831,
+      "analysis": {
+        "relevancia": {
+          "score": 1.03,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0,
+            "1": 0.97,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.83
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.83,
+          "pensiones-y-seguridad-social": 0.35,
+          "sanidad": 0.07,
+          "educacion": 0.51,
+          "ayudas-y-subvenciones": 0.24,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.46,
+          "justicia-y-derechos": 0.49,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p10",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 45 plazas de acceso libre, en el Cuerpo Superior de Letrados de la Administración de la Seguridad Social, código 1600.",
+          "p": 0.69,
+          "confidence": 0.68
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 125,
+        "jev_ms": 71
+      },
+      "usage": {
+        "input_tokens": 9218
+      }
+    },
+    {
+      "id": "BOE-A-2026-27348",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "epigrafe": "Cuerpo de Traductores e Intérpretes del Estado",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Traductores e Intérpretes del Estado.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27348",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27348.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27348",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 308,
+      "totalChars": 85529,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.98,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.85
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.71
+          },
+          {
+            "id": "educacion",
+            "p": 0.61
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.85,
+          "pensiones-y-seguridad-social": 0.27,
+          "sanidad": 0.06,
+          "educacion": 0.61,
+          "ayudas-y-subvenciones": 0.27,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.71,
+          "justicia-y-derechos": 0.4,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Esta Subsecretaría, en uso de las competencias que se le atribuyen en el artículo 63 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, previo informe favorable de la Dirección General de la Función Pública, acuerda convocar el proceso selectivo para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Traductores e Intérpretes del Estado.",
+          "p": 0.63,
+          "confidence": 0.62
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 766,
+        "jev_ms": 212
+      },
+      "usage": {
+        "input_tokens": 9280
+      }
+    },
+    {
+      "id": "BOE-A-2026-27356",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "epigrafe": "Cuerpo de Ingenieros Navales",
+      "titulo": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Ingenieros Navales.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27356",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27356.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27356",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 433,
+      "totalChars": 92465,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.98,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.82
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.77
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.82,
+          "pensiones-y-seguridad-social": 0.22,
+          "sanidad": 0.06,
+          "educacion": 0.52,
+          "ayudas-y-subvenciones": 0.26,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.11,
+          "extranjeria": 0.77,
+          "justicia-y-derechos": 0.42,
+          "medio-ambiente-y-energia": 0.03
+        },
+        "extracto": {
+          "id": "p12",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 15 plazas de acceso libre en el Cuerpo de Ingenieros Navales, código 1402.",
+          "p": 0.62,
+          "confidence": 0.61
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 191,
+        "jev_ms": 73
+      },
+      "usage": {
+        "input_tokens": 9191
+      }
+    },
+    {
+      "id": "BOE-A-2026-27359",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Cuerpo de Ingenieros de Minas del Estado",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Ingenieros de Minas del Estado.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27359",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27359.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27359",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 440,
+      "totalChars": 109142,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.98,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.83
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.73
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.83,
+          "pensiones-y-seguridad-social": 0.21,
+          "sanidad": 0.06,
+          "educacion": 0.59,
+          "ayudas-y-subvenciones": 0.29,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.73,
+          "justicia-y-derechos": 0.37,
+          "medio-ambiente-y-energia": 0.1
+        },
+        "extracto": {
+          "id": "p9",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 12 plazas de acceso libre en el Cuerpo de Ingenieros de Minas del Estado, código 0701.",
+          "p": 0.59,
+          "confidence": 0.58
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 352,
+        "jev_ms": 76
+      },
+      "usage": {
+        "input_tokens": 9097
+      }
+    },
+    {
+      "id": "BOE-A-2026-27360",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Cuerpo de Ingenieros de Montes del Estado",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Ingenieros de Montes del Estado.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27360",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27360.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27360",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 500,
+      "totalChars": 115818,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.98,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.8
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.72
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.8,
+          "pensiones-y-seguridad-social": 0.25,
+          "sanidad": 0.07,
+          "educacion": 0.53,
+          "ayudas-y-subvenciones": 0.25,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.72,
+          "justicia-y-derechos": 0.42,
+          "medio-ambiente-y-energia": 0.3
+        },
+        "extracto": {
+          "id": "p15",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 34 plazas de acceso libre y 2 por promoción interna en el Cuerpo de Ingenieros de Montes del Estado, código 0101.",
+          "p": 0.58,
+          "confidence": 0.57
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 110,
+        "jev_ms": 101
+      },
+      "usage": {
+        "input_tokens": 9420
+      }
+    },
+    {
+      "id": "BOE-A-2026-27361",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "epigrafe": "Cuerpo de Ingenieros Técnicos Forestales",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Ingenieros Técnicos Forestales.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27361",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27361.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27361",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 362,
+      "totalChars": 89664,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0,
+            "1": 0.98,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.82
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.7
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.82,
+          "pensiones-y-seguridad-social": 0.23,
+          "sanidad": 0.06,
+          "educacion": 0.52,
+          "ayudas-y-subvenciones": 0.16,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.7,
+          "justicia-y-derechos": 0.38,
+          "medio-ambiente-y-energia": 0.26
+        },
+        "extracto": {
+          "id": "p11",
+          "texto": "2.2 En concreto, se convoca proceso selectivo para cubrir 39 plazas de acceso libre y 12 por promoción interna en el Cuerpo de Ingenieros Técnicos Forestales, código 0113.",
+          "p": 0.56,
+          "confidence": 0.55
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 117,
+        "jev_ms": 167
+      },
+      "usage": {
+        "input_tokens": 9389
+      }
+    },
+    {
+      "id": "BOE-A-2026-27412",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "epigrafe": "Sector energético",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen y publican, a los efectos de lo dispuesto en el artículo 34 del Real Decreto-ley 6/2000, de 23 de junio, las relaciones de operadores principales en los sectores energéticos.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27412",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27412.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27412",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 33,
+      "totalChars": 4498,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.6,
+          "probabilities": {
+            "0": 0.19,
+            "1": 0.67,
+            "2": 0.07,
+            "3": 0.07
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.8
+          },
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.61
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.8,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.61
+        },
+        "extracto": {
+          "id": "p6",
+          "texto": "«Establecer y hacer pública la siguiente relación de operadores principales en los mercados energéticos de electricidad, gas natural, carburantes y gases licuados del petróleo, de conformidad con lo dispuesto en el artículo 34 del Real Decreto-ley 6/2000, de 23 de junio, de Medidas Urgentes de Intensificación de la Competencia en Mercados de Bienes y Servicios, y en el artículo 3.1 del Reglamento del procedimiento de autorización previsto en dicho artículo 34 del Real Decreto-ley 6/2000, aprobado mediante el Real Decreto 1232/2001, de 12 de noviembre, de acuerdo con los datos relativos al año 2025 que obran en poder de esta comisión:",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 55
+      },
+      "usage": {
+        "input_tokens": 4366
+      }
+    },
+    {
+      "id": "BOE-A-2026-27416",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Universidad a Distancia de Madrid, por la que se publican planes de estudios de Máster Universitario.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27416",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27416.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27416",
+      "rango": "Resolución",
+      "materias": [
+        "Administración y Dirección de Empresas",
+        "Asistencia social",
+        "Ciencias Sociales y Jurídicas",
+        "Contabilidad",
+        "Criminología",
+        "Defensa",
+        "Energía",
+        "Inteligencia artificial",
+        "Investigación y Técnicas de Mercado",
+        "Logopedia",
+        "Planes de estudios",
+        "Psicología",
+        "Sistema financiero",
+        "Suministros",
+        "Universidad a Distancia de Madrid"
+      ],
+      "truncated": true,
+      "totalParagraphs": 482,
+      "totalChars": 30976,
+      "analysis": {
+        "relevancia": {
+          "score": 1.02,
+          "confidence": 0.74,
+          "probabilities": {
+            "0": 0.12,
+            "1": 0.74,
+            "2": 0.14,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.09,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.09,
+          "sanidad": 0.09,
+          "educacion": 0.98,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.12,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.13,
+          "medio-ambiente-y-energia": 0.36
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Este Rectorado, de conformidad con lo dispuesto por el artículo 8.3 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, así como por el artículo 27.4 del Real Decreto 822/2021, de 28 de septiembre, ha resuelto publicar los planes de estudios conducentes a la obtención de los títulos oficiales relacionados a continuación:",
+          "p": 0.69,
+          "confidence": 0.68
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 137,
+        "jev_ms": 143
+      },
+      "usage": {
+        "input_tokens": 11024
+      }
+    },
+    {
+      "id": "BOE-A-2026-27349",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Personal laboral",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, como personal laboral fijo de los Grupos Profesionales 1, 2, 3 y 4 de Patrimonio Nacional.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27349",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27349.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27349",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 18,
+      "totalChars": 3903,
+      "analysis": {
+        "relevancia": {
+          "score": 1.01,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.97,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.02,
+          "educacion": 0.06,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.12,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.09,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p6",
+          "texto": "Convocar el proceso selectivo para el ingreso, mediante turno libre, como personal laboral fijo de los grupos profesionales 1, 2, 3 y 4 de Patrimonio Nacional.",
+          "p": 0.95,
+          "confidence": 0.94
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 607,
+        "jev_ms": 106
+      },
+      "usage": {
+        "input_tokens": 3914
+      }
+    },
+    {
+      "id": "BOE-A-2026-27353",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Personal funcionario. Concursos",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 2 de diciembre de 2026, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27353",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27353.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27353",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 35,
+      "totalChars": 3740,
+      "analysis": {
+        "relevancia": {
+          "score": 1.01,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.97,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.04,
+          "educacion": 0.22,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.98,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.05,
+          "justicia-y-derechos": 0.06,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "Por Resolución de 2 de diciembre de 2026 (BOE núm. 307 de 11 de diciembre), se convocó concurso específico para la provisión de puestos de trabajo en el Ministerio del Interior. Advertidos errores en la Resolución de 2 de diciembre de 2026 (BOE núm. 307 de 11 de diciembre), por la que se convoca concurso general para la provisión de puestos de trabajo, se procede a efectuar las siguientes rectificaciones:",
+          "p": 0.86,
+          "confidence": 0.85
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.25
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 833,
+        "jev_ms": 80
+      },
+      "usage": {
+        "input_tokens": 4305
+      }
+    },
+    {
+      "id": "BOE-A-2026-27354",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Personal funcionario. Concursos",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 2 de diciembre de 2026, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27354",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27354.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27354",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 86,
+      "totalChars": 10097,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.03,
+          "educacion": 0.2,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.98,
+          "consumo-y-empresas": 0.1,
+          "transporte-y-trafico": 0.04,
+          "extranjeria": 0.05,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "Por Resolución de 2 de diciembre de 2026 («Boletín Oficial del Estado» núm. 308, de 12 de diciembre), se convocó concurso específico para la provisión de puestos de trabajo en el Ministerio del Interior. Advertidos errores en la Resolución de 2 de diciembre de 2026 («Boletín Oficial del Estado» núm. 308, de 12 de diciembre), por la que se convoca concurso específico para la provisión de puestos de trabajo, se procede a efectuar las siguientes rectificaciones:",
+          "p": 0.84,
+          "confidence": 0.84
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.25
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 101,
+        "jev_ms": 80
+      },
+      "usage": {
+        "input_tokens": 7619
+      }
+    },
+    {
+      "id": "BOE-A-2026-27371",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Huelva, referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27371",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27371.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27371",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 11,
+      "totalChars": 1841,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.98,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.04,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.03,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p9",
+          "texto": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+          "p": 0.46,
+          "confidence": 0.41
+        },
+        "oposicion": {
+          "nueva": 0.95,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 65
+      },
+      "usage": {
+        "input_tokens": 3195
+      }
+    },
+    {
+      "id": "BOE-A-2026-27372",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 16 de diciembre de 2026, del Ayuntamiento de Ses Salines (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27372",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27372.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27372",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 763,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.11,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.1,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Dos plazas de Policia Local, pertenecientes a la escala de Administración Especial, subescala Servicios Especiales y clase Policía Local y sus Auxiliares, por el sistema de oposición, en turno libre.",
+          "p": 0.89,
+          "confidence": 0.85
+        },
+        "oposicion": {
+          "nueva": 0.94,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1145,
+        "jev_ms": 48
+      },
+      "usage": {
+        "input_tokens": 2770
+      }
+    },
+    {
+      "id": "BOE-A-2026-27373",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Torrelavega (Cantabria), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27373",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27373.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27373",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 797,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Dos plazas de Auxiliar Administrativo/a de la plantilla de personal laboral fijo, por el sistema de oposición, en turno libre.",
+          "p": 0.55,
+          "confidence": 0.44
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 98,
+        "jev_ms": 38
+      },
+      "usage": {
+        "input_tokens": 2795
+      }
+    },
+    {
+      "id": "BOE-A-2026-27384",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Universidad de Oviedo, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala de Auxiliares Administrativos.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27384",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27384.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27384",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 149,
+      "totalChars": 33282,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.94
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.49,
+          "pensiones-y-seguridad-social": 0.18,
+          "sanidad": 0.05,
+          "educacion": 0.94,
+          "ayudas-y-subvenciones": 0.07,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.2,
+          "justicia-y-derechos": 0.48,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "1.1 Se convocan pruebas selectivas para el acceso, por el sistema general de acceso libre, a veinte plazas de la Escala de Auxiliares Administrativos de la Universidad de Oviedo, grupo C –subgrupo C2–, por el sistema general de acceso libre.",
+          "p": 0.7,
+          "confidence": 0.69
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 99,
+        "jev_ms": 92
+      },
+      "usage": {
+        "input_tokens": 9201
+      }
+    },
+    {
+      "id": "BOE-A-2026-27388",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Málaga, por la que se convocan pruebas selectivas para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos/as Auxiliares de Biblioteca.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27388",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27388.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27388",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 165,
+      "totalChars": 47103,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "educacion",
+            "p": 0.96
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.82
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.66
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.82,
+          "pensiones-y-seguridad-social": 0.45,
+          "sanidad": 0.04,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.27,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.12,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.66,
+          "justicia-y-derechos": 0.34,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "1.1 Número de plazas convocadas. Se convocan pruebas selectivas para cubrir 11 plazas de personal funcionario de la Escala de Técnicos/as Auxiliares de Biblioteca de esta Universidad, grupo C, subgrupo C1, por el sistema de acceso libre. Mediante resolución rectoral podrá ampliarse el número de plazas inicialmente convocadas, una vez recibida la autorización para la convocatoria de plazas de Personal Técnico, de Gestión y de Administración y Servicios, en ejecución de la Oferta de Empleo Público de 2026, en el intervalo que medie entre la publicación de la convocatoria hasta la resolución definitiva del proceso selectivo, sin implicar un nuevo plazo de presentación de solicitudes, en 19 plazas más, ascendiendo a un total de 30 plazas.",
+          "p": 0.59,
+          "confidence": 0.58
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 98,
+        "jev_ms": 71
+      },
+      "usage": {
+        "input_tokens": 8882
+      }
+    },
+    {
+      "id": "BOE-A-2026-27389",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Málaga, por la que se convocan pruebas selectivas para ingreso, por el sistema general de acceso libre, en la Escala Administrativa.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27389",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27389.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27389",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 164,
+      "totalChars": 53821,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "educacion",
+            "p": 0.97
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.81
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.64
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.81,
+          "pensiones-y-seguridad-social": 0.43,
+          "sanidad": 0.05,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.29,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.11,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.64,
+          "justicia-y-derechos": 0.23,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "1.1 Número de plazas convocadas. Se convocan pruebas selectivas para cubrir 50 plazas de personal funcionario de la Escala Administrativa de esta Universidad, grupo C, subgrupo C1, por el sistema de acceso libre. Mediante resolución rectoral podrá ampliarse el número de plazas inicialmente convocadas, una vez recibida la autorización para la convocatoria de plazas de Personal Técnico, de Gestión y de Administración y Servicios, en ejecución de la Oferta de Empleo Público de 2026, en el intervalo que medie entre la publicación de la convocatoria hasta la resolución definitiva del proceso selectivo, sin implicar un nuevo plazo de presentación de solicitudes, en 21 plazas más, ascendiendo a un total de 71 plazas.",
+          "p": 0.68,
+          "confidence": 0.67
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 100,
+        "jev_ms": 95
+      },
+      "usage": {
+        "input_tokens": 8788
+      }
+    },
+    {
+      "id": "BOE-A-2026-27396",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Subvenciones",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se modifica la de 10 de febrero de 2023, por la que se aprueban las bases reguladoras de concesión de subvenciones en especie para la rehabilitación de locales comerciales en el casco histórico de Toledo.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27396",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27396.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27396",
+      "rango": "Resolución",
+      "materias": [
+        "Ayudas",
+        "Locales de negocio",
+        "Monumentos y Conjuntos Histórico Artísticos",
+        "Obras",
+        "Subvenciones",
+        "Toledo"
+      ],
+      "truncated": false,
+      "totalParagraphs": 61,
+      "totalChars": 11752,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.98,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "ayudas-y-subvenciones",
+            "p": 0.97
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.89
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.16,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.46,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.97,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.89,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.06,
+          "medio-ambiente-y-energia": 0.08
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "El Consejo de Administración del Consorcio de la Ciudad de Toledo, en sesión de fecha 15 de diciembre de 2026, ha acordado la delegación de competencias en materia de concesión de subvenciones en especie en la Comisión Ejecutiva y en el Gerente del Consorcio de la Ciudad de Toledo, en función de la cuantía de la subvención. Procede, en consecuencia, adecuar el contenido del artículo 17.1 de las bases reguladoras a la nueva distribución competencial acordada.",
+          "p": 0.41,
+          "confidence": 0.4
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 110,
+        "jev_ms": 72
+      },
+      "usage": {
+        "input_tokens": 6893
+      }
+    },
+    {
+      "id": "BOE-A-2026-27403",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "epigrafe": "Pesca marítima",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Pesca, por la que se actualiza el censo de buques autorizados a ejercer la pesca, en la modalidad de arrastre de fondo de la reserva de pesca de la Isla de Alborán.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27403",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27403.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27403",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 15,
+      "totalChars": 2130,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.97
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.72
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.01,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.72,
+          "transporte-y-trafico": 0.06,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.13,
+          "medio-ambiente-y-energia": 0.97
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "Publicar, como anexo I a la presente resolución, el censo actualizado de embarcaciones autorizadas a faenar en la modalidad de arrastre en aguas de la reserva marina a que se refiere la Orden de 8 de septiembre de 1998.",
+          "p": 0.71,
+          "confidence": 0.65
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 104,
+        "jev_ms": 63
+      },
+      "usage": {
+        "input_tokens": 3329
+      }
+    },
+    {
+      "id": "BOE-A-2026-27404",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "epigrafe": "Pesca marítima",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Pesca, por la que se actualiza el censo de embarcaciones autorizadas a ejercer la pesca marítima profesional en la reserva marina de interés pesquero Isla Dragonera.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27404",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27404.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27404",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 15,
+      "totalChars": 2165,
+      "analysis": {
+        "relevancia": {
+          "score": 1,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.97
+          },
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.74
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.08,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.74,
+          "transporte-y-trafico": 0.12,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.13,
+          "medio-ambiente-y-energia": 0.97
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Publicar, como anexo I a la presente resolución, el censo actualizado de embarcaciones autorizadas a faenar en la modalidad de artes menores en aguas de la reserva marina a que se refiere la Orden APA/1024/2020, de 27 de octubre.",
+          "p": 0.78,
+          "confidence": 0.73
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 98,
+        "jev_ms": 59
+      },
+      "usage": {
+        "input_tokens": 3344
+      }
+    },
+    {
+      "id": "BOE-A-2026-27350",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "epigrafe": "Personal laboral",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por promoción interna, como personal laboral fijo de los Grupos Profesionales 1, 3 y 4 de Patrimonio Nacional.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27350",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27350.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27350",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 18,
+      "totalChars": 3840,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.02,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.1,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.07,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p6",
+          "texto": "Convocar el proceso selectivo para el ingreso, mediante promoción interna, como personal laboral fijo de los grupos profesionales 1, 3 y 4 de Patrimonio Nacional.",
+          "p": 0.95,
+          "confidence": 0.94
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.03
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 695,
+        "jev_ms": 87
+      },
+      "usage": {
+        "input_tokens": 3893
+      }
+    },
+    {
+      "id": "BOE-A-2026-27351",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Cuerpo de Profesores Químicos de Laboratorio de Aduanas",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se publica la relación de personas que han aprobado en la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Profesores Químicos de Laboratorio de Aduanas, convocado por Resolución de 22 de diciembre de 2025.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27351",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27351.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27351",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 23,
+      "totalChars": 5332,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.79
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.05,
+          "pensiones-y-seguridad-social": 0.05,
+          "sanidad": 0.02,
+          "educacion": 0.79,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.14,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Hacer pública, de conformidad con lo dispuesto en el artículo 22 del Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al Servicio de la Administración del Estado y de Provisión de Puestos de Trabajo y Promoción Profesional de los Funcionarios Civiles de la Administración del Estado, la relación de personas aspirantes que han superado la fase de oposición del referido proceso selectivo, por el orden de puntuación obtenida y que figuran como anexo I de esta resolución.",
+          "p": 0.83,
+          "confidence": 0.81
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 678,
+        "jev_ms": 72
+      },
+      "usage": {
+        "input_tokens": 4388
+      }
+    },
+    {
+      "id": "BOE-A-2026-27352",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Personal laboral",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Barcelona, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27352",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27352.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27352",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 264,
+      "totalChars": 49369,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.75
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.2,
+          "sanidad": 0.07,
+          "educacion": 0.27,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.14,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.75,
+          "justicia-y-derechos": 0.45,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p17",
+          "texto": "La presente convocatoria tiene por objeto regular los procesos selectivos para cubrir, mediante el sistema general de acceso libre, las plazas de un/a Jefe/a de Comunicación de Eventos Propios y un/a Administrativo/a de Producción y Eventos, en el Consorcio de la Zona Franca de Barcelona, mediante contrato de duración indefinida.",
+          "p": 0.54,
+          "confidence": 0.53
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1003,
+        "jev_ms": 83
+      },
+      "usage": {
+        "input_tokens": 9359
+      }
+    },
+    {
+      "id": "BOE-A-2026-27368",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "epigrafe": "Cuerpo Superior de Técnicos de la Administración de la Seguridad Social",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Técnicos de la Administración de la Seguridad Social, convocado por Resolución de 22 de diciembre de 2025.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27368",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27368.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27368",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 30,
+      "totalChars": 5403,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.22,
+          "sanidad": 0.13,
+          "educacion": 0.24,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.12,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Hacer pública, como anexo I a esta resolución, la relación definitiva de aspirantes que han superado la fase de oposición por orden de puntuación obtenida que figura en el mismo.",
+          "p": 0.9,
+          "confidence": 0.89
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.95
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 103,
+        "jev_ms": 61
+      },
+      "usage": {
+        "input_tokens": 4579
+      }
+    },
+    {
+      "id": "BOE-A-2026-27374",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Gibraleón (Huelva), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27374",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27374.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27374",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 7,
+      "totalChars": 1101,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.05,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Arquitecto/a, perteneciente a la escala de Administración Especial, subescala Técnica, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.76,
+          "confidence": 0.71
+        },
+        "oposicion": {
+          "nueva": 0.53,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 104,
+        "jev_ms": 60
+      },
+      "usage": {
+        "input_tokens": 2939
+      }
+    },
+    {
+      "id": "BOE-A-2026-27376",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Lalín (Pontevedra), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27376",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27376.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27376",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 694,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Recepcionista, perteneciente a la escala de Administración Especial, subescala Subalterna, por el sistema de oposición, en turno libre.",
+          "p": 0.87,
+          "confidence": 0.83
+        },
+        "oposicion": {
+          "nueva": 0.96,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 64
+      },
+      "usage": {
+        "input_tokens": 2751
+      }
+    },
+    {
+      "id": "BOE-A-2026-27377",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Daya Nueva (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27377",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27377.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27377",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 878,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.05,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.1,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Arquitecto/a Técnico/a, perteneciente a la escala de Administración Especial, subescala Técnica y clase Media, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.58,
+          "confidence": 0.47
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1125,
+        "jev_ms": 54
+      },
+      "usage": {
+        "input_tokens": 2829
+      }
+    },
+    {
+      "id": "BOE-A-2026-27378",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Cuevas del Campo (Granada), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27378",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27378.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27378",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 915,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.34
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Tecnico/a de Medio ambiente, perteneciente a la escala de Administración General, subescala Técnica y clase Superior, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.78,
+          "confidence": 0.74
+        },
+        "oposicion": {
+          "nueva": 0.73,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1138,
+        "jev_ms": 60
+      },
+      "usage": {
+        "input_tokens": 2845
+      }
+    },
+    {
+      "id": "BOE-A-2026-27379",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de L'Eliana (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27379",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27379.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27379",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 730,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.94
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.94,
+          "ayudas-y-subvenciones": 0.07,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Profesor/a de valenciano, perteneciente a la escala de Administración Especial, subescala Técnica, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.88,
+          "confidence": 0.84
+        },
+        "oposicion": {
+          "nueva": 0.96,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 82,
+        "jev_ms": 50
+      },
+      "usage": {
+        "input_tokens": 2770
+      }
+    },
+    {
+      "id": "BOE-A-2026-27381",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Cuerpos docentes universitarios",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Almería, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27381",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27381.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27381",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 188,
+      "totalChars": 35165,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.97,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.99
+          },
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.69
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.64
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.69,
+          "pensiones-y-seguridad-social": 0.12,
+          "sanidad": 0.04,
+          "educacion": 0.99,
+          "ayudas-y-subvenciones": 0.16,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.06,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.64,
+          "justicia-y-derechos": 0.19,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "De conformidad con lo dispuesto en la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el Real Decreto 678/2023, de 18 de julio, por el que se regula la acreditación estatal para el acceso a los cuerpos docentes universitarios y el régimen de los concursos de acceso a plazas de dichos cuerpos; en los Estatutos de la Universidad de Almería, aprobados por Decreto 225/2018, de 18 de diciembre y en el Reglamento de la Universidad de Almería que regula el procedimiento de los concursos de acceso a los cuerpos docentes universitarios, aprobado por acuerdo del Consejo de Gobierno de 21 de marzo de 2024, así como lo dispuesto en la Orden, de 6 de noviembre de 2024, de la Consejería de Universidad, Investigación e Innovación de la Junta de Andalucía, por la que se autoriza a la Universidad de Almería para la convocatoria de plazas de cuerpos docentes universitarios en ejecución de la oferta de empleo público del personal docente e investigador para el año 2024 (corrección de errores publicada en el «Boletín Oficial de la Junta de Andalucía» de fecha 22 de octubre de 2024 y que modifica la Resolución de 1 de octubre de 2024) y en la Orden de 23 de julio de 2025, de la Consejería de Universidad, Investigación e Innovación de la Junta de Andalucía, por la que se autoriza a la Universidad de Almería para la convocatoria de plazas de Personal Docente e Investigador, en ejecución de la Oferta de Empleo Público de 2025, este Rectorado, en virtud de las atribuciones conferidas por los Estatutos de la Universidad de Almería, aprobados por Decreto 225/2018, de 18 de diciembre, ha resuelto convocar a concurso las plazas que se relacionan en el anexo I de la presente resolución, destinadas a Personal Investigador Doctor que haya finalizado el Programa Ramón y Cajal o Consolidación Investigadora y obtenido el certificado I3 o R3.",
+          "p": 0.9,
+          "confidence": 0.9
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.89
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 99,
+        "jev_ms": 78
+      },
+      "usage": {
+        "input_tokens": 9226
+      }
+    },
+    {
+      "id": "BOE-A-2026-27387",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de La Rioja, por la que se publica la convocatoria de proceso selectivo para ingreso en la Escala Auxiliar de Administración.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27387",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27387.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27387",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 1237,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.09,
+          "sanidad": 0.02,
+          "educacion": 0.98,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.09,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "En el «Boletín Oficial de La Rioja» número 244, de 21 de diciembre de 2026, se han publicado de forma íntegra las bases que han de regir la convocatoria del proceso selectivo para cubrir siete plazas de la Escala Auxiliar de Administración de la Universidad de La Rioja (Grupo C, Subgrupo C2) por el sistema de concurso-oposición con el siguiente desglose por turnos:",
+          "p": 0.81,
+          "confidence": 0.72
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.96
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 99,
+        "jev_ms": 51
+      },
+      "usage": {
+        "input_tokens": 2905
+      }
+    },
+    {
+      "id": "BOE-A-2026-27390",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Málaga, por la que se convocan pruebas selectivas para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la categoría de Técnico/a Auxiliar de Servicios de Conserjería.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27390",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27390.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27390",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 160,
+      "totalChars": 46944,
+      "analysis": {
+        "relevancia": {
+          "score": 0.99,
+          "confidence": 0.99,
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.99,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 1
+          },
+          {
+            "id": "educacion",
+            "p": 0.96
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.85
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.79
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.79,
+          "pensiones-y-seguridad-social": 0.42,
+          "sanidad": 0.04,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.21,
+          "oposiciones-y-empleo-publico": 1,
+          "consumo-y-empresas": 0.11,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.85,
+          "justicia-y-derechos": 0.46,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p5",
+          "texto": "1.1 Número de plazas convocadas. Se convocan pruebas selectivas para cubrir 14 plazas vacantes y dotadas presupuestariamente, en la plantilla laboral de la Universidad de Málaga, correspondientes a la categoría profesional de Técnico Auxiliar de Servicios de Conserjería, por el sistema general de acceso libre, cuyo grupo de titulación y demás características se especifican en el anexo I de esta convocatoria. Mediante resolución rectoral se ampliará en 13 plazas el número de plazas inicialmente convocadas, hasta un total de 27, una vez recibida la autorización para la convocatoria de plazas de Personal Técnico, de Gestión y de Administración y Servicios, en ejecución de la Oferta de Empleo Público de 2026, en el intervalo que medie entre la publicación de la convocatoria hasta la resolución definitiva del proceso selectivo, sin implicar un nuevo plazo de presentación de solicitudes.",
+          "p": 0.66,
+          "confidence": 0.65
+        },
+        "oposicion": {
+          "nueva": 0.98,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 257,
+        "jev_ms": 66
+      },
+      "usage": {
+        "input_tokens": 8809
+      }
+    },
+    {
+      "id": "BOE-A-2026-27370",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Buenavista del Norte (Santa Cruz de Tenerife), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27370",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27370.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27370",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 5,
+      "totalChars": 732,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.12,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.1,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Un puesto de Policía Local, perteneciente a la escala de Administración Especial, subescala Servicios especiales y clase Policía Local y sus auxiliares.",
+          "p": 0.63,
+          "confidence": 0.54
+        },
+        "oposicion": {
+          "nueva": 0.96,
+          "libre": 0.62
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 99,
+        "jev_ms": 44
+      },
+      "usage": {
+        "input_tokens": 2772
+      }
+    },
+    {
+      "id": "BOE-A-2026-27375",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "ADMINISTRACIÓN LOCAL",
+      "epigrafe": "Personal funcionario y laboral",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de Bomberos de Castellón (Castellón/Castelló), referente a la convocatoria para proveer una plaza.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27375",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27375.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27375",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 7,
+      "totalChars": 1069,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.12,
+          "educacion": 0.06,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Una plaza de Técnico/a de recursos humanos, perteneciente a la escala de Administración Especial, subescala Técnica y clase Media, por el sistema de concurso-oposición, en turno libre.",
+          "p": 0.81,
+          "confidence": 0.78
+        },
+        "oposicion": {
+          "nueva": 0.66,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1151,
+        "jev_ms": 40
+      },
+      "usage": {
+        "input_tokens": 2933
+      }
+    },
+    {
+      "id": "BOE-A-2026-27383",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Universidad de Oviedo, por la que se convocan pruebas selectivas de acceso, por el sistema de promoción interna, a la Escala de Auxiliares Administrativos.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27383",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27383.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27383",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 150,
+      "totalChars": 30041,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.96
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.22,
+          "pensiones-y-seguridad-social": 0.16,
+          "sanidad": 0.05,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.34,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "1.1 Se convocan pruebas selectivas para el acceso por el sistema de promoción interna, a 4 plazas de la Escala de Auxiliares Administrativos de la Universidad de Oviedo, Grupo C, Subgrupo C2.",
+          "p": 0.62,
+          "confidence": 0.61
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.02
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 109,
+        "jev_ms": 84
+      },
+      "usage": {
+        "input_tokens": 9600
+      }
+    },
+    {
+      "id": "BOE-A-2026-27385",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Médico.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27385",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27385.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27385",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 192,
+      "totalChars": 31631,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "sanidad",
+            "p": 0.92
+          },
+          {
+            "id": "educacion",
+            "p": 0.87
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.07,
+          "impuestos-y-hacienda": 0.44,
+          "pensiones-y-seguridad-social": 0.09,
+          "sanidad": 0.92,
+          "educacion": 0.87,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.11,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.52,
+          "justicia-y-derechos": 0.15,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Este Rector, en ejercicio de las competencias que le están atribuidas en el artículo 50 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en relación con el artículo 3.2.j) del mismo texto legal, así como en el artículo 65 de los Estatutos de esta Universidad, aprobados por el Decreto 77/2024, de 5 de diciembre, del Principado de Asturias, resuelve convocar la cuarta y última fase del proceso de provisión de una plaza de Médico, Grupo I, con número de orden 288 en la RPT de personal laboral (286 en la anterior), con destino en la Segunda Unidad Básica de Salud del Servicio de Prevención de la Universidad de Oviedo, mediante este concurso oposición libre, con sujeción a las bases que a continuación se reproducen, que han sido elaboradas por la Gerencia, previo acuerdo con el Comité de Empresa:",
+          "p": 0.79,
+          "confidence": 0.79
+        },
+        "oposicion": {
+          "nueva": 0.96,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 102,
+        "jev_ms": 76
+      },
+      "usage": {
+        "input_tokens": 10292
+      }
+    },
+    {
+      "id": "BOE-A-2026-27386",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27386",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27386.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27386",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 190,
+      "totalChars": 28587,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "educacion",
+            "p": 0.96
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.36,
+          "pensiones-y-seguridad-social": 0.08,
+          "sanidad": 0.08,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.12,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.59,
+          "justicia-y-derechos": 0.14,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Así pues, vacante en la plantilla del personal laboral de esta Universidad, una plaza perteneciente al grupo retributivo II, con la categoría de Programador, que se encuentra incluida en la oferta de empleo público de la Universidad de Oviedo para el ejercicio 2024, aprobada mediante Acuerdo del Consejo de Gobierno de 31 de octubre de 2024, publicado en el BOPA de fecha 16 de diciembre de 2024, y siendo necesaria su provisión, este Rector, en ejercicio de las competencias que le están atribuidas en el artículo 50 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en relación con el artículo 3.2.j) del mismo texto legal, así como en el artículo 65 de los Estatutos de esta Universidad, aprobados por el Decreto 77/2024, de 5 de diciembre, del Principado de Asturias, resuelve convocar la cuarta y última fase del proceso de provisión de una plaza de Programador, Grupo II, con número de orden 196 en la RPT de personal laboral (206 de la anterior), con destino en el Servicio de Informática y Comunicaciones de la Universidad de Oviedo, mediante este concurso oposición libre, con sujeción a las bases que a continuación se reproducen, que han sido elaboradas por la Gerencia, previo acuerdo con el Comité de Empresa:",
+          "p": 0.93,
+          "confidence": 0.93
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.97
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 103,
+        "jev_ms": 90
+      },
+      "usage": {
+        "input_tokens": 10057
+      }
+    },
+    {
+      "id": "BOE-A-2026-27391",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Personal técnico, de gestión y de administración y servicios",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad de Cádiz, por la que se corrigen errores en la de 8 de octubre de 2026, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Técnica de Gestión Universitaria.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27391",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27391.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27391",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 9,
+      "totalChars": 1767,
+      "analysis": {
+        "relevancia": {
+          "score": 0.98,
+          "confidence": 0.98,
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.98,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.98
+          },
+          {
+            "id": "educacion",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.97,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.98,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.04,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p8",
+          "texto": "La determinación del número de aspirantes que han superado el proceso selectivo se realizará sumando la puntuación obtenida en los cuatro ejercicios de la fase de oposición de aquellos aspirantes que hayan superado esta fase, de acuerdo con las especificaciones anteriores, y la puntuación obtenida en la fase de concurso. En caso de empate el orden se establecerá atendiendo a la mayor calificación obtenida en la fase de oposición.»",
+          "p": 0.77,
+          "confidence": 0.71
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 95,
+        "jev_ms": 77
+      },
+      "usage": {
+        "input_tokens": 3194
+      }
+    },
+    {
+      "id": "BOE-A-2026-27380",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Cuerpos docentes universitarios",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Universidad de Granada, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27380",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27380.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27380",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 134,
+      "totalChars": 24560,
+      "analysis": {
+        "relevancia": {
+          "score": 0.97,
+          "confidence": 0.96,
+          "probabilities": {
+            "0": 0.04,
+            "1": 0.96,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.99
+          },
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "impuestos-y-hacienda",
+            "p": 0.79
+          },
+          {
+            "id": "extranjeria",
+            "p": 0.75
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.79,
+          "pensiones-y-seguridad-social": 0.27,
+          "sanidad": 0.07,
+          "educacion": 0.99,
+          "ayudas-y-subvenciones": 0.17,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.09,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.75,
+          "justicia-y-derechos": 0.48,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "El Rector, conforme al acuerdo del Consejo de Gobierno de 18 de diciembre de 2026; lo establecido en el artículo 71.2 de la LOSU, ha resuelto convocar el concurso de acceso a las plazas de promoción interna que se detallan en el anexo I de la presente resolución, dotadas en el estado de gastos del presupuesto de la Universidad de Granada.",
+          "p": 0.86,
+          "confidence": 0.86
+        },
+        "oposicion": {
+          "nueva": 0.97,
+          "libre": 0.07
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 208,
+        "jev_ms": 75
+      },
+      "usage": {
+        "input_tokens": 9070
+      }
+    },
+    {
+      "id": "BOE-A-2026-27411",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "epigrafe": "Personal investigador. Retribuciones",
+      "titulo": "Orden CNU/1393/2026, de 20 de diciembre, por la que se convoca la evaluación por los méritos investigadores o de transferencia del conocimiento del personal investigador funcionario de las escalas científicas de los Organismos Públicos de Investigación de la Administración General del Estado por la actividad realizada hasta el 31 de diciembre de 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27411",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27411.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27411",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 58,
+      "totalChars": 14196,
+      "analysis": {
+        "relevancia": {
+          "score": 0.97,
+          "confidence": 0.97,
+          "probabilities": {
+            "0": 0.03,
+            "1": 0.97,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.68
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.1,
+          "pensiones-y-seguridad-social": 0.07,
+          "sanidad": 0.03,
+          "educacion": 0.35,
+          "ayudas-y-subvenciones": 0.27,
+          "oposiciones-y-empleo-publico": 0.68,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p7",
+          "texto": "El personal investigador funcionario de las escalas científicas de los Organismos Públicos de Investigación de la Administración General del Estado podrá solicitar la evaluación por la actividad en los ámbitos de investigación, de desarrollo experimental, de dirección, de gestión o de transferencia del conocimiento realizada hasta el 31 de diciembre de 2026 en España o en el extranjero, en el sector público y en las universidades.",
+          "p": 0.57,
+          "confidence": 0.56
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 83
+      },
+      "usage": {
+        "input_tokens": 7448
+      }
+    },
+    {
+      "id": "BOE-A-2026-27355",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Personal laboral",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se modifica la de 19 de octubre de 2026, por la que se publica la relación definitiva de personas admitidas y excluidas, y se modifica la composición de órganos de selección del proceso selectivo para ingreso, por acceso libre y promoción interna, como personal laboral fijo, en los grupos profesionales M3, M2, M1, E2 y E1 sujetos al IV Convenio Colectivo Único de la Administración General del Estado, convocado por Resolución de 3 de julio de 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27355",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27355.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27355",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 12,
+      "totalChars": 2233,
+      "analysis": {
+        "relevancia": {
+          "score": 0.95,
+          "confidence": 0.95,
+          "probabilities": {
+            "0": 0.05,
+            "1": 0.95,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          },
+          {
+            "id": "sanidad",
+            "p": 0.6
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.6,
+          "educacion": 0.08,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Modificar la relación definitiva de personas admitidas y excluidas, aprobada por Resolución de 19 de octubre de 2026 de la Subsecretaría, para admitir en el proceso selectivo para el ingreso, por acceso libre y promoción interna, como personal laboral fijo en los grupos profesionales M3, M2, M1, E2 y E1 sujeto al IV Convenio Único, convocado por Resolución de 3 de julio de 2026, a la siguiente persona aspirante:",
+          "p": 0.97,
+          "confidence": 0.96
+        },
+        "oposicion": {
+          "nueva": 0.02,
+          "libre": 0.92
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 82,
+        "jev_ms": 64
+      },
+      "usage": {
+        "input_tokens": 3472
+      }
+    },
+    {
+      "id": "BOE-A-2026-27417",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Planes de estudios",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Universidad Rey Juan Carlos, por la que se publica la modificación del plan de estudios de Máster Universitario en Psicología General Sanitaria.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27417",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27417.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27417",
+      "rango": "Resolución",
+      "materias": [
+        "Planes de estudios",
+        "Psicología",
+        "Universidad Rey Juan Carlos"
+      ],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 1245,
+      "analysis": {
+        "relevancia": {
+          "score": 0.94,
+          "confidence": 0.9,
+          "probabilities": {
+            "0": 0.08,
+            "1": 0.9,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.98
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.39,
+          "educacion": 0.98,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.03,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "El plan de estudios (4. Planificación de las enseñanzas, según con lo dispuesto en los artículos 27, 30 y 32 del Real Decreto 822/2021, de 28 de septiembre) quedará estructurado conforme al anexo de la presente resolución.",
+          "p": 0.73,
+          "confidence": 0.6
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 98,
+        "jev_ms": 72
+      },
+      "usage": {
+        "input_tokens": 2916
+      }
+    },
+    {
+      "id": "BOE-A-2026-27413",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "epigrafe": "Sector energético",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen y publican, a los efectos de lo dispuesto en la disposición adicional tercera del Real Decreto-ley 6/2000, de 23 de junio, las relaciones de operadores dominantes en los sectores energéticos.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27413",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27413.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27413",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 20,
+      "totalChars": 3764,
+      "analysis": {
+        "relevancia": {
+          "score": 0.91,
+          "confidence": 0.56,
+          "probabilities": {
+            "0": 0.26,
+            "1": 0.61,
+            "2": 0.08,
+            "3": 0.05
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.77
+          },
+          {
+            "id": "medio-ambiente-y-energia",
+            "p": 0.68
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.77,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.68
+        },
+        "extracto": {
+          "id": "p7",
+          "texto": "«Establecer y hacer pública, tras acuerdo del Consejo de Reguladores del Mibel, la siguiente relación de operadores dominantes en los mercados energéticos de electricidad, gas natural, carburantes y gases licuados del petróleo, de conformidad con lo dispuesto en la disposición adicional tercera del Real Decreto-ley 6/2000, de 23 de junio, de Medidas Urgentes de Intensificación de la Competencia en Mercados de Bienes y Servicios, de acuerdo con los datos relativos al año 2025 que obran en poder de esta comisión:",
+          "p": 0.98,
+          "confidence": 0.98
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 48
+      },
+      "usage": {
+        "input_tokens": 3913
+      }
+    },
+    {
+      "id": "BOE-A-2026-27382",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "UNIVERSIDADES",
+      "epigrafe": "Cuerpos docentes universitarios",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad de Málaga, por la que se modifica la composición de la Comisión evaluadora del concurso de acceso a plazas de cuerpos docentes universitarios, convocado por Resolución de 15 de septiembre de 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27382",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27382.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27382",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 37,
+      "totalChars": 2999,
+      "analysis": {
+        "relevancia": {
+          "score": 0.9,
+          "confidence": 0.9,
+          "probabilities": {
+            "0": 0.1,
+            "1": 0.9,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.98
+          },
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.98,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.97,
+          "consumo-y-empresas": 0.03,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p4",
+          "texto": "Este Rectorado resuelve nombrar a nuevos presidentes titulares y suplentes para las Comisiones de Selección de las plazas 002TUN26 Y 026TUN26, quedando la composición de las comisiones como sigue:",
+          "p": 0.64,
+          "confidence": 0.57
+        },
+        "oposicion": {
+          "nueva": 0.03,
+          "libre": 0.76
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 102,
+        "jev_ms": 72
+      },
+      "usage": {
+        "input_tokens": 4105
+      }
+    },
+    {
+      "id": "BOE-A-2026-27397",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Asociaciones de utilidad pública",
+      "titulo": "Orden INT/1391/2026, de 16 de diciembre, por la que se declaran de utilidad pública diversas asociaciones.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27397",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27397.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27397",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 14,
+      "totalChars": 3447,
+      "analysis": {
+        "relevancia": {
+          "score": 0.88,
+          "confidence": 0.73,
+          "probabilities": {
+            "0": 0.19,
+            "1": 0.74,
+            "2": 0.06,
+            "3": 0.01
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.07,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.45,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.46,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p8",
+          "texto": "Declarar de utilidad pública las siguientes asociaciones inscritas en el Registro Nacional de Asociaciones del Ministerio del Interior:",
+          "p": 0.57,
+          "confidence": 0.52
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 101,
+        "jev_ms": 49
+      },
+      "usage": {
+        "input_tokens": 3518
+      }
+    },
+    {
+      "id": "BOE-A-2026-27408",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "epigrafe": "Ferias comerciales internacionales",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría de Estado de Comercio, por la que se aprueba el Calendario Oficial de Ferias Comerciales Internacionales del año 2027.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27408",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27408.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27408",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 6,
+      "totalChars": 830,
+      "analysis": {
+        "relevancia": {
+          "score": 0.86,
+          "confidence": 0.84,
+          "probabilities": {
+            "0": 0.15,
+            "1": 0.84,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.88
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.01,
+          "sanidad": 0.01,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.05,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.88,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.18,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "Autorizar el Calendario Oficial de Ferias Comerciales Internacionales a celebrar durante el año 2027, que figura como anexo a la presente resolución.",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 99,
+        "jev_ms": 72
+      },
+      "usage": {
+        "input_tokens": 2748
+      }
+    },
+    {
+      "id": "BOE-A-2026-27369",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+      "epigrafe": "Procedimientos de libre designación",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27369",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27369.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27369",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 16,
+      "totalChars": 3759,
+      "analysis": {
+        "relevancia": {
+          "score": 0.85,
+          "confidence": 0.85,
+          "probabilities": {
+            "0": 0.15,
+            "1": 0.85,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.99
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.02,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.99,
+          "consumo-y-empresas": 0.05,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.09,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "De conformidad con lo dispuesto en el apartado sexto del artículo 92 bis de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, así como en el artículo 46 del Real Decreto 128/2018, de 16 de marzo, por el que se regula el régimen jurídico del personal funcionario de Administración Local con habilitación de carácter nacional, y en uso de las competencias conferidas en el Real Decreto 210/2024, de 27 de febrero, por el que se establece la estructura orgánica básica del Ministerio para la Transformación Digital y de la Función Pública, esta Dirección General acuerda publicar, en extracto, la convocatoria para la provisión por el sistema de libre designación del puesto de Secretario/a General, clase 1.ª de la Diputación Provincial de Málaga, convocado por la Secretaría General de Administración Local de la Consejería de Turismo, Justicia, Desregulación y Administración Local de la Junta de Andalucía, reservado a personal funcionario de Administración Local con habilitación de carácter nacional y relacionado en el anexo, con arreglo a las siguientes bases:",
+          "p": 0.75,
+          "confidence": 0.71
+        },
+        "oposicion": {
+          "nueva": 0.74,
+          "libre": 0.02
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 94,
+        "jev_ms": 66
+      },
+      "usage": {
+        "input_tokens": 3839
+      }
+    },
+    {
+      "id": "BOE-A-2026-27398",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Torrejón de Ardoz, para la incorporación del Cuerpo de Policía Local al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27398",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27398.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27398",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 84,
+      "totalChars": 20326,
+      "analysis": {
+        "relevancia": {
+          "score": 0.85,
+          "confidence": 0.8,
+          "probabilities": {
+            "0": 0.17,
+            "1": 0.8,
+            "2": 0.03,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "justicia-y-derechos",
+            "p": 0.89
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.06,
+          "educacion": 0.13,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.89,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p36",
+          "texto": "El presente convenio tiene por objeto establecer la forma de colaboración entre la Secretaría de Estado de Seguridad y el Ayuntamiento para la adecuación de los mecanismos técnicos informáticos necesarios para que los miembros del Cuerpo de Policía Local de la entidad local que actúen en materia de violencia de género se incorporen al «Sistema de Seguimiento Integral de los casos de Violencia de Género» del Ministerio del Interior.",
+          "p": 0.89,
+          "confidence": 0.89
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 100,
+        "jev_ms": 71
+      },
+      "usage": {
+        "input_tokens": 9196
+      }
+    },
+    {
+      "id": "BOE-A-2026-27414",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "COMUNIDAD AUTÓNOMA DEL PRINCIPADO DE ASTURIAS",
+      "epigrafe": "Bienes de interés cultural",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Consejería de Cultura, Política Llingüística y Deporte, por la que se incoa expediente para la declaración de la Danza en Asturias como bien de interés cultural de carácter inmaterial.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27414",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27414.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27414",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 111,
+      "totalChars": 31122,
+      "analysis": {
+        "relevancia": {
+          "score": 0.76,
+          "confidence": 0.25,
+          "probabilities": {
+            "0": 0.43,
+            "1": 0.39,
+            "2": 0.18,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.14,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.23,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p20",
+          "texto": "Incoar expediente administrativo para declarar Bien de Interés Cultural, de carácter inmaterial, la Danza en Asturias, incluyendo la Danza del Portal de Villaviciosa, según el resumen descriptivo recogido en el anexo de esta resolución, que forma parte de la misma, y la documentación técnica obrante en el expediente.",
+          "p": 0.94,
+          "confidence": 0.94
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 100,
+        "jev_ms": 93
+      },
+      "usage": {
+        "input_tokens": 8943
+      }
+    },
+    {
+      "id": "BOE-A-2026-27395",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Recursos",
+      "titulo": "Resolución de 11 de diciembre de 2026, de la Dirección del Departamento de Recursos Humanos de la Agencia Estatal de Administración Tributaria, por la que se emplaza a las personas interesadas en el recurso 1184/2026, interpuesto ante el Tribunal de Instancia de Sevilla, Sección de lo Social, Plaza n.º 1.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27395",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27395.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27395",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 3,
+      "totalChars": 1873,
+      "analysis": {
+        "relevancia": {
+          "score": 0.54,
+          "confidence": 0.54,
+          "probabilities": {
+            "0": 0.46,
+            "1": 0.54,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.01,
+          "empleo-y-trabajo": 0.05,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.12,
+          "sanidad": 0.04,
+          "educacion": 0.04,
+          "ayudas-y-subvenciones": 0.02,
+          "oposiciones-y-empleo-publico": 0.55,
+          "consumo-y-empresas": 0.08,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.32,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p2",
+          "texto": "A tenor de lo dispuesto en el artículo 143.3 de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social, se emplaza a aquellas personas que tuvieran interés en el procedimiento, para que, si así lo desean, puedan comparecer ante el referido Tribunal para ser tenidas por parte en el proceso.",
+          "p": 0.89,
+          "confidence": 0.78
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1150,
+        "jev_ms": 89
+      },
+      "usage": {
+        "input_tokens": 2964
+      }
+    },
+    {
+      "id": "BOE-A-2026-27357",
+      "seccion": "2B",
+      "seccionNombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Procedimientos de libre designación",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Dirección de la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte, por la que se declara desierta la convocatoria de libre designación, efectuada por Resolución de 19 de octubre de 2026.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27357",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27357.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27357",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 7,
+      "totalChars": 2243,
+      "analysis": {
+        "relevancia": {
+          "score": 0.39,
+          "confidence": 0.61,
+          "probabilities": {
+            "0": 0.61,
+            "1": 0.39,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "oposiciones-y-empleo-publico",
+            "p": 0.97
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.05,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.03,
+          "oposiciones-y-empleo-publico": 0.97,
+          "consumo-y-empresas": 0.04,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p3",
+          "texto": "Esta Dirección, en uso de las atribuciones conferidas por el Real Decreto 908/2022, de 25 de octubre, por el que se aprueba el Estatuto de la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte, ha dispuesto declarar desierto el puesto de trabajo de la convocatoria de referencia según se detalla en el anexo.",
+          "p": 0.98,
+          "confidence": 0.97
+        },
+        "oposicion": {
+          "nueva": 0.04,
+          "libre": 0.49
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 95,
+        "jev_ms": 45
+      },
+      "usage": {
+        "input_tokens": 3275
+      }
+    },
+    {
+      "id": "BOE-A-2026-27392",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "epigrafe": "Tribunales Superiores de Justicia",
+      "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno del Tribunal Superior de Justicia de Illes Balears de 4 de noviembre de 2026, modificando las normas de reparto de la Sala de lo Social.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27392",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27392.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27392",
+      "rango": "Acuerdo",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 13,
+      "totalChars": 2191,
+      "analysis": {
+        "relevancia": {
+          "score": 0.36,
+          "confidence": 0.64,
+          "probabilities": {
+            "0": 0.7,
+            "1": 0.24,
+            "2": 0.06,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.06,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.04,
+          "sanidad": 0.02,
+          "educacion": 0.02,
+          "ayudas-y-subvenciones": 0.01,
+          "oposiciones-y-empleo-publico": 0.04,
+          "consumo-y-empresas": 0.03,
+          "transporte-y-trafico": 0.01,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.15,
+          "medio-ambiente-y-energia": 0.01
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "La Comisión Permanente del Consejo General del Poder Judicial, en su reunión de 1 de diciembre de 2026, toma conocimiento del acuerdo adoptado por la Sala de Gobierno del Tribunal Superior de Justicia de Illes Balears en fecha 4 de noviembre de 2026, en relación con la modificación de las normas de reparto de la Sala de lo Social, del siguiente tenor literal:",
+          "p": 0.47,
+          "confidence": 0.4
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 95,
+        "jev_ms": 62
+      },
+      "usage": {
+        "input_tokens": 3311
+      }
+    },
+    {
+      "id": "BOE-A-2026-27399",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría General de Instituciones Penitenciarias y la Federación de Centros Xuvenís Don Bosco de Galicia, para el cumplimiento de las penas de trabajos en beneficio de la comunidad.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27399",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27399.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27399",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 87,
+      "totalChars": 18782,
+      "analysis": {
+        "relevancia": {
+          "score": 0.35,
+          "confidence": 0.65,
+          "probabilities": {
+            "0": 0.66,
+            "1": 0.33,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "justicia-y-derechos",
+            "p": 0.93
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.18,
+          "impuestos-y-hacienda": 0.03,
+          "pensiones-y-seguridad-social": 0.43,
+          "sanidad": 0.16,
+          "educacion": 0.1,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.06,
+          "consumo-y-empresas": 0.07,
+          "transporte-y-trafico": 0.03,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.93,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p29",
+          "texto": "El presente convenio tiene por objeto establecer la forma de colaboración entre la Secretaría General de Instituciones Penitenciarias y la Federación para el efectivo cumplimiento de las penas de trabajo en beneficio de la comunidad, mediante la prestación por los penados de determinadas actividades de utilidad pública en su ámbito competencial.",
+          "p": 0.68,
+          "confidence": 0.67
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 160,
+        "jev_ms": 78
+      },
+      "usage": {
+        "input_tokens": 9059
+      }
+    },
+    {
+      "id": "BOE-A-2026-27406",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "epigrafe": "Comunidad Autónoma de Andalucía. Convenio",
+      "titulo": "Resolución de 17 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con Landaluz Asociación Empresarial Clúster Agroalimentario de Andalucía, para la organización de la extensión de misión inversa de compradores y/o prescriptores de opinión del sector alimentos y bebidas a celebrar en la Comunidad Autónoma de Andalucía.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27406",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27406.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27406",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 210,
+      "totalChars": 42917,
+      "analysis": {
+        "relevancia": {
+          "score": 0.31,
+          "confidence": 0.69,
+          "probabilities": {
+            "0": 0.69,
+            "1": 0.31,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "consumo-y-empresas",
+            "p": 0.86
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.04,
+          "impuestos-y-hacienda": 0.05,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.05,
+          "educacion": 0.05,
+          "ayudas-y-subvenciones": 0.23,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.86,
+          "transporte-y-trafico": 0.07,
+          "extranjeria": 0.04,
+          "justicia-y-derechos": 0.39,
+          "medio-ambiente-y-energia": 0.08
+        },
+        "extracto": {
+          "id": "p22",
+          "texto": "El presente convenio tiene por objeto establecer el marco de colaboración entre ICEX y el Colaborador para la elaboración, organización, desarrollo y ejecución de la siguiente Extensión de Misión Inversa relacionada con el sector de alimentos y bebidas español, al objeto de reforzar, en particular, la actividad promocional y comercial a nivel internacional de dicho sector y contribuir, en general, a la internacionalización de la economía española.",
+          "p": 0.49,
+          "confidence": 0.48
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 103,
+        "jev_ms": 66
+      },
+      "usage": {
+        "input_tokens": 9632
+      }
+    },
+    {
+      "id": "BOE-A-2026-27393",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección del Servicio de Planificación y Relaciones Institucionales de la Agencia Estatal de Administración Tributaria, por la que se publica la Adenda de modificación y prórroga del Convenio con el Consorcio de la Zona Especial Canaria, para el intercambio de información de carácter tributario.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27393",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27393.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27393",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 53,
+      "totalChars": 14302,
+      "analysis": {
+        "relevancia": {
+          "score": 0.24,
+          "confidence": 0.76,
+          "probabilities": {
+            "0": 0.78,
+            "1": 0.2,
+            "2": 0.02,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "justicia-y-derechos",
+            "p": 0.71
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.03,
+          "empleo-y-trabajo": 0.03,
+          "impuestos-y-hacienda": 0.11,
+          "pensiones-y-seguridad-social": 0.03,
+          "sanidad": 0.03,
+          "educacion": 0.06,
+          "ayudas-y-subvenciones": 0.06,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.35,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.03,
+          "justicia-y-derechos": 0.71,
+          "medio-ambiente-y-energia": 0.04
+        },
+        "extracto": {
+          "id": "p17",
+          "texto": "De acuerdo con la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante, Ley de Régimen Jurídico del Sector Público), la cláusula decimocuarta del convenio dispone su vigencia durante un plazo de cuatro años desde la fecha de su inscripción en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación al que se refiere la disposición adicional séptima de la Ley de Régimen Jurídico del Sector Público, sin perjuicio de que el mismo deba ser, asimismo, publicado en el «Boletín Oficial del Estado», pudiendo acordar los firmantes, antes del vencimiento del plazo, una prórroga expresa por un período de hasta cuatro años. Por este motivo, procede tramitar la prórroga expresa del convenio mediante la tramitación de la presente adenda, de acuerdo con lo dispuesto en el artículo 49 de la citada ley.",
+          "p": 0.37,
+          "confidence": 0.35
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 1226,
+        "jev_ms": 95
+      },
+      "usage": {
+        "input_tokens": 7250
+      }
+    },
+    {
+      "id": "BOE-A-2026-27394",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "epigrafe": "Delegación de competencias",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, sobre delegación de competencias.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27394",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27394.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27394",
+      "rango": "Resolución",
+      "materias": [
+        "Administración Local",
+        "Delegación de atribuciones",
+        "Toledo"
+      ],
+      "truncated": false,
+      "totalParagraphs": 22,
+      "totalChars": 4704,
+      "analysis": {
+        "relevancia": {
+          "score": 0.22,
+          "confidence": 0.79,
+          "probabilities": {
+            "0": 0.79,
+            "1": 0.21,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.04,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.09,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.33,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.22,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.02,
+          "justicia-y-derechos": 0.03,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p14",
+          "texto": "Delegar en la Comisión Ejecutiva del Consorcio de la Ciudad de Toledo la autorización y aprobación de la concesión de subvenciones en especie por importe superior a sesenta mil euros (60.000 euros).",
+          "p": 0.51,
+          "confidence": 0.48
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 99,
+        "jev_ms": 42
+      },
+      "usage": {
+        "input_tokens": 4188
+      }
+    },
+    {
+      "id": "BOE-A-2026-27410",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "epigrafe": "Convenios",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad Internacional Menéndez Pelayo, O.A., por la que se publica el Convenio con Aspect Data Technology, SL, para la realización de prácticas académicas externas por parte de estudiantes de postgrado.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27410",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27410.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27410",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": true,
+      "totalParagraphs": 126,
+      "totalChars": 28320,
+      "analysis": {
+        "relevancia": {
+          "score": 0.18,
+          "confidence": 0.83,
+          "probabilities": {
+            "0": 0.83,
+            "1": 0.17,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [
+          {
+            "id": "educacion",
+            "p": 0.96
+          }
+        ],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.27,
+          "impuestos-y-hacienda": 0.2,
+          "pensiones-y-seguridad-social": 0.59,
+          "sanidad": 0.06,
+          "educacion": 0.96,
+          "ayudas-y-subvenciones": 0.12,
+          "oposiciones-y-empleo-publico": 0.05,
+          "consumo-y-empresas": 0.57,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.05,
+          "justicia-y-derechos": 0.06,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "La Universidad Internacional Menéndez Pelayo, O.A. y Aspect Data Technology, SL, han suscrito, con fecha 15 de diciembre de 2026, un convenio para que los alumnos de los programas de postgrado de la UIMP puedan realizar en dicha entidad sus prácticas académicas externas curriculares o extracurriculares y proyectos de fin de Máster, por lo que conforme a lo previsto en el artículo 48.8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, una vez inscrito en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del sector público estatal, procede la publicación en el «Boletín Oficial del Estado» de dicho convenio, que figura como anexo a esta resolución.",
+          "p": 0.85,
+          "confidence": 0.85
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 67
+      },
+      "usage": {
+        "input_tokens": 9140
+      }
+    },
+    {
+      "id": "BOE-A-2026-27409",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "epigrafe": "Encomienda de gestión",
+      "titulo": "Resolución de 17 de diciembre de 2026, del Organismo Autónomo Agencia Española de Seguridad Alimentaria y Nutrición, por la que se publica la Adenda de modificación y prórroga del Acuerdo de encomienda de gestión con la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., para la realización de las actividades de Laboratorio Nacional de Referencia de contaminantes orgánicos persistentes.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27409",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27409.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27409",
+      "rango": "Resolución",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 29,
+      "totalChars": 6970,
+      "analysis": {
+        "relevancia": {
+          "score": 0.05,
+          "confidence": 0.95,
+          "probabilities": {
+            "0": 0.96,
+            "1": 0.03,
+            "2": 0.01,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.04,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.1,
+          "educacion": 0.03,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.02,
+          "consumo-y-empresas": 0.25,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.01,
+          "justicia-y-derechos": 0.02,
+          "medio-ambiente-y-energia": 0.33
+        },
+        "extracto": {
+          "id": "p18",
+          "texto": "De conformidad con la cláusula octava del acuerdo, el objeto de la presente adenda es modificar la cláusula séptima, y prorrogar por dos años la duración del acuerdo de encomienda de gestión firmado con fecha 16 de diciembre de 2024, entre la Agencia Española de Seguridad Alimentaria y Nutrición y la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P. (CSIC), en los mismos términos que el acuerdo firmado en la fecha indicada, salvo lo relativo a las modificaciones que se indican en la cláusula segunda, y en los términos previstos en las letras g) y h) del artículo 49 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+          "p": 0.45,
+          "confidence": 0.42
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 96,
+        "jev_ms": 64
+      },
+      "usage": {
+        "input_tokens": 5078
+      }
+    },
+    {
+      "id": "BOE-A-2026-27402",
+      "seccion": "3",
+      "seccionNombre": "III. Otras disposiciones",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "epigrafe": "Condecoraciones",
+      "titulo": "Orden EFD/1392/2026, de 24 de junio, por la que se concede el ingreso en la Orden Civil de Alfonso X el Sabio, con la categoría de Encomienda con Placa a don Hossain Bouzineb.",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27402",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27402.pdf",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27402",
+      "rango": "Orden",
+      "materias": [],
+      "truncated": false,
+      "totalParagraphs": 2,
+      "totalChars": 464,
+      "analysis": {
+        "relevancia": {
+          "score": 0,
+          "confidence": 1,
+          "probabilities": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0
+          }
+        },
+        "categorias": [],
+        "categoriasRaw": {
+          "vivienda": 0.02,
+          "empleo-y-trabajo": 0.02,
+          "impuestos-y-hacienda": 0.02,
+          "pensiones-y-seguridad-social": 0.02,
+          "sanidad": 0.02,
+          "educacion": 0.14,
+          "ayudas-y-subvenciones": 0.04,
+          "oposiciones-y-empleo-publico": 0.03,
+          "consumo-y-empresas": 0.02,
+          "transporte-y-trafico": 0.02,
+          "extranjeria": 0.05,
+          "justicia-y-derechos": 0.08,
+          "medio-ambiente-y-energia": 0.02
+        },
+        "extracto": {
+          "id": "p1",
+          "texto": "De acuerdo con lo previsto en el Real Decreto 954/1988, de 2 de septiembre, por el que se regula la Orden Civil de Alfonso X el Sabio, en atención a los méritos y circunstancias que en él concurren, este Ministerio ha dispuesto conceder el ingreso en la Orden Civil de Alfonso X el Sabio, con la categoría de Encomienda con Placa, a don Hossain Bouzineb.",
+          "p": 1,
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "timings": {
+        "fetch_ms": 97,
+        "jev_ms": 62
+      },
+      "usage": {
+        "input_tokens": 2580
+      }
+    }
+  ]
+}
